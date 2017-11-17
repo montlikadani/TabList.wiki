@@ -28,14 +28,17 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
 **clear-player-nick-on-quit** (Type: boolean) - This will delete the player's nickname when logging out of the server.
 
 **default-nick-color:**
+
        enable (Type: boolean) - This is the default color setting.
        default-color (Type: string) - This is the default color code.
 
 **enable-color-code:**
+
        chat (Type: boolean) - Allow color-code to be enabled on chat.
        tablist (Type: boolean) - The tab allows color code to be used.
 
 **health-tab:**
+
        enable (Type: boolean) - Enables the tab on your health.
        disabled-worlds (Type: stringlist) - In what worlds do you disable your health tab.
 
@@ -44,5 +47,6 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
 **tab-enable** (Type: boolean) - Enables the tab.
 
 **tablist:**
+
        header (Type: string) - This is the tab header message.
        footer (Type: string) - This is the tab footer message.
