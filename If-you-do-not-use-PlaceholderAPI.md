@@ -20,5 +20,3 @@ If you do not use it, these placeholders will be replaced by:
 %player-max-health% - Max health.
 
 %max-players% - Max players.
-
-%online-players% - Currently available players.
