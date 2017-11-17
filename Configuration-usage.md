@@ -9,4 +9,40 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
 
 >      int - integer
 
->      stringlist - message list
+>      stringlist - string list
+
+**placeholderapi** (Type: boolean) - Use the PlaceholderAPI plugin for the plugin.
+
+**disabled-worlds** (Type: stringlist) - The names of the worlds that do not show the tab are here.
+
+**nick-length** (Type: int) - How much should the max. nickname character.
+
+**log-nicknames** (Type: boolean) - This will save the nickname if the player has changed it.
+
+**blacklist-nicknames** (Type: stringlist) - Names need to be used that they can not use as nicknames.
+
+**change-tablist-name** (Type: boolean) - This changes the player's name on the tab.
+
+**change-displayname** (Type: boolean) - This changes the player's name on the chat.
+
+**clear-player-nick-on-quit** (Type: boolean) - This will delete the player's nickname when logging out of the server.
+
+**default-nick-color:**
+       enable (Type: boolean) - This is the default color setting.
+       default-color (Type: string) - This is the default color code.
+
+**enable-color-code:**
+       chat (Type: boolean) - Allow color-code to be enabled on chat.
+       tablist (Type: boolean) - The tab allows color code to be used.
+
+**health-tab:**
+       enable (Type: boolean) - Enables the tab on your health.
+       disabled-worlds (Type: stringlist) - In what worlds do you disable your health tab.
+
+**update-ticks** (Type: int) - Update tab of the tab.
+
+**tab-enable** (Type: boolean) - Enables the tab.
+
+**tablist:**
+       header (Type: string) - This is the tab header message.
+       footer (Type: string) - This is the tab footer message.
