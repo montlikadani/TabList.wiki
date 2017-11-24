@@ -37,16 +37,19 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
        chat (Type: boolean) - Allow color-code to be enabled on chat.
        tablist (Type: boolean) - The tab allows color code to be used.
 
+**other-player-changed-nickname-enable** (Type: boolean) - Allows the op player to change the player's nickname.
+
+**other-player-changed-nick-message** (Type: string) - Message when change the player's nickname.
+
 **health-tab:**
 
        enable (Type: boolean) - Enables the tab on your health.
        disabled-worlds (Type: stringlist) - In what worlds do you disable your health tab.
 
-**update-ticks** (Type: int) - Update tab of the tab.
-
 **tab-enable** (Type: boolean) - Enables the tab.
 
 **tablist:**
 
-       header (Type: string) - This is the tab header message.
-       footer (Type: string) - This is the tab footer message.
+       interval (Type: int) - Tab update time interval.
+       header (Type: stringlist) - This is the tab header message.
+       footer (Type: stringlist) - This is the tab footer message.
