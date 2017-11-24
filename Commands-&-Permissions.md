@@ -3,7 +3,7 @@
 - /tl help - Help commands.
 - /tl reload (or rl) - Reload the config files.
 - /tl disable - Disable the plugin.
-- /nick [player] <nick name> - Changing your nickname or player nick name.
+- /nick [player] <nick_name> - Changing your nickname or player nick name.
 - /unnick [player;all] - It will change your nickname to its original name.
 - /tl get [player] - Get player nick name.
 
