@@ -26,6 +26,10 @@
 
 %ip-address% - You IP address.
 
+%nick% - Nick name.
+
+%sender% - Sender (console or player).
+
 ## `Messages.yml file placeholders​`
 %nick% - Nick name.
 
