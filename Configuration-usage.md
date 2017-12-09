@@ -1,7 +1,7 @@
 ## `Configuration usage`
 Full configuration: https://github.com/montlikadani/TabList/blob/master/config.yml
 
->     TIPS:
+> TIPS:
 
 >      string - message
 
