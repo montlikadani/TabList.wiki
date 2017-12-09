@@ -15,7 +15,6 @@
     %ip-address% - You IP address.
     %nick% - Nick name.
     %sender% - Sender (console or player).
-
 ## `Messages.yml file placeholders​`
     %nick% - Nick name.
     %newline% - Adds a new line.
@@ -29,7 +28,6 @@
     %sender% - Sender (console or player).
     %subcmd% - Unknown sub-command.
     %target% - Target name.
-
 PlaceholderAPI placeholders: https://www.spigotmc.org/wiki/placeholderapi-placeholders/
 
 **These placeholders are not for all of the features!**
