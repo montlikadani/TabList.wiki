@@ -1,7 +1,5 @@
 ## Placeholders
 ## `Config.yml file placeholders​`
-    %command% - When you type the command (example: /tablist), it writes the command to it.
-    %seconds% - The remaining time (command wait time).
     %newline% - Adds a new line.
     %prefix% - The plugin prefix.
     %staff-online% - Staffs online.
