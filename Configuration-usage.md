@@ -34,12 +34,9 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
 **default-nick-color:**
 
        displayname:
-
          enable (Type: boolean) - This is the default color setting.
          default-color (Type: string) - This is the default color code.
-
        tablist:
-
          enable (Type: boolean) - This is the default color setting.
          default-color (Type: string) - This is the default color code.
 
