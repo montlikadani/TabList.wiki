@@ -1,9 +1,15 @@
 ## `Commands`
+( ) = command abbreviations
+
+< > = required arguments
+
+; = writes more to one place
+
 - /tablist (or /tl) - Main plugin info.
 - /tl help - Help commands.
 - /tl reload (or rl) - Reload the config files.
 - /tl disable - Disable the plugin.
-- /nick [player] <nick_name> - Changing your nickname or player nick name.
+- /nick [player] <nickname> - Changing your nickname or player nick name.
 - /unnick [player;all] - It will change your nickname to its original name.
 - /tl get [player] - Get player nick name.
 
@@ -15,8 +21,6 @@ tablist.plugininfo - You can use the "/tl" command. - default: varied (You can e
 tablist.plugindisable - You can use the "/tl disable" command. - default: op
 
 tablist.help - You can use "/tl help" command. - default: false
-
-tablist.cmd.nocooldown - You do not have to wait to use this command. - default: false
 
 tablist.unnick - You can use "/unnick" command. - default: false
 
