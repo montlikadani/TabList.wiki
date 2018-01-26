@@ -13,7 +13,11 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
 
 **placeholderapi** (Type: boolean) - Use the PlaceholderAPI plugin for the plugin.
 
+**remove-npc-name-from-tab** (Type: boolean) - Remove the NPC name from the tab.
+
 **disabled-worlds** (Type: stringlist) - The names of the worlds that do not show the tab are here.
+
+**nick-enable** (Type: boolean) - Enable nick name command.
 
 **nick-length** (Type: int) - How much should the max. nickname character.
 
@@ -29,15 +33,22 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
 
 **default-nick-color:**
 
-       enable (Type: boolean) - This is the default color setting.
-       default-color (Type: string) - This is the default color code.
+       displayname:
+
+         enable (Type: boolean) - This is the default color setting.
+         default-color (Type: string) - This is the default color code.
+
+       tablist:
+
+         enable (Type: boolean) - This is the default color setting.
+         default-color (Type: string) - This is the default color code.
 
 **enable-color-code:**
 
-       chat (Type: boolean) - Allow color-code to be enabled on chat.
-       tablist (Type: boolean) - The tab allows color code to be used.
+       chat (Type: boolean) - Enable color code to the chat.
+       tablist (Type: boolean) - Enable color code to the tab.
 
-**other-player-changed-nickname-enable** (Type: boolean) - Allows the op player to change the player's nickname.
+**other-player-changed-nickname-message-enable** (Type: boolean) - Allows the op player to change the player's nickname.
 
 **other-player-changed-nick-message** (Type: string) - Message when change the player's nickname.
 
