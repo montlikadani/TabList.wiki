@@ -15,7 +15,11 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
 
 **remove-npc-name-from-tab** (Type: boolean) - Remove the NPC name from the tab.
 
-**disabled-worlds** (Type: stringlist) - The names of the worlds that do not show the tab are here.
+**ping-tab:**
+
+       enable (Type: boolean) - Enable ping tab.
+       interval (Type: int) - Ping update interval.
+       disabled-worlds (Type: stringlist) - The names of the worlds that do not show the ping tab are here.
 
 **nick-enable** (Type: boolean) - Enable nick name command.
 
@@ -54,10 +58,10 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
        enable (Type: boolean) - Enables the tab on your health.
        disabled-worlds (Type: stringlist) - In what worlds do you disable your health tab.
 
-**tab-enable** (Type: boolean) - Enables the tab.
-
 **tablist:**
 
+       enable - (Type: boolean) - Enables the tab.
+       disabled-worlds (Type: stringlist) - The names of the worlds that do not show the tab are here.
        interval (Type: int) - Tab update time interval.
        header (Type: stringlist) - This is the tab header message.
        footer (Type: stringlist) - This is the tab footer message.
