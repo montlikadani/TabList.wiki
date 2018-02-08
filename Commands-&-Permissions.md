@@ -16,6 +16,8 @@
 ## `Permissions`
 tablist.reload - You can use the "/tl reload" command. - default: op
 
+tablist.seetab - Allow to player to see the tab. - default: true
+
 tablist.plugininfo - You can use the "/tl" command. - default: varied (You can edit it in the configuration.)
 
 tablist.plugindisable - You can use the "/tl disable" command. - default: op
