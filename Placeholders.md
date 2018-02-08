@@ -8,6 +8,8 @@
     %online+1% - Available players on all servers.
     %mc-version% - Minecraft version.
     %motd% - Server motd.
+    %xp% - XP level.
+    %level% - Player level.
     %max-players% - Max players.
     %online-players% - Online players.
     %ip-address% - You IP address.
