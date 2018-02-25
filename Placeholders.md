@@ -3,6 +3,10 @@
     %newline% - Adds a new line.
     %prefix% - The plugin prefix.
     %staff-online% - Staffs online.
+    %server-time% - Current time (editable time format in config).
+    %server-ram-free% - Free server ram.
+    %server-ram-max% - Max server ram.
+    %server-ram-used% - Used server ram.
     %ping% - Player ping.
     %servername% - Server name.
     %online+1% - Available players on all servers.
