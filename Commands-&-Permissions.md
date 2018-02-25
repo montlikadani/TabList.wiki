@@ -9,6 +9,7 @@
 - /tl help - Help commands.
 - /tl reload (or rl) - Reload the config files.
 - /tl disable - Disable the plugin.
+- /tl toggle <on;off> - Toggle the tab.
 - /nick [player] <nickname> - Changing your nickname or player nick name.
 - /unnick [player;all] - It will change your nickname to its original name.
 - /tl get [player] - Get player nick name.
@@ -29,6 +30,12 @@ tablist.unnick - You can use "/unnick" command. - default: false
 tablist.nick - You can use "/nick" command. - default: false
 
 tablist.unnick.other - You can use "/unnick [player]" command. - default: false
+
+tablist.toggle - You can use the /tl toggle command. - default: false
+
+tablist.toggle.off - You can use the /tl toggle off command. - default: false
+
+tablist.toggle.on - You can use the /tl toggle on command. - default: false
 
 tablist.nick.other - You can use "/nick [player] <nickname>" command. - default: false
 
