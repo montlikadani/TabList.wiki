@@ -1,4 +1,6 @@
 ## `Commands`
+[ ] = optional arguments
+
 ( ) = command abbreviations
 
 < > = required arguments
