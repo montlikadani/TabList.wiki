@@ -2,6 +2,7 @@
 ## `Config.yml file placeholders​`
     %newline% - Adds a new line.
     %prefix% - The plugin prefix.
+    %tps% - Current server tps.
     %staff-online% - Staffs online.
     %server-time% - Current time (editable time format in config).
     %server-ram-free% - Free server ram.
