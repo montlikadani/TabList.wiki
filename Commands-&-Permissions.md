@@ -12,9 +12,8 @@
 - /tl reload (or rl) - Reload the config files.
 - /tl disable - Disable the plugin.
 - /tl toggle <on;off> - Toggle the tab.
-- /nick [player] <nickname> - Changing your nickname or player nick name.
-- /unnick [player;all] - It will change your nickname to its original name.
-- /tl get [player] - Get player nick name.
+- /tabname <[player];name>;[reset] <player;name> - Change your or other player tab name.
+- /tl get [player] - Get player tab name.
 
 ## `Permissions`
 tablist.reload - You can use the "/tl reload" command. - default: op
@@ -27,11 +26,13 @@ tablist.plugindisable - You can use the "/tl disable" command. - default: op
 
 tablist.help - You can use "/tl help" command. - default: false
 
-tablist.unnick - You can use "/unnick" command. - default: false
+tablist.tabname - You can use "/tabanme" command. - default: false
 
-tablist.nick - You can use "/nick" command. - default: false
+tablist.tabname.other - You can use "/tabname [player] <name>" command. - default: false
 
-tablist.unnick.other - You can use "/unnick [player]" command. - default: false
+tablist.reset - You can use "/tabname reset" command. - default: false
+
+tablist.reset.other - You can use "/tabname reset [player]" command. - default: false
 
 tablist.toggle - You can use the "/tl toggle" command. - default: false
 
@@ -39,12 +40,8 @@ tablist.toggle.off - You can use the "/tl toggle off" command. - default: false
 
 tablist.toggle.on - You can use the "/tl toggle on" command. - default: false
 
-tablist.nick.other - You can use "/nick [player] <nickname>" command. - default: false
-
 tablist.cmd.tabcomplete - You can use [TAB] for commands. - default: false
 
-tablist.unnick.all - Unnick all players. - default: false
+tablist.get - Get player tab name. - default: false
 
-tablist.get - Get your nick name. - default: false
-
-tablist.get.other - Get other player nick name. - default: false
+tablist.get.other - Get other player tab name. - default: false
