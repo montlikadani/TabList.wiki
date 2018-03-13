@@ -1,13 +1,13 @@
 ## Placeholders
 ## `Config.yml file placeholders​`
-%newline% - Adds a new line.
-%prefix% - The plugin prefix.
-%staff-online% - Staffs online.
-%ping% - Player ping.
-%tps% - Current server tps.
-%server-time% - Current time (editable time format in config).
-%server-ram-free% - Free server ram.
-%server-ram-max% - Max server ram.
+     %newline% - Adds a new line.
+     %prefix% - The plugin prefix.
+     %staff-online% - Staffs online.
+     %ping% - Player ping.
+     %tps% - Current server tps.
+     %server-time% - Current time (editable time format in config).
+     %server-ram-free% - Free server ram.
+     %server-ram-max% - Max server ram.
 %server-ram-used% - Used server ram.
 %servername% - Server name.
 %online+1% - Available players on all servers.
