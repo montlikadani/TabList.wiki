@@ -21,37 +21,19 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
        interval (Type: int) - Ping update interval.
        disabled-worlds (Type: stringlist) - The names of the worlds that do not show the ping tab are here.
 
-**nick-enable** (Type: boolean) - Enable nick name command.
+**tabname:**
 
-**nick-length** (Type: int) - How much should the max. nickname character.
-
-**log-nicknames** (Type: boolean) - This will save the nickname if the player has changed it.
-
-**blacklist-nicknames** (Type: stringlist) - Names need to be used that they can not use as nicknames.
-
-**change-tablist-name** (Type: boolean) - This changes the player's name on the tab.
-
-**change-displayname** (Type: boolean) - This changes the player's name on the chat.
-
-**clear-player-nick-on-quit** (Type: boolean) - This will delete the player's nickname when logging out of the server.
-
-**default-nick-color:**
-
-       displayname:
-         enable (Type: boolean) - This is the default color setting.
-         default-color (Type: string) - This is the default color code.
-       tablist:
-         enable (Type: boolean) - This is the default color setting.
-         default-color (Type: string) - This is the default color code.
-
-**enable-color-code:**
-
-       chat (Type: boolean) - Enable color code to the chat.
-       tablist (Type: boolean) - Enable color code to the tab.
-
-**other-player-changed-nickname-message-enable** (Type: boolean) - Allows the op player to change the player's nickname.
-
-**other-player-changed-nick-message** (Type: string) - Message when change the player's nickname.
+       enable (Type: boolean) - Enables to change the player tab name.
+       max-name-length (Type: int) - Max letters allowed in tab name.
+       clear-player-tabname-on-quit (Type: boolean) - Clear player tab name on server left.
+       enable-color-code (Type: boolean) - Enables color coding for tab names. ("&")
+       default-color:
+         enable (Type: boolean) - Enables default color. (If the player has not written a color code, this color will be given by default.)
+         color (Type: string) - Default color code.
+       disabled-worlds (Type: stringlist) - Worlds can be disabled to use tab name.
+       blacklist-names (Type: stringlist) - Blacklisted names.
+       enable-other-changed-name-message (Type: boolean) - Enable message.
+       other-changed-name-message (Type: string) - Message.
 
 **health-tab:**
 
