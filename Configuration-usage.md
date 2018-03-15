@@ -11,9 +11,15 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
 
 >      stringlist - string list
 
+>      section - configuration section
+
 **placeholderapi** (Type: boolean) - Use the PlaceholderAPI plugin for the plugin.
 
 **remove-npc-name-from-tab** (Type: boolean) - Remove the NPC name from the tab.
+
+**time-format** (Type: boolean) - Time format.
+
+**custom-variables** (Type: section) - Custom variables.
 
 **ping-tab:**
 
