@@ -27,6 +27,14 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
        interval (Type: int) - Ping update interval.
        disabled-worlds (Type: stringlist) - The names of the worlds that do not show the ping tab are here.
 
+**groups:**
+
+       <group_name>
+         position (Type: int) - I do not know.
+         prefix (Type: string) - Group prefix. (Max 16 character)
+         suffix (Type: string) - Group suffix. (Max 16 character)
+         permission (Type: string) - Group permission.
+
 **tabname:**
 
        enable (Type: boolean) - Enables to change the player tab name.
