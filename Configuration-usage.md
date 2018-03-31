@@ -30,7 +30,6 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
 **groups:**
 
        <group_name>:
-         position (Type: int) - I do not know.
          prefix (Type: string) - Group prefix. (Max 16 character)
          suffix (Type: string) - Group suffix. (Max 16 character)
          permission (Type: string) - Group permission.
