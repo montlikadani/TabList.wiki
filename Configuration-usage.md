@@ -23,6 +23,10 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
 
 **custom-variables** (Type: section) - Custom variables.
 
+**change-prefix-suffix-in-tablist** (Type: boolean) - Enables to change prefix & suffix in player tablist.
+
+**groups-refresh-interval** (Type: int) - Groups refresh interval. (In ticks!)
+
 **ping-tab:**
 
        enable (Type: boolean) - Enable ping tab.
