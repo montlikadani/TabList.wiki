@@ -2,7 +2,6 @@
 ## `Config.yml file placeholders​`
      %newline% - Adds a new line.
      %prefix% - The plugin prefix.
-     %group% - Group name.
      %staff-online% - Staffs online.
      %ping% - Player ping.
      %tps% - Current server tps.
