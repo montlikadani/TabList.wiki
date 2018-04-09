@@ -15,6 +15,8 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
 
 **placeholderapi** (Type: boolean) - Use the PlaceholderAPI plugin for the plugin.
 
+**per-world-player-list** (Type: boolean) - Different playerlist in different world.
+
 **remove-npc-name-from-tab** (Type: boolean) - Remove the NPC name from the tab.
 
 **time-format** (Type: boolean) - Time format.
@@ -26,13 +28,6 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
        enable (Type: boolean) - Enable ping tab.
        interval (Type: int) - Ping update interval.
        disabled-worlds (Type: stringlist) - The names of the worlds that do not show the ping tab are here.
-
-**groups:**
-
-       <group_name>:
-         prefix (Type: string) - Group prefix. (Max 16 character)
-         suffix (Type: string) - Group suffix. (Max 16 character)
-         permission (Type: string) - Group permission.
 
 **tabname:**
 
