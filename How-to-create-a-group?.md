@@ -4,15 +4,18 @@ You can create a group by naming, for example, 1, 2, 3 etc., but numbering shoul
 Numbering:
     groups:
       '1': - The order counts!
+
 Prefix:
     groups:
       '1':
         prefix: - Maximum number of characters 16!
+
 Suffix:
     groups:
       '1':
         prefix: ''
         suffix: - Maximum number of characters 16!
+
 Permission, which is important:
     groups:
       '1':
