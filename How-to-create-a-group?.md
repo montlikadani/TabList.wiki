@@ -1,5 +1,6 @@
 ## How to create a group?
 You can create a group by naming, for example, 1, 2, 3 etc., but numbering should be in order!
+Full configuration: https://github.com/montlikadani/TabList/blob/master/groups.yml
 
 ## Numbering
        groups:
@@ -24,11 +25,3 @@ You can create a group by naming, for example, 1, 2, 3 etc., but numbering shoul
            prefix: ''
            suffix: ''
            permission: - IMPORTANT! Permissions should not be the same because they may have problems. No matter how the permission (permission.build) starts, just do not look similar to the others.
-
-Full groups:
-
-       groups:
-         '1':
-           prefix: '&a[&cStaff&a]&6 '
-           suffix: ''
-           permission: tablist.staff
