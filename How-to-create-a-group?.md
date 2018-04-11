@@ -17,7 +17,7 @@ You can create a group by naming, for example, 1, 2, 3 etc., but numbering shoul
            prefix: ''
            suffix: - Maximum number of characters 16!
 
-Permission, which is important:
+## Permission, which is important
 
        groups:
          '1':
