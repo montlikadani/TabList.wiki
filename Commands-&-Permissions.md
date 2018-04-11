@@ -9,13 +9,13 @@
 
 Command | Permission | Description | Default
 ------------ | ------------- | ------------- | -------------
-/tablist (or /tl) | tablist.plugininfo | Main plugin info. | default: varied
-/tl help | tablist.help | Help commands. | default: false
-/tl reload (or rl) | tablist.reload | Reload the config files. | default: op
-/tl disable | tablist.plugindisable | Disable the plugin. | default: op
-/tl toggle <on;off> | tablist.toggle | Toggle the tab. | default: false
-/tabname <[player];name>;[reset] <player;name> | tablist.tabname | Change your or other player tab name. | default: false
-/tl get [player] | tablist.get | Get player tab name. | default: false
+/tablist (or /tl) | tablist.plugininfo | Main plugin info. | varied
+/tl help | tablist.help | Help commands. | false
+/tl reload (or rl) | tablist.reload | Reload the config files. | op
+/tl disable | tablist.plugindisable | Disable the plugin. | op
+/tl toggle <on;off> | tablist.toggle | Toggle the tab. | false
+/tabname <[player];name>;[reset] <player;name> | tablist.tabname | Change your or other player tab name. | false
+/tl get [player] | tablist.get | Get player tab name. | false
 
 ## `Other Permissions`
 tablist.seetab - Allow to player to see the tab. - default: true
