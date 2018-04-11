@@ -1,8 +1,3 @@
-Command | Permission
------------- | -------------
-Content from cell 1 | Content from cell 2
-Content in the first column | Content in the second column
-
 ## `Commands`
 [ ] = optional arguments
 
@@ -11,6 +6,11 @@ Content in the first column | Content in the second column
 < > = required arguments
 
 ; = writes more to one place
+
+Command | Permission | Description
+------------ | ------------- | ------------- 
+/tablist (or /tl) | tablist.plugininfo
+Content in the first column | Content in the second column | fg
 
 - /tablist (or /tl) - Main plugin info.
 - /tl help - Help commands.
