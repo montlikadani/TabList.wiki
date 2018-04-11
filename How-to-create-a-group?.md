@@ -1,5 +1,6 @@
 ## How to create a group?
 You can create a group by naming, for example, 1, 2, 3 etc., but numbering should be in order!
+
 Full configuration: https://github.com/montlikadani/TabList/blob/master/groups.yml
 
 ## Numbering
