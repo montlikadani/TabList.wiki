@@ -5,8 +5,6 @@
 
 < > = required arguments
 
-; = writes more to one place
-
 Command | Permission | Description | Default
 ------------ | ------------- | ------------- | -------------
 /tablist (or /tl) | tablist.plugininfo | Main plugin info. | varied
@@ -28,12 +26,5 @@ tablist.seetab - Allow to player to see the tab. - default: true
 
 tablist.onlinestaff - Online staff permission for %onlinestaff% placeholder.
 
-tablist.tabname.other - You can use "/tabname [player] <name>" command. - default: false
-
-tablist.reset - You can use "/tabname reset" command. - default: false
-
-tablist.reset.other - You can use "/tabname reset [player]" command. - default: false
 
 tablist.cmd.tabcomplete - You can use [TAB] for commands. - default: false
-
-tablist.get.other - Get other player tab name. - default: false
