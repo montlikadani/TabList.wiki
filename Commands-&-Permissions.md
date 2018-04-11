@@ -26,6 +26,8 @@ tablist.plugindisable - You can use the "/tl disable" command. - default: op
 
 tablist.help - You can use "/tl help" command. - default: false
 
+tablist.onlinestaff - Online staff permission for %onlinestaff% placeholder.
+
 tablist.tabname - You can use "/tabname" command. - default: false
 
 tablist.tabname.other - You can use "/tabname [player] <name>" command. - default: false
