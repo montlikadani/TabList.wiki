@@ -26,5 +26,4 @@ tablist.seetab - Allow to player to see the tab. - default: true
 
 tablist.onlinestaff - Online staff permission for %onlinestaff% placeholder.
 
-
 tablist.cmd.tabcomplete - You can use [TAB] for commands. - default: false
