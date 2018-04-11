@@ -1,4 +1,3 @@
-## `Commands`
 [ ] = optional arguments
 
 ( ) = command abbreviations
