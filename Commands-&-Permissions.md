@@ -14,7 +14,7 @@ Command | Permission | Description | Default
 /tl toggle | tablist.toggle | Toggle usage. | false
 /tl toggle [on] | tablist.toggle.on | Toggle on the tab. | false
 /tl toggle [off] | tablist.toggle.off | Toggle off the tab. | false
-/tabname <name> | tablist.tabname | Change your or other player tab name. | false
+/tabname <_name_> | tablist.tabname | Change your or other player tab name. | false
 /tabname [player] [name] | tablist.tabname.other | Change other tab name. | false
 /tabname reset | tablist.reset | Reset you tab name. | false
 /tabname reset [player] | Reset other tab name. | false
