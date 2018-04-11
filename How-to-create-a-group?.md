@@ -1,18 +1,16 @@
 ## How to create a group?
 You can create a group by naming, for example, 1, 2, 3 etc., but numbering should be in order!
 
-Numbering:
-
+## Numbering
        groups:
          '1': - The order counts!
 
-Prefix:
-
+## Prefix
        groups:
          '1':
            prefix: - Maximum number of characters 16!
 
-Suffix:
+## Suffix
 
        groups:
          '1':
