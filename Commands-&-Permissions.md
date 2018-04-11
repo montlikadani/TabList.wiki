@@ -13,9 +13,15 @@ Command | Permission | Description | Default
 /tl help | tablist.help | Help commands. | false
 /tl reload (or rl) | tablist.reload | Reload the config files. | op
 /tl disable | tablist.plugindisable | Disable the plugin. | op
-/tl toggle <on;off> | tablist.toggle | Toggle the tab. | false
-/tabname <[player];name>;[reset] <player;name> | tablist.tabname | Change your or other player tab name. | false
-/tl get [player] | tablist.get | Get player tab name. | false
+/tl toggle | tablist.toggle | Toggle usage. | false
+/tl toggle [on] | tablist.toggle.on | Toggle on the tab. | false
+/tl toggle [off] | tablist.toggle.off | Toggle off the tab. | false
+/tabname <name> | tablist.tabname | Change your or other player tab name. | false
+/tabname [player] [name] | tablist.tabname.other | Change other tab name. | false
+/tabname reset | tablist.reset | Reset you tab name. | false
+/tabname reset [player] | Reset other tab name. | false
+/tl get | tablist.get | Get player tab name. | false
+/tl get [player] | tablist.get.other | Get other player tab name. | false
 
 ## `Other Permissions`
 tablist.seetab - Allow to player to see the tab. - default: true
@@ -27,10 +33,6 @@ tablist.tabname.other - You can use "/tabname [player] <name>" command. - defaul
 tablist.reset - You can use "/tabname reset" command. - default: false
 
 tablist.reset.other - You can use "/tabname reset [player]" command. - default: false
-
-tablist.toggle.off - You can use the "/tl toggle off" command. - default: false
-
-tablist.toggle.on - You can use the "/tl toggle on" command. - default: false
 
 tablist.cmd.tabcomplete - You can use [TAB] for commands. - default: false
 
