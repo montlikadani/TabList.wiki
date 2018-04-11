@@ -17,7 +17,7 @@ Command | Permission | Description | Default
 /tabname <_name_> | tablist.tabname | Change your or other player tab name. | false
 /tabname [player] [name] | tablist.tabname.other | Change other tab name. | false
 /tabname reset | tablist.reset | Reset you tab name. | false
-/tabname reset [player] | Reset other tab name. | false
+/tabname reset [player] | tablist.reset.other | Reset other tab name. | false
 /tl get | tablist.get | Get player tab name. | false
 /tl get [player] | tablist.get.other | Get other player tab name. | false
 
