@@ -26,3 +26,11 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/groups.y
            prefix: ''
            suffix: ''
            permission: - IMPORTANT! Permissions should not be the same because they may have problems. No matter how the permission (permission.build) starts, just do not look similar to the others.
+
+## Disable for op players
+       groups:
+         '1':
+           prefix: ''
+           suffix: ''
+           permission: ''
+           disable-for-ops: - If this is true then op players will not display the group prefix and suffix in tablist.
