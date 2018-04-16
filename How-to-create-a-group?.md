@@ -10,7 +10,8 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/groups.y
 ## Prefix
        groups:
          '1':
-           prefix: - Maximum number of characters 16!
+           prefix:
+Maximum number of characters 16!
 
 ## Suffix
 
