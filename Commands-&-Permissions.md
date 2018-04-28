@@ -21,7 +21,7 @@ Command | Permission | Description | Default
 /tl get [player] | tablist.get.other | Get other player tab name. | false
 
 ## `Other Permissions`
-tablist.seetab - Allow to player to see the tab. - default: true
+tablist.* - Allow all TabList permission.
 
 tablist.onlinestaff - Online staff permission for %staff-online% placeholder.
 
