@@ -4,7 +4,7 @@
      %prefix% - The plugin prefix.
      %staff-online% - Online staffs.
      %ping% - Player ping.
-     %tps% - Current server tps.
+     %tps% - Current server tps. (Does not work in CraftBukkit versions.)
      %server-time% - Current time (editable time format in config).
      %server-ram-free% - Free server ram.
      %server-ram-max% - Max server ram.
