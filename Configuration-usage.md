@@ -59,3 +59,8 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
        interval (Type: int) - Tab update time interval.
        header (Type: stringlist) - This is the tab header message.
        footer (Type: stringlist) - This is the tab footer message.
+       per-world:
+         enable - (Type: boolean) - Enables per world tab.
+         <world_name>:
+           header (Type: stringlist) - This is the tab header message.
+           footer (Type: stringlist) - This is the tab footer message.
