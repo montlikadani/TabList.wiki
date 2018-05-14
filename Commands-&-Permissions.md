@@ -19,6 +19,9 @@ Command | Permission | Description | Default
 /tabname reset [player] | tablist.reset.other | Reset other tab name. | false
 /tl get | tablist.get | Get player tab name. | false
 /tl get [player] | tablist.get.other | Get other player tab name. | false
+/tl fakeplayers (or fp) | tablist.fakeplayers | Fake player command usage. | false
+/tl fp add <_name_> | tablist.fakeplayers.add | Add a fake player. | false
+/tl fp remove <_name_> | tablist.fakeplayers.remove | Remove a fake player. | false
 
 ## `Other Permissions`
 tablist.* - Allow all TabList permission.
