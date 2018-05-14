@@ -19,6 +19,8 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
 
 **remove-npc-name-from-tab** (Type: boolean) - Remove the NPC name from the tab.
 
+**enable-fake-players** (Type: boolean) - Fake players that are on the tab.
+
 **time-format** (Type: boolean) - Time format.
 
 **custom-variables** (Type: section) - Custom variables.
@@ -51,6 +53,7 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
 
        enable (Type: boolean) - Enables the tab on your health.
        disabled-worlds (Type: stringlist) - In what worlds do you disable your health tab.
+       blacklisted-players (Type: stringlist) - Blacklisted players who do not show the icon beside the player's name in the tab.
 
 **tablist:**
 
