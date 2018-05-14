@@ -23,7 +23,7 @@
 ## `Messages.yml file placeholders​`
      %newline% - Adds a new line.
      %prefix% - The plugin prefix.
-     %name% - Player tab name.
+     %name% - Name.
      %max% - Max name character.
      %world% - World name.
      %player% - The name of a given player.
