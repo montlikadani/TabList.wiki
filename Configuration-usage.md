@@ -1,7 +1,7 @@
 ## `Configuration usage`
 Full configuration: https://github.com/montlikadani/TabList/blob/master/config.yml
 
-> TIPS:
+> TYPES:
 
 >      string - message
 
@@ -21,7 +21,7 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
 
 **enable-fake-players** (Type: boolean) - Fake players that are on the tab.
 
-**time-format** (Type: boolean) - Time format.
+**time-format** (Type: string) - Time format.
 
 **custom-variables** (Type: section) - Custom variables.
 
