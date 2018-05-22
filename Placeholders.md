@@ -1,7 +1,7 @@
 ## Placeholders
 ## `Config.yml file placeholders​`
      %newline% - Adds a new line.
-     %prefix% - The plugin prefix.
+     %prefix% - Plugin prefix.
      %staff-online% - Online staffs.
      %ping% - Player ping.
      %tps% - Current server tps. (Does not work in CraftBukkit versions.)
@@ -22,11 +22,11 @@
      %ip-address% - You IP address.
 ## `Messages.yml file placeholders​`
      %newline% - Adds a new line.
-     %prefix% - The plugin prefix.
-     %name% - Name.
+     %prefix% - Plugin prefix.
+     %name% - Player tab name.
      %max% - Max name character.
      %world% - World name.
-     %player% - The name of a given player.
+     %player% - Player name.
      %command% - When you type the command (example: /tablist), it writes the command to it.
      %args% - Subcommand argument.
      %perm% - Permission.
