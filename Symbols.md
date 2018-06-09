@@ -1,4 +1,4 @@
-## Symbols
+## `Symbols`
 <0> - •
 
 <1> - ➤
