@@ -12,7 +12,7 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/groups.y
        groups:
          '1':
            prefix:
-Prefix, that display on the player list.
+`Prefix, that display on the player list.`
 
 ## Suffix
 
@@ -20,7 +20,7 @@ Prefix, that display on the player list.
          '1':
            prefix: ''
            suffix:
-Suffix, that display on the player list.
+`Suffix, that display on the player list.`
 
 ## Permission, which is important
 
@@ -29,7 +29,7 @@ Suffix, that display on the player list.
            prefix: ''
            suffix: ''
            permission:
-IMPORTANT! Permissions should not be the same because they may have problems. No matter how the permission (permission.build) starts, just do not look similar to the others.
+`IMPORTANT! Permissions should not be the same because they may have problems. No matter how the permission (permission.build) starts, just do not look similar to the others.`
 
 ## Disable for op players
        groups:
@@ -38,4 +38,4 @@ IMPORTANT! Permissions should not be the same because they may have problems. No
            suffix: ''
            permission: ''
            disable-for-ops:
-# If this is true then op players will not display the group prefix and suffix in tablist.
+`If this is true then op players will not display the group prefix and suffix in tablist.`
