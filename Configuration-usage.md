@@ -25,9 +25,14 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
 
 **custom-variables** (Type: section) - Custom variables.
 
-**change-prefix-suffix-in-tablist** (Type: boolean) - Enables to change prefix & suffix in player tablist.
+**change-prefix-suffix-in-tablist:**
 
-**groups-refresh-interval** (Type: int) - Groups refresh interval. (In ticks!)
+       enable (Type: boolean) - Enables to change prefix & suffix in player tablist.
+       groups-refresh-interval (Type: int) - Groups refresh interval. (In ticks!)
+       changing-type (Type: string) - Types: scoreboard, namer
+         if scoreboard - max character is 16.
+         if namer - max character unlimited.
+      player-name-type (Type: string) - Types: name, displayname
 
 **ping-tab:**
 
