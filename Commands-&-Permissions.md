@@ -4,11 +4,12 @@
 
 < > = required arguments
 
+### Bukkit
 Command | Permission | Description | Default
 ------------ | ------------- | ------------- | -------------
 /tablist (or /tl) | tablist.plugininfo | Main plugin info. | varied
 /tl help | tablist.help | Help commands. | false
-/tl reload (or rl) | tablist.reload | Reload the config files. | op
+/tl reload (or rl) | tablist.reload | Reload the plugin. | op
 /tl disable | tablist.plugindisable | Disable the plugin. | op
 /tl toggle | tablist.toggle | Toggle usage. | false
 /tl toggle [on] | tablist.toggle.on | Toggle on the tab. | false
@@ -22,10 +23,19 @@ Command | Permission | Description | Default
 /tl fakeplayers (or fp) | tablist.fakeplayers | Fake player command usage. | false
 /tl fp add <_name_> | tablist.fakeplayers.add | Add a fake player. | false
 /tl fp remove <_name_> | tablist.fakeplayers.remove | Remove a fake player. | false
+### BungeeCord
+Command | Permission | Description | Default
+------------ | ------------- | ------------- | -------------
+/tablist | tablist.help | Help commands. | false
+/tablist reload (or rl) | tablist.reload | Reload the plugin. | false
+/tablist disable | tablist.disable | Disable the plugin. | false
 
 ## `Other Permissions`
+### Bukkit
 tablist.* - Allow all TabList permission.
 
 tablist.onlinestaff - Online staff permission for %staff-online% placeholder.
 
 tablist.cmd.tabcomplete - You can use [TAB] for commands. - default: false
+### BungeeCord
+-
