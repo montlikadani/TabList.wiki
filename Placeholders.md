@@ -1,4 +1,6 @@
 ## Placeholders
+### `Bukkit`
+
 ## `Config.yml file placeholders​`
      %newline% - Adds a new line.
      %prefix% - Plugin prefix.
@@ -36,3 +38,17 @@
 PlaceholderAPI placeholders: https://www.spigotmc.org/wiki/placeholderapi-placeholders/
 
 **These placeholders are not for all of the features!**
+
+### `Bungee`
+
+## `bungeeconfig.yml file placeholders​`
+     %max-players% - Max players.
+     %ping% - Player ping.
+     %player-name% - Player name.
+     %display-name% - Player display name.
+     %ip% - Server ip address.
+     %time% - Current time.
+     %server% - Current server.
+     %server-online% - Online players on the server.
+     %memory-used% - Memory used.
+     %memory-max% - Max memory.
