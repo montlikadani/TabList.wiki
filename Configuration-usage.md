@@ -1,4 +1,5 @@
 ## `Configuration usage`
+### `Bukkit`
 Full configuration: https://github.com/montlikadani/TabList/blob/master/config.yml
 
 > TYPES:
@@ -72,3 +73,26 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
          <world_name>:
            header (Type: stringlist) - This is the tab header message.
            footer (Type: stringlist) - This is the tab footer message.
+### `Bungee`
+Full configuration: https://github.com/montlikadani/TabList/blob/master/bungeeconfig.yml
+
+**time-format** (Type: string) - Time format.
+
+**tablist:**
+
+       enable - (Type: boolean) - Enables the tab.
+       refresh-interval (Type: int) - Tab update time interval (in milliseconds).
+       header (Type: stringlist) - This is the tab header message.
+       footer (Type: stringlist) - This is the tab footer message.
+       users:
+         <player>:
+           header (Type: stringlist) - This is the player tab header message.
+           footer (Type: stringlist) - This is the player tab footer message.
+       per-server:
+         <server>:
+           header (Type: stringlist) - This is the server tab header message.
+           footer (Type: stringlist) - This is the server tab footer message.
+           users:
+             <player>:
+               header (Type: stringlist) - This is the player tab header message.
+               footer (Type: stringlist) - This is the server tab footer message.
