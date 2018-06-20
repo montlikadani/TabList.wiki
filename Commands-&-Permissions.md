@@ -4,7 +4,7 @@
 
 < > = required arguments
 
-### Bukkit
+### `Bukkit`
 Command | Permission | Description | Default
 ------------ | ------------- | ------------- | -------------
 /tablist (or /tl) | tablist.plugininfo | Main plugin info. | varied
@@ -23,7 +23,7 @@ Command | Permission | Description | Default
 /tl fakeplayers (or fp) | tablist.fakeplayers | Fake player command usage. | false
 /tl fp add <_name_> | tablist.fakeplayers.add | Add a fake player. | false
 /tl fp remove <_name_> | tablist.fakeplayers.remove | Remove a fake player. | false
-### BungeeCord
+### `BungeeCord`
 Command | Permission | Description | Default
 ------------ | ------------- | ------------- | -------------
 /tablist | tablist.help | Help commands. | false
@@ -37,5 +37,5 @@ tablist.* - Allow all TabList permission.
 tablist.onlinestaff - Online staff permission for %staff-online% placeholder.
 
 tablist.cmd.tabcomplete - You can use [TAB] for commands. - default: false
-### BungeeCord
--
+### `BungeeCord`
+none
