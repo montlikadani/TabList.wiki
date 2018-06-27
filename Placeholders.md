@@ -46,6 +46,7 @@ PlaceholderAPI placeholders: https://www.spigotmc.org/wiki/placeholderapi-placeh
      %ping% - Player ping.
      %player-name% - Player name.
      %display-name% - Player display name.
+     %player-language% - Player current language.
      %ip% - Server ip address.
      %time% - Current time.
      %server% - Current server.
