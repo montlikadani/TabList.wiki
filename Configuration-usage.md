@@ -35,11 +35,17 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
          if namer - max character unlimited.
       player-name-type (Type: string) - Types: name, displayname
 
-**ping-tab:**
+**tablist-object-type:**
 
-       enable (Type: boolean) - Enable ping tab.
-       interval (Type: int) - Ping update interval.
-       disabled-worlds (Type: stringlist) - The names of the worlds that do not show the ping tab are here.
+       enable (Type: boolean) - Enable ping & health tab.
+       type (Type: string) - Tablist object type. (Types: ping, health)
+       object-settings:
+         ping:
+           update-interval (Type: int) - Ping update interval.
+           disabled-worlds (Type: stringlist) - The names of the worlds that do not show the ping tab are here.
+         health:
+           disabled-worlds (Type: stringlist) - In what worlds do you disable your health tab.
+           blacklisted-players (Type: stringlist) - Blacklisted players who do not show the icon beside the player's name in the tab.
 
 **tabname:**
 
@@ -54,12 +60,6 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
        blacklist-names (Type: stringlist) - Blacklisted names.
        enable-other-changed-name-message (Type: boolean) - Enable message.
        other-changed-name-message (Type: string) - Message.
-
-**health-tab:**
-
-       enable (Type: boolean) - Enables the tab on your health.
-       disabled-worlds (Type: stringlist) - In what worlds do you disable your health tab.
-       blacklisted-players (Type: stringlist) - Blacklisted players who do not show the icon beside the player's name in the tab.
 
 **tablist:**
 
