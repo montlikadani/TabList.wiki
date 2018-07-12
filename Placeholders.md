@@ -44,6 +44,9 @@ PlaceholderAPI placeholders: https://www.spigotmc.org/wiki/placeholderapi-placeh
 ## `bungeeconfig.yml file placeholders​`
      %max-players% - Max players.
      %ping% - Player ping.
+     %ram-used% - Server ram used.
+     %ram-free% - Server ram free.
+     %ram-max% - Server ram max.
      %player-name% - Player name.
      %display-name% - Player display name.
      %player-language% - Player current language.
@@ -51,5 +54,3 @@ PlaceholderAPI placeholders: https://www.spigotmc.org/wiki/placeholderapi-placeh
      %time% - Current time.
      %server% - Current server.
      %server-online% - Online players on the server.
-     %memory-used% - Memory used.
-     %memory-max% - Max memory.
