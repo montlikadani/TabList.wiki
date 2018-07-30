@@ -29,16 +29,18 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
 **change-prefix-suffix-in-tablist:**
 
        enable (Type: boolean) - Enables to change prefix & suffix in player tablist.
-       groups-refresh-interval (Type: int) - Groups refresh interval. (In ticks!)
+       refresh-interval (Type: int) - Refresh interval in seconds.
+       name-tag-visibility (Type: string) - Hide name tag visibility of the player.
+       use-external-scoreboard (Type: boolean) - You can only change it to false if you experience a problem by changing the group prefix and suffix.
        changing-type (Type: string) - Types: scoreboard, namer
-         if scoreboard - max character is 16.
+         if scoreboard - max character is 16 (if use 1.13 version max. 32).
          if namer - max character unlimited.
       player-name-type (Type: string) - Types: name, displayname
 
 **tablist-object-type:**
 
-       enable (Type: boolean) - Enable ping & health tab.
-       type (Type: string) - Tablist object type. (Types: ping, health)
+       enable (Type: boolean) - Enable ping, health tab & custom value.
+       type (Type: string) - Tablist object type. (Types: ping, health & custom)
        object-settings:
          ping:
            update-interval (Type: int) - Ping update interval.
@@ -46,6 +48,10 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
          health:
            disabled-worlds (Type: stringlist) - In what worlds do you disable your health tab.
            blacklisted-players (Type: stringlist) - Blacklisted players who do not show the icon beside the player's name in the tab.
+         custom:
+           custom-value (Type: string) - Custom value. (Use placeholders)
+           refresh-interval (Type: int) - Refresh interval.
+           disabled-worlds (Type: stringlist) - Which worlds do not show the custom value setting (world names)?
 
 **tabname:**
 
@@ -71,6 +77,11 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
        per-world:
          enable - (Type: boolean) - Enables per world tab.
          <world_name>:
+           header (Type: stringlist) - This is the tab header message.
+           footer (Type: stringlist) - This is the tab footer message.
+       per-player:
+         enable - (Type: boolean) - Enables per player tab.
+         <player_name>:
            header (Type: stringlist) - This is the tab header message.
            footer (Type: stringlist) - This is the tab footer message.
 ### `Bungee`
