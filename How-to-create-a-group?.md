@@ -3,6 +3,12 @@ You can create a group by naming, for example, 1, 2, 3 etc., but numbering shoul
 
 Full configuration: https://github.com/montlikadani/TabList/blob/master/groups.yml
 
+## Player groups
+       players:
+         yourname:
+           prefix: '&a<2>'
+           suffix: '&6You!'
+
 ## Numbering
        groups:
          '1':
