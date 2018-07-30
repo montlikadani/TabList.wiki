@@ -95,7 +95,7 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/bungeeco
        refresh-interval (Type: int) - Tab update time interval (in milliseconds).
        header (Type: stringlist) - This is the tab header message.
        footer (Type: stringlist) - This is the tab footer message.
-       users:
+       per-player:
          <player>:
            header (Type: stringlist) - This is the player tab header message.
            footer (Type: stringlist) - This is the player tab footer message.
@@ -103,7 +103,7 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/bungeeco
          <server>:
            header (Type: stringlist) - This is the server tab header message.
            footer (Type: stringlist) - This is the server tab footer message.
-           users:
+           per-player:
              <player>:
                header (Type: stringlist) - This is the player tab header message.
                footer (Type: stringlist) - This is the server tab footer message.
