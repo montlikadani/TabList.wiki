@@ -5,9 +5,10 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/groups.y
 
 ## Player groups
        players:
-         yourname:
+         examplename:
            prefix: '&a<2>'
            suffix: '&6You!'
+           sort-priority: 1 (sort priority on player list)
 
 ## Numbering
        groups:
