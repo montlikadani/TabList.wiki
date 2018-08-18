@@ -24,18 +24,30 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
 
 **time-format** (Type: string) - Time format.
 
+**ping-placeholder-format:**
+
+       enable (Type: boolean) - Enables the ping placeholder format. (%ping%)
+       good-ping:
+         color (Type: string) - Color of good ping.
+         amount (Type: int) - Amount of good ping.
+       medium-ping:
+         color (Type: string) - Color of medium ping.
+         amount (Type: int) - Amount of medium ping.
+       bad-ping (Type: string) - Color of bad ping.
+
 **custom-variables** (Type: section) - Custom variables.
 
 **change-prefix-suffix-in-tablist:**
 
        enable (Type: boolean) - Enables to change prefix & suffix in player tablist.
        refresh-interval (Type: int) - Refresh interval in seconds.
+       hide-group-when-player-vanished (Type: boolean) - Hide player group in tablist when the player is vanished?
+       hide-group-when-player-afk (Type: boolean) - Hide player group in tablist when the player is afk?
        name-tag-visibility (Type: string) - Hide name tag visibility of the player.
        use-external-scoreboard (Type: boolean) - You can only change it to false if you experience a problem by changing the group prefix and suffix.
        changing-type (Type: string) - Types: scoreboard, namer
          if scoreboard - max character is 16 (if use 1.13 version max. 32).
          if namer - max character unlimited.
-      player-name-type (Type: string) - Types: name, displayname
 
 **tablist-object-type:**
 
