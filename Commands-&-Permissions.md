@@ -21,6 +21,7 @@ Command | Permission | Description | Default
 /tl fakeplayers (or fp) | tablist.fakeplayers | Fake player command usage. | false
 /tl fp add <_name_> | tablist.fakeplayers.add | Add a fake player. | false
 /tl fp remove <_name_> | tablist.fakeplayers.remove | Remove a fake player. | false
+/tl fp list | tablist.fakeplayers.list | Lists all fake players. | false
 ### `BungeeCord`
 Command | Permission | Description | Default
 ------------ | ------------- | ------------- | -------------
