@@ -82,6 +82,7 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
 **tablist:**
 
        enable - (Type: boolean) - Enables the tab.
+       hide-tab-when-player-vanished - (Type: boolean) - Enables to hide the tab when the player vanished.
        disabled-worlds (Type: stringlist) - The names of the worlds that do not show the tab are here.
        interval (Type: int) - Tab update time interval.
        header (Type: stringlist) - This is the tab header message.
