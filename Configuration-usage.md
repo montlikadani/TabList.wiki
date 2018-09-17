@@ -89,12 +89,20 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
        footer (Type: stringlist) - This is the tab footer message.
        per-world:
          enable - (Type: boolean) - Enables per world tab.
+         enable-default-tab-if-world-not-specified - (Type: boolean) - Enables the default tab if the world not specified.
          <world_name>:
            header (Type: stringlist) - This is the tab header message.
            footer (Type: stringlist) - This is the tab footer message.
        per-player:
          enable - (Type: boolean) - Enables per player tab.
+         enable-default-tab-if-player-not-specified - (Type: boolean) - Enables the default tab if the player not specified.
          <player_name>:
+           header (Type: stringlist) - This is the tab header message.
+           footer (Type: stringlist) - This is the tab footer message.
+       per-group:
+         enable - (Type: boolean) - Enables per group tab.
+         enable-default-tab-if-player-not-specified - (Type: boolean) - Enables the default tab if the group not specified.
+         <groupname>:
            header (Type: stringlist) - This is the tab header message.
            footer (Type: stringlist) - This is the tab footer message.
 ### `Bungee`
