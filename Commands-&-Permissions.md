@@ -22,6 +22,7 @@ Command | Permission | Description | Default
 /tl fp add <_name_> | tablist.fakeplayers.add | Add a fake player. | false
 /tl fp remove <_name_> | tablist.fakeplayers.remove | Remove a fake player. | false
 /tl fp list | tablist.fakeplayers.list | Lists all fake players. | false
+/tl hideme | tablist.hideme | Hide yourself from other players. | false
 ### `BungeeCord`
 Command | Permission | Description | Default
 ------------ | ------------- | ------------- | -------------
