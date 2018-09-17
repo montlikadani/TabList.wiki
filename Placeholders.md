@@ -13,6 +13,7 @@
      %server-ram-used% - Used server ram
      %servername% - Server name
      %name% - Player tab name
+     %exp-to-level% - Exp to level
      %sender% - Sender name (Console or player)
      %xp% - XP level
      %level% - Player level
@@ -43,14 +44,17 @@ PlaceholderAPI placeholders: https://www.spigotmc.org/wiki/placeholderapi-placeh
 ### `Bungee`
 
 ## `bungeeconfig.yml file placeholders​`
-     %ping% - Player ping.
-     %ram-used% - Server ram used.
-     %ram-free% - Server ram free.
-     %ram-max% - Server ram max.
-     %player-name% - Player name.
-     %display-name% - Player display name.
-     %player-language% - Player current language.
-     %ip% - Server ip address.
-     %time% - Current time.
-     %server% - Current server.
-     %server-online% - Online players on the server.
+     %ping% - Player ping
+     %ram-used% - Server ram used
+     %ram-free% - Server ram free
+     %ram-max% - Server ram max
+     %bungee-online% - Current bungee online count
+     %player-country% - Current player country name
+     %bungee-motd% - Bungee motd
+     %player-name% - Player name
+     %display-name% - Player display name
+     %player-language% - Player current language
+     %ip% - Server ip address
+     %time% - Current time
+     %server% - Current server name
+     %server-online% - Online players on the server
