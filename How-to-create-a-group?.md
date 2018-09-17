@@ -1,4 +1,7 @@
 ## How to create a group?
+# Alert!
+**Someone could test it by setting up a couple of groups of 1..2..3 etc. and look at whether or not it is in the `order` (sort priority). If you have something to say, please write me somewhere.**
+
 You can create a group by naming, for example, 1, 2, 3 etc., but numbering should be in order!
 
 Full configuration: https://github.com/montlikadani/TabList/blob/master/groups.yml
@@ -37,12 +40,3 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/groups.y
            suffix: ''
            permission:
 `IMPORTANT! Permissions should not be the same because they may have problems. No matter how the permission (permission.build) starts, just do not look similar to the others.`
-
-## Disable for op players
-       groups:
-         '1':
-           prefix: ''
-           suffix: ''
-           permission: ''
-           disable-for-ops:
-`If this is true then op players will not display the group prefix and suffix in tablist.`
