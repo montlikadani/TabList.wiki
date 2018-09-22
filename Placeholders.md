@@ -45,6 +45,7 @@ PlaceholderAPI placeholders: https://www.spigotmc.org/wiki/placeholderapi-placeh
 
 ## `bungeeconfig.yml file placeholders​`
      %ping% - Player ping
+     \n - Adds a new line to tablist.
      %ram-used% - Server ram used
      %ram-free% - Server ram free
      %ram-max% - Server ram max
