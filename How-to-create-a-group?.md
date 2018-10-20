@@ -1,6 +1,4 @@
 ## How to create a group?
-# Alert!
-**Someone could test it by setting up a couple of groups of 1..2..3 etc. and look at whether or not it is in the `order` (sort priority). If you have something to say, please write me somewhere.**
 
 You can create a group by naming, for example, 1, 2, 3 etc., but numbering should be in order!
 
