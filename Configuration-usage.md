@@ -43,6 +43,7 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
        refresh-interval (Type: int) - Refresh interval in seconds.
        hide-group-when-player-vanished (Type: boolean) - Hide player group in tablist when the player is vanished?
        hide-group-when-player-afk (Type: boolean) - Hide player group in tablist when the player is afk?
+       use-essentials-nickname (Type: boolean) - Change player tab name to Essentials nick name.
        name-tag-visibility (Type: string) - Hide name tag visibility of the player.
        use-external-scoreboard (Type: boolean) - You can only change it to false if you experience a problem by changing the group prefix and suffix.
        changing-type (Type: string) - Types: scoreboard, namer
@@ -68,6 +69,7 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
 **tabname:**
 
        enable (Type: boolean) - Enables to change the player tab name.
+       use-essentials-nickname (Type: boolean) - Change player tab name to Essentials nick name.
        max-name-length (Type: int) - Max letters allowed in tab name.
        clear-player-tabname-on-quit (Type: boolean) - Clear player tab name on server left.
        enable-color-code (Type: boolean) - Enables color coding for tab names. ("&")
