@@ -2,6 +2,7 @@
 ### `Bukkit`
 
 ## `Config.yml file placeholders​`
+     %anim:animName% - Animation name by added in animCreate.yml file.
      %newline% - Adds a new line.
      %prefix% - Plugin prefix
      %staff-online% - Online staffs
