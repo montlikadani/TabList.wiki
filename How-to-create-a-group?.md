@@ -14,7 +14,7 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/groups.y
 ## Numbering
        groups:
          '1':
-`The order counts!`
+`The order of numbers is important!`
 
 ## Prefix
        groups:
