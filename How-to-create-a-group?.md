@@ -2,6 +2,8 @@ Setting
 ---
 Full configuration: https://github.com/montlikadani/TabList/blob/master/groups.yml
 
+To create file you need to **enable** the `change-prefix-suffix-in-tablist.enable` boolean.
+
 You can create groups without limit, without writing a name in the first place of the section, but a number (**the order of the number is important**). For example:
 ```
 groups:
