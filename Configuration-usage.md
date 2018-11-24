@@ -18,7 +18,7 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
 
 **per-world-player-list** (Type: boolean) - Different playerlist in different world.
 
-**remove-npc-name-from-tab** (Type: boolean) - Remove the NPC name from the tab.
+**remove-npc-name-from-tab** (Type: boolean) - Remove the NPC name from the tab. (Ignoring when the Citizens plugin has installed)
 
 **enable-fake-players** (Type: boolean) - Fake players that are on the tab.
 
