@@ -4,36 +4,52 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/groups.y
 
 To create file you need to **enable** the `change-prefix-suffix-in-tablist.enable` boolean.
 
-You can create groups without limit, without writing a name in the first place of the section, but a number (**the order of the number is important**). For example:
+You can create groups without limit, you can write anything for the group name. For example:
 ```
 groups:
-  '1':
+  mod:
     prefix: ''
     suffix: ''
     permission: ''
+    priority: 1
   '2':
     prefix: ''
   ......
 ```
 The next is that if you do not want a prefix or suffix format, simply set it as follows:
 ```
-  '1':
+  mod:
     prefix: ''
     suffix: ''
 ```
 The next and most important thing is that the player gets the group format:
 The permission setting is:
 ```
-  '1':
-    prefix: ''
-    suffix: ''
-    permission: 'groups.admin'
-  '2':
+  mod:
     prefix: ''
     suffix: ''
     permission: 'groups.mod'
+  '2':
+    prefix: ''
+    suffix: ''
+    permission: 'groups.admin'
 ```
 In this case, there is no similarity and do not be left behind. If it is similar or does not exist, problems may arise.
+
+The following can be arranged by groups if 2 or more players are available on the server (This is still under test):
+```
+  mod:
+    prefix: ''
+    suffix: ''
+    permission: 'groups.mod'
+    priority: 2
+  '2':
+    prefix: ''
+    suffix: ''
+    permission: 'groups.admin'
+    priority: 1
+```
+You can write the priority number back. If you do not want to sort the groups, remove them instantly.
 
 Other
 ---
