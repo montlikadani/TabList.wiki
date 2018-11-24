@@ -7,7 +7,7 @@
 ### `Bukkit`
 Command | Permission | Description | Default
 ------------ | ------------- | ------------- | -------------
-/tablist (or /tl) | tablist.plugininfo | Main plugin info. | varied
+/tablist (or /tl) | tablist.plugininfo | Main plugin info. | false
 /tl help | tablist.help | Help commands. | false
 /tl reload (or rl) | tablist.reload | Reload the plugin. | op
 /tl disable | tablist.plugindisable | Disable the plugin. | op
