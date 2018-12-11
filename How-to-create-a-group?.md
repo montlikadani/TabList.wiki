@@ -4,7 +4,10 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/groups.y
 
 To create file you need to **enable** the `change-prefix-suffix-in-tablist.enable` boolean.
 
-You can create groups without limit, you can write anything for the group name. For example:
+### How can I create a group?
+You can create groups without limit, you can write anything for the group name.
+
+**Example**
 ```
 groups:
   mod:
@@ -53,10 +56,9 @@ You can write the priority number back. If you do not want to sort the groups, r
 
 Other
 ---
-
 ### Player groups
        players:
          examplename:
-           prefix: '&a<2>'
-           suffix: '&6You!'
+           prefix: '&a<2>&6'
+           suffix: '&a<2>'
            sort-priority: 1 (sort priority on player list)
