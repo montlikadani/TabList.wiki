@@ -110,7 +110,8 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
 ### `Bungee`
 Full configuration: https://github.com/montlikadani/TabList/blob/master/bungeeconfig.yml
 
-**time-format** (Type: string) - Time format.
+**time-format** (Type: string) - Time format
+**date-format** (Type: string) - Date format
 
 **tablist:**
 
