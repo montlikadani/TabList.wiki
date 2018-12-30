@@ -10,7 +10,7 @@ Command | Permission | Description | Default
 /tablist (or /tl) | tablist.plugininfo | Main plugin info. | false
 /tl help | tablist.help | Help commands. | false
 /tl reload (or rl) | tablist.reload | Reload the plugin. | op
-/tl disable | tablist.plugindisable | Disable the plugin. | op
+/tl disable | tablist.disable | Disable the plugin. | op
 /tl toggle | tablist.toggle | Toggle on/off the tab. | false
 /tabname (or /tname) <_name_> | tablist.tabname | Change your tab name. | false
 /tname [player] [name] | tablist.tabname.other | Change other tab name. | false
@@ -36,7 +36,5 @@ Command | Permission | Description | Default
 tablist.* - Allow all TabList permission.
 
 tablist.onlinestaff - Online staff permission for %staff-online% placeholder.
-
-tablist.cmd.tabcomplete - You can use [TAB] for commands. - default: false
 ### `BungeeCord`
 none
