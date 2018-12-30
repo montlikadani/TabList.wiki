@@ -17,6 +17,8 @@
      %exp-to-level% - Exp to level
      %sender% - Sender name (Console or player)
      %xp% - XP level
+     %time% - Current time
+     %date% - Current date
      %level% - Player level
      %mc-version% - Minecraft version
      %motd% - Server motd
@@ -58,5 +60,6 @@ PlaceholderAPI placeholders: https://www.spigotmc.org/wiki/placeholderapi-placeh
      %player-language% - Player current language
      %ip% - Server ip address
      %time% - Current time
+     %date% - Current date
      %server% - Current server name
      %server-online% - Online players on the server
