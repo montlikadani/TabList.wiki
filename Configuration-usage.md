@@ -22,7 +22,9 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
 
 **enable-fake-players** (Type: boolean) - Fake players that are on the tab.
 
-**time-format** (Type: string) - Time format.
+**time-format** (Type: string) - Time format
+
+**date-format** (Type: string) - Date format
 
 **ping-placeholder-format:**
 
@@ -53,7 +55,7 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
 **tablist-object-type:**
 
        enable (Type: boolean) - Enable ping, health tab & custom value.
-       type (Type: string) - Tablist object type. (Types: ping, health & custom)
+       type (Type: string) - Tablist object type. (Types: ping, health)
        object-settings:
          ping:
            update-interval (Type: int) - Ping update interval.
@@ -61,10 +63,6 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
          health:
            disabled-worlds (Type: stringlist) - In what worlds do you disable your health tab.
            blacklisted-players (Type: stringlist) - Blacklisted players who do not show the icon beside the player's name in the tab.
-         custom:
-           custom-value (Type: string) - Custom value. (Use placeholders)
-           refresh-interval (Type: int) - Refresh interval.
-           disabled-worlds (Type: stringlist) - Which worlds do not show the custom value setting (world names)?
 
 **tabname:**
 
@@ -95,6 +93,12 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
          <world_name>:
            header (Type: stringlist) - This is the tab header message.
            footer (Type: stringlist) - This is the tab footer message.
+           per-player:
+             enable - (Type: boolean) - Enables per player tab in the specified world.
+             enable-default-tab-if-player-not-specified - (Type: boolean) - Enables the default tab if the player not specified.
+             <player_name>:
+               header (Type: stringlist) - This is the tab header message.
+               footer (Type: stringlist) - This is the tab footer message.
        per-player:
          enable - (Type: boolean) - Enables per player tab.
          enable-default-tab-if-player-not-specified - (Type: boolean) - Enables the default tab if the player not specified.
