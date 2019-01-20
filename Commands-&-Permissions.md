@@ -23,6 +23,9 @@ Command | Permission | Description | Default
 /tl fp remove <_name_> | tablist.fakeplayers.remove | Remove a fake player. | false
 /tl fp list | tablist.fakeplayers.list | Lists all fake players. | false
 /tl hideme | tablist.hideme | Hide yourself from other players. | false
+/tl setprefix <_player_> <_prefix_> | tablist.setprefix | Sets the specified player prefix. | false
+/tl setsuffix <_player_> <_suffix_> | tablist.setsuffix | Sets the specified player suffix. | false
+/tl removeplayer <_player_> | tablist.removeplayer | Removes the specified player prefix/suffix. | false
 ### `BungeeCord`
 Command | Permission | Description | Default
 ------------ | ------------- | ------------- | -------------
