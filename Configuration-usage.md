@@ -63,6 +63,10 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
          health:
            disabled-worlds (Type: stringlist) - In what worlds do you disable your health tab.
            blacklisted-players (Type: stringlist) - Blacklisted players who do not show the icon beside the player's name in the tab.
+         custom:
+           custom-value (Type: string) - Custom value to set the integer to tablist.
+           refresh-interval (Type: int) - Custom object refresh time in seconds.
+           disabled-worlds (Type: stringlist) - The names of the worlds that do not show the ping tab are here.
 
 **tabname:**
 
