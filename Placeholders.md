@@ -13,6 +13,7 @@
      %server-ram-max% - Max server ram
      %server-ram-used% - Used server ram
      %servername% - Server name
+     %vanished-players% - Amount of vanished players that are online
      %name% - Player tab name
      %exp-to-level% - Exp to level
      %sender% - Sender name (Console or player)
@@ -36,6 +37,7 @@
      %command% - When you type the command (example: /tablist), it writes the command to it.
      %args% - Subcommand argument
      %perm% - Permission
+     %tag% - Specified prefix/suffix tag
      %sender% - Sender (console or player)
      %subcmd% - Unknown sub-command
      %amount% - Amount of fake players.
