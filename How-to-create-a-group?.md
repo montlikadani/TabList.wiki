@@ -39,7 +39,7 @@ The permission setting is:
 ```
 In this case, there is no similarity and do not be left behind. If it is similar or does not exist, problems may arise.
 
-The following can be arranged by groups if 2 or more players are available on the server (This is still under test):
+The following can be arranged by groups if 2 or more players are available on the server:
 ```
   mod:
     prefix: ''
