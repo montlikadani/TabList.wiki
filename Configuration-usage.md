@@ -164,7 +164,7 @@ Enables the player to change the color to be set if the player has not specified
        disabled-worlds - Worlds can be disabled to use tab name command.
        blacklist-names - Blacklisted names that the player not use.
 
-## Tablist usage moved to [TabList Usage](https://github.com/montlikadani/TabList/wiki/TabList_Usage).
+## Tablist usage moved to [TabList Usage](https://github.com/montlikadani/TabList/wiki/TabList-Usage).
 
 ### `Bungee`
 Full configuration: https://github.com/montlikadani/TabList/blob/master/bungeeconfig.yml
@@ -175,4 +175,4 @@ This allows you to specify the time for the %time% placeholder.
 ### date-format
 This allows you to specify the date for the %date% placeholder.
 
-## Tablist usage moved to [TabList Usage](https://github.com/montlikadani/TabList/wiki/TabList_Usage).
+## Tablist usage moved to [TabList Usage](https://github.com/montlikadani/TabList/wiki/TabList-Usage).
