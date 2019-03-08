@@ -26,6 +26,9 @@
      %max-players% - Max players
      %online-players% - Online players
      %ip-address% - You IP address
+PlaceholderAPI placeholders: https://www.spigotmc.org/wiki/placeholderapi-placeholders/
+- **These placeholders are not work for all options!**
+
 ## `Messages.yml file placeholders​`
      %newline% - Adds a new line.
      %prefix% - Plugin prefix
@@ -42,9 +45,6 @@
      %subcmd% - Unknown sub-command
      %amount% - Amount of fake players.
      %target% - Target name
-PlaceholderAPI placeholders: https://www.spigotmc.org/wiki/placeholderapi-placeholders/
-
-**These placeholders are not for all of the features!**
 
 ### `Bungee`
 
@@ -54,6 +54,7 @@ PlaceholderAPI placeholders: https://www.spigotmc.org/wiki/placeholderapi-placeh
      %ram-used% - Server ram used
      %ram-free% - Server ram free
      %ram-max% - Server ram max
+     %max-players% - Maximum players that specified in the bungeecord config
      %bungee-online% - Current bungee online count
      %player-country% - Current player country name
      %bungee-motd% - Bungee motd
