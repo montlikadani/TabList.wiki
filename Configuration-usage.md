@@ -2,55 +2,105 @@
 ### `Bukkit`
 Full configuration: https://github.com/montlikadani/TabList/blob/master/config.yml
 
-> TYPES:
+# Index
+### Settings
+- [placeholderapi](https://github.com/montlikadani/TabList/wiki/Configuration#placeholderapi)
+- [per-world-player-list](https://github.com/montlikadani/TabList/wiki/Configuration#per-world-player-list)
+- [remove-npc-name-from-tab](https://github.com/montlikadani/TabList/wiki/Configuration#remove-npc-name-from-tab)
+- [fake-players](https://github.com/montlikadani/TabList/wiki/Configuration#fake-players)
+- [ignore-vanished-players-in-online-players](https://github.com/montlikadani/TabList/wiki/Configuration#ignore-vanished-players-in-online-players)
+- [hide-player-from-tab-when-afk](https://github.com/montlikadani/TabList/wiki/Configuration#hide-player-from-tab-when-afk)
+- [time-format](https://github.com/montlikadani/TabList/wiki/Configuration#time-format)
+- [date-format](https://github.com/montlikadani/TabList/wiki/Configuration#date-format)
+- [ping-placeholder-format](https://github.com/montlikadani/TabList/wiki/Configuration#ping-placeholder-format)
+  - [good-ping](https://github.com/montlikadani/TabList/wiki/Configuration#good-ping)
+  - [medium-ping](https://github.com/montlikadani/TabList/wiki/Configuration#medium-ping)
+  - [bad-ping](https://github.com/montlikadani/TabList/wiki/Configuration#bad-ping)
+- [custom-variables](https://github.com/montlikadani/TabList/wiki/Configuration#custom-variables)
+- [change-prefix-suffix-in-tablist](https://github.com/montlikadani/TabList/wiki/Configuration#change-prefix-suffix-in-tablist)
+  - [refresh-interval](https://github.com/montlikadani/TabList/wiki/Configuration#refresh-interval)
+  - [hide-group-when-player-vanished](https://github.com/montlikadani/TabList/wiki/Configuration#hide-group-when-player-vanished)
+  - [hide-group-when-player-afk](https://github.com/montlikadani/TabList/wiki/Configuration#hide-group-when-player-afk)
+  - [use-essentials-nickname](https://github.com/montlikadani/TabList/wiki/Configuration#use-essentials-nickname)
+  - [name-tag-visibility](https://github.com/montlikadani/TabList/wiki/Configuration#name-tag-visibility)
+  - [use-external-scoreboard](https://github.com/montlikadani/TabList/wiki/Configuration#use-external-scoreboard)
+  - [changing-type](https://github.com/montlikadani/TabList/wiki/Configuration#changing-type)
 
->      string - message
+# Descriptions
+### placeholderapi
+This allows you to enable PlaceholderAPI compatibility to use all placeholders that found in PAPI.
 
->      boolean - true/false
+> **[PAPI placeholders](https://www.spigotmc.org/wiki/placeholderapi-placeholders/)**
 
->      int - integer
+### per-world-player-list
+This allows you to display different tabs in different worlds.
 
->      stringlist - string list
+### remove-npc-name-from-tab
+Allows you to remove NPC names from the tablist after a few seconds. This will be ignored if you use a Citizens plugin.
 
->      section - configuration section
+### fake-players
+Allows, to create fake players that only appear in the tablist.
 
-**placeholderapi** (Type: boolean) - Use the PlaceholderAPI plugin for the plugin.
+### ignore-vanished-players-in-online-players
+Allows, when you use the %online-players% placeholder, then counts hidden players in the placeholder or not.
 
-**per-world-player-list** (Type: boolean) - Different playerlist in different world.
+### hide-player-from-tab-when-afk
+This allows the player to hide from the tablist when the player is in afk.
 
-**remove-npc-name-from-tab** (Type: boolean) - Remove the NPC name from the tab. (Ignoring when the Citizens plugin has installed)
+⚠️ Attention!
+This requires the Essentials plugin.
+At this point, when the player is no longer afk, will not reset him to the tablist so the player will not appear.
 
-**enable-fake-players** (Type: boolean) - Fake players that are on the tab.
+### time-format
+This allows you to specify the time for the %time% placeholder.
 
-**time-format** (Type: string) - Time format
+### date-format
+This allows you to specify the date for the %date% placeholder.
 
-**date-format** (Type: string) - Date format
+### ping-placeholder-format
+This allows you to specify the %ping% placeholder for how many values to change the color to a specific color.
 
-**ping-placeholder-format:**
+### good-ping:
+     color - Color of good ping.
+     amount - Amount of good ping.
 
-       enable (Type: boolean) - Enables the ping placeholder format. (%ping%)
-       good-ping:
-         color (Type: string) - Color of good ping.
-         amount (Type: int) - Amount of good ping.
-       medium-ping:
-         color (Type: string) - Color of medium ping.
-         amount (Type: int) - Amount of medium ping.
-       bad-ping (Type: string) - Color of bad ping.
+### medium-ping:
+     color - Color of medium ping.
+     amount - Amount of medium ping.
 
-**custom-variables** (Type: section) - Custom variables.
+### bad-ping
+Color of bad ping. (The bad ping value cannot be changed because if the ping value is greater than the medium value, it changes to the given color.)
 
-**change-prefix-suffix-in-tablist:**
+### custom-variables
+Here you can create custom placeholders that are text formats.
 
-       enable (Type: boolean) - Enables to change prefix & suffix in player tablist.
-       refresh-interval (Type: int) - Refresh interval in seconds.
-       hide-group-when-player-vanished (Type: boolean) - Hide player group in tablist when the player is vanished?
-       hide-group-when-player-afk (Type: boolean) - Hide player group in tablist when the player is afk?
-       use-essentials-nickname (Type: boolean) - Change player tab name to Essentials nick name.
-       name-tag-visibility (Type: string) - Hide name tag visibility of the player.
-       use-external-scoreboard (Type: boolean) - You can only change it to false if you experience a problem by changing the group prefix and suffix.
-       changing-type (Type: string) - Types: scoreboard, namer
-         if scoreboard - max character is 16 (if use 1.13 version max. 32).
-         if namer - max character unlimited.
+### change-prefix-suffix-in-tablist
+Allows you to use the prefix & suffix on the tablist.
+
+### refresh-interval
+Timed update of groups on the tablist.
+
+### hide-group-when-player-vanished
+Allows you to hide the set group when the player is in vanish state.
+
+### hide-group-when-player-afk
+Allows you to hide the set group when the player is in afk.
+
+### use-essentials-nickname
+Allows you to use the nickname set by Essentials.
+
+### name-tag-visibility
+Allows you to hide the name tag for the player.
+
+### use-external-scoreboard
+Allows you to use the external scoreboard. You should change this to false when the user experiences some kind of error in changing the groups.
+
+### changing-type
+Scoreboard changing type. In this function, if the string value is namer, the sort priority does not work.
+
+If you have a scoreboard value: between versions 1.8-1.12 the maximum usable character is 16 if you use version 1.13 and above for max. can be used between 32 or 64 characters.
+
+If you are at the namer value: the character limit is undefined so any number of characters can fit.
 
 **tablist-object-type:**
 
