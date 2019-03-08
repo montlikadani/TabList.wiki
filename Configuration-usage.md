@@ -34,6 +34,8 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
   - [clear-player-tabname-on-quit](https://github.com/montlikadani/TabList/wiki/Configuration#clear-player-tabname-on-quit)
   - [enable-color-code](https://github.com/montlikadani/TabList/wiki/Configuration#enable-color-code)
   - [default-color](https://github.com/montlikadani/TabList/wiki/Configuration#default-color)
+## Bungee
+- [settings](https://github.com/montlikadani/TabList/wiki/Configuration#bungee)
 
 # Descriptions
 ### placeholderapi
@@ -161,29 +163,17 @@ Enables the player to change the color to be set if the player has not specified
        disabled-worlds - Worlds can be disabled to use tab name command.
        blacklist-names - Blacklisted names that the player not use.
 
-Tablist usage moved to [TabList Usage](https://github.com/montlikadani/TabList/wiki/TabList_Usage).
+## Tablist usage moved to [TabList Usage](https://github.com/montlikadani/TabList/wiki/TabList_Usage).
 
 ### `Bungee`
 Full configuration: https://github.com/montlikadani/TabList/blob/master/bungeeconfig.yml
 
-**time-format** (Type: string) - Time format
-**date-format** (Type: string) - Date format
+**time-format**
 
-**tablist:**
+This allows you to specify the time for the %time% placeholder.
 
-       enable - (Type: boolean) - Enables the tab.
-       refresh-interval (Type: int) - Tab update time interval (in milliseconds).
-       header (Type: stringlist) - This is the tab header message.
-       footer (Type: stringlist) - This is the tab footer message.
-       per-player:
-         <player>:
-           header (Type: stringlist) - This is the player tab header message.
-           footer (Type: stringlist) - This is the player tab footer message.
-       per-server:
-         <server>:
-           header (Type: stringlist) - This is the server tab header message.
-           footer (Type: stringlist) - This is the server tab footer message.
-           per-player:
-             <player>:
-               header (Type: stringlist) - This is the player tab header message.
-               footer (Type: stringlist) - This is the server tab footer message.
+**date-format**
+
+This allows you to specify the date for the %date% placeholder.
+
+## Tablist usage moved to [TabList Usage](https://github.com/montlikadani/TabList/wiki/TabList_Usage).
