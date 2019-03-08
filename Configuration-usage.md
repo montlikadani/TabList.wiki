@@ -35,7 +35,8 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
   - [enable-color-code](https://github.com/montlikadani/TabList/wiki/Configuration-usage#enable-color-code)
   - [default-color](https://github.com/montlikadani/TabList/wiki/Configuration-usage#default-color)
 ## Bungee
-- [settings](https://github.com/montlikadani/TabList/wiki/Configuration-usage#bungee)
+- [time-format](https://github.com/montlikadani/TabList/wiki/Configuration-usage#time-format-1)
+- [date-format](https://github.com/montlikadani/TabList/wiki/Configuration-usage#date-format-1)
 
 # Descriptions
 ### placeholderapi
@@ -168,12 +169,10 @@ Enables the player to change the color to be set if the player has not specified
 ### `Bungee`
 Full configuration: https://github.com/montlikadani/TabList/blob/master/bungeeconfig.yml
 
-**time-format**
-
+### time-format
 This allows you to specify the time for the %time% placeholder.
 
-**date-format**
-
+### date-format
 This allows you to specify the date for the %date% placeholder.
 
 ## Tablist usage moved to [TabList Usage](https://github.com/montlikadani/TabList/wiki/TabList_Usage).
