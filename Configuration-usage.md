@@ -25,6 +25,15 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
   - [name-tag-visibility](https://github.com/montlikadani/TabList/wiki/Configuration#name-tag-visibility)
   - [use-external-scoreboard](https://github.com/montlikadani/TabList/wiki/Configuration#use-external-scoreboard)
   - [changing-type](https://github.com/montlikadani/TabList/wiki/Configuration#changing-type)
+- [tablist-object-type](https://github.com/montlikadani/TabList/wiki/Configuration#tablist-object-type)
+  - [type](https://github.com/montlikadani/TabList/wiki/Configuration#type)
+  - [object-settings](https://github.com/montlikadani/TabList/wiki/Configuration#object-settings)
+- [tabname](https://github.com/montlikadani/TabList/wiki/Configuration#tabname)
+  - [use-essentials-nickname](https://github.com/montlikadani/TabList/wiki/Configuration#use-essentials-nickname)
+  - [max-name-length](https://github.com/montlikadani/TabList/wiki/Configuration#max-name-length)
+  - [clear-player-tabname-on-quit](https://github.com/montlikadani/TabList/wiki/Configuration#clear-player-tabname-on-quit)
+  - [enable-color-code](https://github.com/montlikadani/TabList/wiki/Configuration#enable-color-code)
+  - [default-color](https://github.com/montlikadani/TabList/wiki/Configuration#default-color)
 
 # Descriptions
 ### placeholderapi
@@ -102,69 +111,58 @@ If you have a scoreboard value: between versions 1.8-1.12 the maximum usable cha
 
 If you are at the namer value: the character limit is undefined so any number of characters can fit.
 
-**tablist-object-type:**
+### tablist-object-type
+Allows you to display the current health or ping value next to the player's name.
 
-       enable (Type: boolean) - Enable ping, health tab & custom value.
-       type (Type: string) - Tablist object type. (Types: ping, health)
-       object-settings:
-         ping:
-           update-interval (Type: int) - Ping update interval.
-           disabled-worlds (Type: stringlist) - The names of the worlds that do not show the ping tab are here.
-         health:
-           disabled-worlds (Type: stringlist) - In what worlds do you disable your health tab.
-           blacklisted-players (Type: stringlist) - Blacklisted players who do not show the icon beside the player's name in the tab.
-         custom:
-           custom-value (Type: string) - Custom value to set the integer to tablist.
-           refresh-interval (Type: int) - Custom object refresh time in seconds.
-           disabled-worlds (Type: stringlist) - The names of the worlds that do not show the ping tab are here.
+### type
+Types of tablist object.
 
-**tabname:**
+Types: ping, health, custom
 
-       enable (Type: boolean) - Enables to change the player tab name.
-       use-essentials-nickname (Type: boolean) - Change player tab name to Essentials nick name.
-       max-name-length (Type: int) - Max letters allowed in tab name.
-       clear-player-tabname-on-quit (Type: boolean) - Clear player tab name on server left.
-       enable-color-code (Type: boolean) - Enables color coding for tab names. ("&")
-       default-color:
-         enable (Type: boolean) - Enables default color. (If the player has not written a color code, this color will be given by default.)
-         color (Type: string) - Default color code.
-       disabled-worlds (Type: stringlist) - Worlds can be disabled to use tab name.
-       blacklist-names (Type: stringlist) - Blacklisted names.
-       enable-other-changed-name-message (Type: boolean) - Enable message.
-       other-changed-name-message (Type: string) - Message.
+> ping - displays the player's current ping value
 
-**tablist:**
+> health - displays the player's current health duration
 
-       enable - (Type: boolean) - Enables the tab.
-       hide-tab-when-player-vanished - (Type: boolean) - Enables to hide the tab when the player vanished.
-       disabled-worlds (Type: stringlist) - The names of the worlds that do not show the tab are here.
-       interval (Type: int) - Tab update time interval.
-       header (Type: stringlist) - This is the tab header message.
-       footer (Type: stringlist) - This is the tab footer message.
-       per-world:
-         enable - (Type: boolean) - Enables per world tab.
-         enable-default-tab-if-world-not-specified - (Type: boolean) - Enables the default tab if the world not specified.
-         <world_name>:
-           header (Type: stringlist) - This is the tab header message.
-           footer (Type: stringlist) - This is the tab footer message.
-           per-player:
-             enable - (Type: boolean) - Enables per player tab in the specified world.
-             enable-default-tab-if-player-not-specified - (Type: boolean) - Enables the default tab if the player not specified.
-             <player_name>:
-               header (Type: stringlist) - This is the tab header message.
-               footer (Type: stringlist) - This is the tab footer message.
-       per-player:
-         enable - (Type: boolean) - Enables per player tab.
-         enable-default-tab-if-player-not-specified - (Type: boolean) - Enables the default tab if the player not specified.
-         <player_name>:
-           header (Type: stringlist) - This is the tab header message.
-           footer (Type: stringlist) - This is the tab footer message.
-       per-group:
-         enable - (Type: boolean) - Enables per group tab.
-         enable-default-tab-if-player-not-specified - (Type: boolean) - Enables the default tab if the group not specified.
-         <groupname>:
-           header (Type: stringlist) - This is the tab header message.
-           footer (Type: stringlist) - This is the tab footer message.
+> custom - you can use any placeholder in ONLY interval format (example:% player_ping%: 5, NOT double number like this: 5.6)
+
+### object-settings
+Settings for ping, health or custom objects.
+
+    ping:
+      update-interval - Ping update interval in seconds.
+      disabled-worlds - The names of the worlds that do not show the ping tab are here.
+    health:
+      disabled-worlds - In what worlds do you disable your health tab.
+      blacklisted-players - Blacklisted players who do not show the icon beside the player's name in the tab.
+    custom:
+      custom-value - Custom value to set the integer to tablist.
+      refresh-interval - Custom object refresh time in seconds.
+      disabled-worlds - The names of the worlds that do not show the ping tab are here.
+
+### tabname
+Allows you to use tab name to change player name on tablist.
+
+### use-essentials-nickname
+Allows you to use the nickname set by Essentials.
+
+### max-name-length
+Value that determines the maximum number of characters that can be written so that there is no leakage on the tablist.
+
+### clear-player-tabname-on-quit
+Allows you to delete the player-defined name that is saved in the database.
+
+### enable-color-code
+Allows the player to use color codes for his name.
+
+### default-color
+Enables the player to change the color to be set if the player has not specified a color for his name.
+
+       color - Default color code.
+       disabled-worlds - Worlds can be disabled to use tab name command.
+       blacklist-names - Blacklisted names that the player not use.
+
+Tablist usage moved to [TabList Usage](https://github.com/montlikadani/TabList/wiki/TabList_Usage).
+
 ### `Bungee`
 Full configuration: https://github.com/montlikadani/TabList/blob/master/bungeeconfig.yml
 
