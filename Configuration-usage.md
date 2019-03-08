@@ -29,7 +29,7 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
   - [type](https://github.com/montlikadani/TabList/wiki/Configuration-usage#type)
   - [object-settings](https://github.com/montlikadani/TabList/wiki/Configuration-usage#object-settings)
 - [tabname](https://github.com/montlikadani/TabList/wiki/Configuration-usage#tabname)
-  - [use-essentials-nickname](https://github.com/montlikadani/TabList/wiki/Configuration-usage#use-essentials-nickname)
+  - [use-essentials-nickname](https://github.com/montlikadani/TabList/wiki/Configuration-usage#use-essentials-nickname-1)
   - [max-name-length](https://github.com/montlikadani/TabList/wiki/Configuration-usage#max-name-length)
   - [clear-player-tabname-on-quit](https://github.com/montlikadani/TabList/wiki/Configuration-usage#clear-player-tabname-on-quit)
   - [enable-color-code](https://github.com/montlikadani/TabList/wiki/Configuration-usage#enable-color-code)
