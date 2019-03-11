@@ -63,11 +63,7 @@ Example
 
      tablist:
        per-world:
-         lobby:
-           header:
-           - "&aThis is a per-world plugin."
-           footer:
-           - "&cThis is a footer."
+         enable: true
 
 **How do I create the "world" named tablist?**
 
