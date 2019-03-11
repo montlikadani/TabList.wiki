@@ -105,11 +105,12 @@ Example
        per-world:
          lobby:
            per-group:
-             header:
-             - "&aThis is a per-world group plugin."
-             footer:
-             - "&cThis is a footer."
-             - "&8Rank: &e%vault_rank%"
+             MyGroup:
+               header:
+               - "&aThis is a per-world group plugin."
+               footer:
+               - "&cThis is a footer."
+               - "&8Rank: &e%vault_rank%"
 
 **How do I create a per-player tablist with named me?**
 
