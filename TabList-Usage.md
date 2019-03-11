@@ -79,7 +79,7 @@ Example
            footer:
            - "&cThis is a footer."
 
-*How do I create a per-world player tablist with named another player?**
+**How do I create a per-world player tablist with named another player?**
 
 Enter the name of the world that you want, and specify the player name.
 
@@ -95,7 +95,7 @@ Example
              - "&cThis is a footer."
              - "&8Your name:&c %player_name%"
 
-*How do I create a per-world group tablist with named a group?**
+**How do I create a per-world group tablist with named a group?**
 
 Enter the name of the world that you want, and specify the group name.
 
