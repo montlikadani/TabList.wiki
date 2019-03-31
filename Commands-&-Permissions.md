@@ -25,6 +25,7 @@ Command | Permission | Description | Default
 /tl hideme | tablist.hideme | Hide yourself from other players. | false
 /tl setprefix <_player_> <_prefix_> | tablist.setprefix | Sets the specified player prefix. | false
 /tl setsuffix <_player_> <_suffix_> | tablist.setsuffix | Sets the specified player suffix. | false
+/tl setpriority <_player_> <_priority_> | tablist.setpriority | Sets the specified player sorting priority. | false
 /tl removeplayer <_player_> | tablist.removeplayer | Removes the specified player prefix/suffix. | false
 ### `BungeeCord`
 Command | Permission | Description | Default
