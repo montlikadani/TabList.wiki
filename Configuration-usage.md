@@ -6,7 +6,6 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
 ### Settings
 - [placeholderapi](https://github.com/montlikadani/TabList/wiki/Configuration-usage#placeholderapi)
 - [per-world-player-list](https://github.com/montlikadani/TabList/wiki/Configuration-usage#per-world-player-list)
-- [remove-npc-name-from-tab](https://github.com/montlikadani/TabList/wiki/Configuration-usage#remove-npc-name-from-tab)
 - [fake-players](https://github.com/montlikadani/TabList/wiki/Configuration-usage#fake-players)
 - [ignore-vanished-players-in-online-players](https://github.com/montlikadani/TabList/wiki/Configuration-usage#ignore-vanished-players-in-online-players)
 - [hide-player-from-tab-when-afk](https://github.com/montlikadani/TabList/wiki/Configuration-usage#hide-player-from-tab-when-afk)
@@ -46,9 +45,6 @@ This allows you to enable PlaceholderAPI compatibility to use all placeholders t
 
 ### per-world-player-list
 This allows you to display different tabs in different worlds.
-
-### remove-npc-name-from-tab
-Allows you to remove NPC names from the tablist after a few seconds. This will be ignored if you use a Citizens plugin.
 
 ### fake-players
 Allows, to create fake players that only appear in the tablist.
