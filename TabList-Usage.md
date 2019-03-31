@@ -42,7 +42,7 @@ Example
        interval: 4
 
 ### Header and footer set
-Here you can customize what text to display in the game on the header and footer, even with animation.
+Here you can customize what text to display in the game on the header and footer, even with animation. The list of TabList can be changed into a list or even a string.
 
 If the header or footer is empty, then displays only one that has at least one letter or another.
 
@@ -52,8 +52,7 @@ Example
      tablist:
        header:
        - ""
-       footer:
-       - "&cThis is a footer."
+       footer: "&cThis is a footer."
 
 **Per-world setting**
 
@@ -89,8 +88,7 @@ Example
        per-world:
          lobby:
            per-player:
-             header:
-             - "&aThis is a per-world player plugin."
+             header: "&aThis is a per-world player plugin."
              footer:
              - "&cThis is a footer."
              - "&8Your name:&c %player_name%"
@@ -123,8 +121,7 @@ Example
          myName:
            header:
            - "&aThis is my &lTablist!"
-           footer:
-           - "&eThis is a footer with my format!"
+           footer: "&eThis is a footer with my format!"
 
 **How do I create a per-group tablist with named my custom group?**
 
@@ -140,5 +137,4 @@ Example
            header:
            - "&aThis is the&c Admin&b tablist!"
            - "&bGroup:&8 %vault_rank%"
-           footer:
-           - ""
+           footer: ""
