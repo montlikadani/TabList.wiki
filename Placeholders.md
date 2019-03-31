@@ -44,6 +44,7 @@ PlaceholderAPI placeholders: https://www.spigotmc.org/wiki/placeholderapi-placeh
      %sender% - Sender (console or player)
      %subcmd% - Unknown sub-command
      %amount% - Amount of fake players.
+     %number% - Number of sort priority
      %target% - Target name
 
 ### `Bungee`
