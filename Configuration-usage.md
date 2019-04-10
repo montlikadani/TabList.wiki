@@ -88,12 +88,14 @@ Allows you to use the prefix & suffix on the tablist.
 
 ### refresh-interval
 Timed update of groups on the tablist.
+
 If the **enable-animation** is enabled, then counting in ticks. If false, counts in seconds.
 
 ### enable-animation
 This option allows animations for groups to use the **%anim:aniName%** placeholder.
 
 **What if I allow it?**
+
 If enabled, the update interval will change to **tick**, so it will not update in seconds. 20 tick = 1 second
 
 ### hide-group-when-player-vanished
