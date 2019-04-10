@@ -18,6 +18,7 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
 - [custom-variables](https://github.com/montlikadani/TabList/wiki/Configuration-usage#custom-variables)
 - [change-prefix-suffix-in-tablist](https://github.com/montlikadani/TabList/wiki/Configuration-usage#change-prefix-suffix-in-tablist)
   - [refresh-interval](https://github.com/montlikadani/TabList/wiki/Configuration-usage#refresh-interval)
+  - [enable-animation](https://github.com/montlikadani/TabList/wiki/Configuration-usage#enable-animation)
   - [hide-group-when-player-vanished](https://github.com/montlikadani/TabList/wiki/Configuration-usage#hide-group-when-player-vanished)
   - [hide-group-when-player-afk](https://github.com/montlikadani/TabList/wiki/Configuration-usage#hide-group-when-player-afk)
   - [use-essentials-nickname](https://github.com/montlikadani/TabList/wiki/Configuration-usage#use-essentials-nickname)
@@ -87,6 +88,13 @@ Allows you to use the prefix & suffix on the tablist.
 
 ### refresh-interval
 Timed update of groups on the tablist.
+If the **enable-animation** is enabled, then counting in ticks. If false, counts in seconds.
+
+### enable-animation
+This option allows animations for groups to use the **%anim:aniName%** placeholder.
+
+**What if I allow it?**
+If enabled, the update interval will change to **tick**, so it will not update in seconds. 20 tick = 1 second
 
 ### hide-group-when-player-vanished
 Allows you to hide the set group when the player is in vanish state.
