@@ -26,7 +26,7 @@
      %max-players% - Max players
      %online-players% - Online players
      %ip-address% - You IP address
-PlaceholderAPI placeholders: https://www.spigotmc.org/wiki/placeholderapi-placeholders/
+PlaceholderAPI placeholders: https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders
 - **These placeholders are not work for all options!**
 
 ## `Messages.yml file placeholders​`
