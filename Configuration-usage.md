@@ -42,7 +42,7 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
 ### placeholderapi
 This allows you to enable PlaceholderAPI compatibility to use all placeholders that found in PAPI.
 
-> **[PAPI placeholders](https://www.spigotmc.org/wiki/placeholderapi-placeholders/)**
+> **[PAPI placeholders](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders)**
 
 ### per-world-player-list
 This allows you to display different tabs in different worlds.
