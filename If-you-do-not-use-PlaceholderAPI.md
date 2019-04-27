@@ -1,7 +1,7 @@
 ## PlaceholderAPI
 If you use it, you can use any placeholder.
 
-Placeholders: https://www.spigotmc.org/wiki/placeholderapi-placeholders/
+Placeholders: https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders
 ## Without PlaceholderAPI
 If you do not use it, these placeholders will be replaced by:
 
