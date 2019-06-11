@@ -132,7 +132,7 @@ Types: ping, health, custom
 
 > health - displays the player's current health duration
 
-> custom - you can use any placeholder in ONLY interval format (example:% player_ping%: 5, NOT double number like this: 5.6)
+> custom - you can use any placeholder in ONLY interval format (example: %player_ping%: 5, NOT double number like this: 5.6)
 
 ### object-settings
 Settings for ping, health or custom objects.
