@@ -14,7 +14,6 @@ groups:
     prefix: ""
     suffix: ""
     permission: ""
-    priority: 1
   '2':
     prefix: ""
   ......
@@ -37,22 +36,6 @@ The permission setting is:
     suffix: ""
     permission: "groups.admin"
 ```
-In this case, there is no similarity and do not be left behind. If it is similar or does not exist, problems may arise.
-
-The following can be arranged by groups if 2 or more players are available on the server:
-```
-  mod:
-    prefix: ""
-    suffix: ""
-    permission: "groups.mod"
-    priority: 2
-  '2':
-    prefix: ""
-    suffix: ""
-    permission: "groups.admin"
-    priority: 1
-```
-You can write the priority number back. If you do not want to sort the groups, remove them instantly.
 
 Other
 ---
