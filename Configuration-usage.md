@@ -19,6 +19,7 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
 - [change-prefix-suffix-in-tablist](https://github.com/montlikadani/TabList/wiki/Configuration-usage#change-prefix-suffix-in-tablist)
   - [refresh-interval](https://github.com/montlikadani/TabList/wiki/Configuration-usage#refresh-interval)
   - [enable-animation](https://github.com/montlikadani/TabList/wiki/Configuration-usage#enable-animation)
+  - [use-vault-group-names](https://github.com/montlikadani/TabList/wiki/Configuration-usage#use-vault-group-names)
   - [hide-group-when-player-vanished](https://github.com/montlikadani/TabList/wiki/Configuration-usage#hide-group-when-player-vanished)
   - [hide-group-when-player-afk](https://github.com/montlikadani/TabList/wiki/Configuration-usage#hide-group-when-player-afk)
   - [use-essentials-nickname](https://github.com/montlikadani/TabList/wiki/Configuration-usage#use-essentials-nickname)
@@ -97,6 +98,12 @@ This option allows animations for groups to use the **%anim:aniName%** placehold
 **What if I allow it?**
 
 If enabled, the update interval will change to **tick**, so it will not update in seconds. 20 tick = 1 second
+
+### enable-animation
+Allows to make the group names animated.
+
+### use-vault-group-names
+Allows to use the Vault group names in groups to ignore permission checking.
 
 ### hide-group-when-player-vanished
 Allows you to hide the set group when the player is in vanish state.
