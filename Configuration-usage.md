@@ -41,97 +41,98 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
 
 # Descriptions
 ### placeholderapi
-This allows you to enable PlaceholderAPI compatibility to use all placeholders that found in PAPI.
+`This allows you to enable PlaceholderAPI compatibility to use all placeholders that found in PAPI.`
 
 > **[PAPI placeholders](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders)**
 
 ### per-world-player-list
-This allows you to display different tabs in different worlds.
+`This allows you to display different tabs in different worlds.`
 
 ### fake-players
-Allows, to create fake players that only appear in the tablist.
+`Allows, to create fake players that only appear in the tablist.`
 
 ### ignore-vanished-players-in-online-players
-Allows, when you use the %online-players% placeholder, then counts hidden players in the placeholder or not.
+`Allows, when you use the %online-players% placeholder, then counts hidden players in the placeholder or not.`
 
 ### hide-player-from-tab-when-afk
+```
 This allows the player to hide from the tablist when the player is in afk.
 
 ⚠️ Attention!
 This requires the Essentials plugin.
 At this point, when the player is no longer afk, will not reset him to the tablist so the player will not appear.
-
+```
 ### time-format
-This allows you to specify the time for the %time% placeholder.
+`This allows you to specify the time for the %time% placeholder.`
 
 ### date-format
-This allows you to specify the date for the %date% placeholder.
+`This allows you to specify the date for the %date% placeholder.`
 
 ### ping-placeholder-format
-This allows you to specify the %ping% placeholder for how many values to change the color to a specific color.
-
-### good-ping:
+`This allows you to specify the %ping% placeholder for how many values to change the color to a specific color.`
+### good-ping
      color - Color of good ping.
      amount - Amount of good ping.
-
-### medium-ping:
+### medium-ping
      color - Color of medium ping.
      amount - Amount of medium ping.
-
 ### bad-ping
-Color of bad ping. (The bad ping value cannot be changed because if the ping value is greater than the medium value, it changes to the given color.)
+`Color of bad ping. (The bad ping value cannot be changed because if the ping value is greater than the medium value, it changes to the given color.)`
 
 ### custom-variables
-Here you can create custom placeholders that are text formats.
+`Here you can create custom placeholders that are text formats.`
 
 ### change-prefix-suffix-in-tablist
-Allows you to use the prefix & suffix on the tablist.
+`Allows you to use the prefix & suffix on the tablist.`
 
 ### refresh-interval
+```
 Timed update of groups on the tablist.
-
 If the **enable-animation** is enabled, then counting in ticks. If false, counts in seconds.
+```
 
 ### enable-animation
-This option allows animations for groups to use the **%anim:aniName%** placeholder.
+```
+This option allows animations for groups to use the **%anim:animName%** placeholder.
 
 **What if I allow it?**
 
 If enabled, the update interval will change to **tick**, so it will not update in seconds. 20 tick = 1 second
-
+```
 ### enable-animation
-Allows to make the group names animated.
+`Allows to make the group names animated.`
 
 ### use-vault-group-names
-Allows to use the Vault group names in groups to ignore permission checking.
+`Allows to use the Vault group names in groups to ignore permission checking.`
 
 ### hide-group-when-player-vanished
-Allows you to hide the set group when the player is in vanish state.
+`Allows you to hide the set group when the player is in vanish state.`
 
 ### hide-group-when-player-afk
-Allows you to hide the set group when the player is in afk.
+`Allows you to hide the set group when the player is in afk.`
 
 ### use-essentials-nickname
-Allows you to use the nickname set by Essentials.
+`Allows you to use the nickname set by Essentials.`
 
 ### name-tag-visibility
-Allows you to hide the name tag for the player.
+`Allows you to hide the name tag for the player.`
 
 ### use-external-scoreboard
-Allows you to use the external scoreboard. You should change this to false when the user experiences some kind of error in changing the groups.
+`Allows you to use the external scoreboard. You should change this to false when the user experiences some kind of error in changing the groups.`
 
 ### changing-type
+```
 Scoreboard changing type. In this function, if the string value is namer, the sort priority does not work.
 
 If you have a scoreboard value: between versions 1.8-1.12 the maximum usable character is 16 if you use version 1.13 and above for max. can be used between 32 or 64 characters.
 
 If you are at the namer value: the character limit is undefined so any number of characters can fit.
-
+```
 ### tablist-object-type
-Allows you to display the current health or ping value next to the player's name.
+`Allows you to display the current health or ping value next to the player's name.`
 
 ### type
-Types of tablist object.
+`Types of tablist object.`
 
 Types: ping, health, custom
 
@@ -142,7 +143,7 @@ Types: ping, health, custom
 > custom - you can use any placeholder in ONLY interval format (example: %player_ping%: 5, NOT double number like this: 5.6)
 
 ### object-settings
-Settings for ping, health or custom objects.
+`Settings for ping, health or custom objects.`
 
     ping:
       update-interval - Ping update interval in seconds.
@@ -156,22 +157,22 @@ Settings for ping, health or custom objects.
       disabled-worlds - The names of the worlds that do not show the ping tab are here.
 
 ### tabname
-Allows you to use tab name to change player name on tablist.
+`Allows you to use tab name to change player name on tablist.`
 
 ### use-essentials-nickname
-Allows you to use the nickname set by Essentials.
+`Allows you to use the nickname set by Essentials.`
 
 ### max-name-length
-Value that determines the maximum number of characters that can be written so that there is no leakage on the tablist.
+`Value that determines the maximum number of characters that can be written so that there is no leakage on the tablist.`
 
 ### clear-player-tabname-on-quit
-Allows you to delete the player-defined name that is saved in the database.
+`Allows you to delete the player-defined name that is saved in the database.`
 
 ### enable-color-code
-Allows the player to use color codes for his name.
+`Allows the player to use color codes for his name.`
 
 ### default-color
-Enables the player to change the color to be set if the player has not specified a color for his name.
+`Enables the player to change the color to be set if the player has not specified a color for his name.`
 
        color - Default color code.
        disabled-worlds - Worlds can be disabled to use tab name command.
@@ -183,9 +184,9 @@ Enables the player to change the color to be set if the player has not specified
 Full configuration: https://github.com/montlikadani/TabList/blob/master/bungeeconfig.yml
 
 ### time-format
-This allows you to specify the time for the %time% placeholder.
+`This allows you to specify the time for the %time% placeholder.`
 
 ### date-format
-This allows you to specify the date for the %date% placeholder.
+`This allows you to specify the date for the %date% placeholder.`
 
 ## Tablist usage moved to [TabList Usage](https://github.com/montlikadani/TabList/wiki/TabList-Usage).
