@@ -10,8 +10,8 @@ Command | Permission | Description | Default
 /tablist (or /tl) | tablist.plugininfo | Main plugin info. | false
 /tl help | tablist.help | Help commands. | false
 /tl reload (or rl) | tablist.reload | Reload the plugin. | op
-/tl disable | tablist.disable | Disable the plugin. | op
 /tl toggle | tablist.toggle | Toggle on/off the tab. | false
+/tl toggle all | tablist.toggle.all | Toggle on/off the tab for all online players. | false
 /tabname (or /tname) <_name_> | tablist.tabname | Change your tab name. | false
 /tname [player] [name] | tablist.tabname.other | Change other tab name. | false
 /tname reset | tablist.reset | Reset your tab name. | false
@@ -22,18 +22,17 @@ Command | Permission | Description | Default
 /tl fp add <_name_> | tablist.fakeplayers.add | Add a fake player. | false
 /tl fp remove <_name_> | tablist.fakeplayers.remove | Remove a fake player. | false
 /tl fp list | tablist.fakeplayers.list | Lists all fake players. | false
-/tl hideme | tablist.hideme | Hide yourself from other players. | false
 /tl setprefix <_player_> <_prefix_> | tablist.setprefix | Sets the specified player prefix. | false
 /tl setsuffix <_player_> <_suffix_> | tablist.setsuffix | Sets the specified player suffix. | false
 /tl setpriority <_player_> <_priority_> | tablist.setpriority | Sets the specified player sorting priority. | false
 /tl removeplayer <_player_> | tablist.removeplayer | Removes the specified player prefix/suffix. | false
+
 ### `BungeeCord`
 Command | Permission | Description | Default
 ------------ | ------------- | ------------- | -------------
 /tablist | tablist.help | Help commands. | false
 /tablist reload (or rl) | tablist.reload | Reload the plugin. | false
 /tablist toggle | tablist.toggle | Toggle on/off tab. | false
-/tablist disable | tablist.disable | Disable the plugin. | false
 
 ## `Other Permissions`
 ### Bukkit
