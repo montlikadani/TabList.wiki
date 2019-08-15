@@ -4,7 +4,6 @@
 ## `Config.yml file placeholders​`
      %anim:animName% - Animation name by added in animCreate.yml file.
      %newline% - Adds a new line.
-     %prefix% - Plugin prefix
      %staff-online% - Online staffs
      %ping% - Player ping
      %tps% - Current server tps (Does not work in CraftBukkit versions!)
@@ -12,7 +11,7 @@
      %server-ram-free% - Free server ram
      %server-ram-max% - Max server ram
      %server-ram-used% - Used server ram
-     %servername% - Server name
+     %servertype% - Server type
      %vanished-players% - Amount of vanished players that are online
      %name% - Player tab name
      %exp-to-level% - Exp to level
@@ -26,12 +25,12 @@
      %max-players% - Max players
      %online-players% - Online players
      %ip-address% - You IP address
+
 PlaceholderAPI placeholders: https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders
 - **These placeholders are not work for all options!**
 
 ## `Messages.yml file placeholders​`
      %newline% - Adds a new line.
-     %prefix% - Plugin prefix
      %name% - Player tab name
      %max% - Max name character
      %world% - World name
