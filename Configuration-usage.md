@@ -9,12 +9,17 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
 - [fake-players](https://github.com/montlikadani/TabList/wiki/Configuration-usage#fake-players)
 - [ignore-vanished-players-in-online-players](https://github.com/montlikadani/TabList/wiki/Configuration-usage#ignore-vanished-players-in-online-players)
 - [hide-player-from-tab-when-afk](https://github.com/montlikadani/TabList/wiki/Configuration-usage#hide-player-from-tab-when-afk)
-- [time-format](https://github.com/montlikadani/TabList/wiki/Configuration-usage#time-format)
-- [date-format](https://github.com/montlikadani/TabList/wiki/Configuration-usage#date-format)
-- [ping-placeholder-format](https://github.com/montlikadani/TabList/wiki/Configuration-usage#ping-placeholder-format)
-  - [good-ping](https://github.com/montlikadani/TabList/wiki/Configuration-usage#good-ping)
-  - [medium-ping](https://github.com/montlikadani/TabList/wiki/Configuration-usage#medium-ping)
-  - [bad-ping](https://github.com/montlikadani/TabList/wiki/Configuration-usage#bad-ping)
+- [placeholder-format](https://github.com/montlikadani/TabList/wiki/Configuration-usage#placeholder-format)
+  - [time-format](https://github.com/montlikadani/TabList/wiki/Configuration-usage#time-format)
+  - [date-format](https://github.com/montlikadani/TabList/wiki/Configuration-usage#date-format)
+  - [ping](https://github.com/montlikadani/TabList/wiki/Configuration-usage#ping)
+    - [good-ping](https://github.com/montlikadani/TabList/wiki/Configuration-usage#good-ping)
+    - [medium-ping](https://github.com/montlikadani/TabList/wiki/Configuration-usage#medium-ping)
+    - [bad-ping](https://github.com/montlikadani/TabList/wiki/Configuration-usage#bad-ping)
+  - [tps](https://github.com/montlikadani/TabList/wiki/Configuration-usage#tps)
+    - [good-tps](https://github.com/montlikadani/TabList/wiki/Configuration-usage#good-tps)
+    - [medium-tps](https://github.com/montlikadani/TabList/wiki/Configuration-usage#medium-tps)
+    - [bad-tps](https://github.com/montlikadani/TabList/wiki/Configuration-usage#bad-tps)
 - [custom-variables](https://github.com/montlikadani/TabList/wiki/Configuration-usage#custom-variables)
 - [change-prefix-suffix-in-tablist](https://github.com/montlikadani/TabList/wiki/Configuration-usage#change-prefix-suffix-in-tablist)
   - [refresh-interval](https://github.com/montlikadani/TabList/wiki/Configuration-usage#refresh-interval)
@@ -23,6 +28,7 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
   - [hide-group-when-player-vanished](https://github.com/montlikadani/TabList/wiki/Configuration-usage#hide-group-when-player-vanished)
   - [hide-group-when-player-afk](https://github.com/montlikadani/TabList/wiki/Configuration-usage#hide-group-when-player-afk)
   - [use-essentials-nickname](https://github.com/montlikadani/TabList/wiki/Configuration-usage#use-essentials-nickname)
+  - [use-displayname](https://github.com/montlikadani/TabList/wiki/Configuration-usage#use-displayname)
   - [name-tag-visibility](https://github.com/montlikadani/TabList/wiki/Configuration-usage#name-tag-visibility)
   - [use-external-scoreboard](https://github.com/montlikadani/TabList/wiki/Configuration-usage#use-external-scoreboard)
   - [changing-type](https://github.com/montlikadani/TabList/wiki/Configuration-usage#changing-type)
@@ -62,13 +68,12 @@ This allows the player to hide from the tablist when the player is in afk.
 This requires the Essentials plugin.
 At this point, when the player is no longer afk, will not reset him to the tablist so the player will not appear.
 ```
+### placeholder-format
 ### time-format
 `This allows you to specify the time for the %time% placeholder.`
-
 ### date-format
 `This allows you to specify the date for the %date% placeholder.`
-
-### ping-placeholder-format
+### ping
 `This allows you to specify the %ping% placeholder for how many values to change the color to a specific color.`
 ### good-ping
      color - Color of good ping.
@@ -78,6 +83,16 @@ At this point, when the player is no longer afk, will not reset him to the tabli
      amount - Amount of medium ping.
 ### bad-ping
 `Color of bad ping. (The bad ping value cannot be changed because if the ping value is greater than the medium value, it changes to the given color.)`
+### tps
+`This allows you to specify the %tps% placeholder for how many values to change the color to a specific color.`
+### good-tps
+     color - Color of good tps.
+     amount - Amount of good tps.
+### medium-tps
+     color - Color of medium tps.
+     amount - Amount of medium tps.
+### bad-tps
+`Color of tps ping. (The bad tps value cannot be changed because if the tps value is less than the medium value, it changes to the given color.)`
 
 ### custom-variables
 `Here you can create custom placeholders that are text formats.`
@@ -114,11 +129,11 @@ If enabled, the update interval will change to **tick**, so it will not update i
 ### use-essentials-nickname
 `Allows you to use the nickname set by Essentials.`
 
+### use-displayname
+`Allows you to use the display name like on chat instead of groups.`
+
 ### name-tag-visibility
 `Allows you to hide the name tag for the player.`
-
-### use-external-scoreboard
-`Allows you to use the external scoreboard. You should change this to false when the user experiences some kind of error in changing the groups.`
 
 ### changing-type
 ```
