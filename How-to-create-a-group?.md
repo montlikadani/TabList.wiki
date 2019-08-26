@@ -36,6 +36,7 @@ The permission setting is:
     suffix: ""
     permission: "groups.admin"
 ```
+Also, if you don't want to use the permissions, if you have Vault you should enable the `use-vault-group-names` option in configuration. It is important to specify the **correct** group name, which is in your permission system (eg. LuckPerms).
 
 Other
 ---
