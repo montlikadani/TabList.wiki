@@ -41,7 +41,7 @@ Example
      tablist:
        interval: 4
 
-### Header and footer set
+## Header and footer set
 Here you can customize what text to display in the game on the header and footer, even with animation. The list of TabList can be changed into a list or even a string.
 
 If the header or footer is empty, then displays only one that has at least one letter or another.
@@ -54,7 +54,7 @@ Example
        - ""
        footer: "&cThis is a footer."
 
-**Per-world setting**
+### **Per-world setting**
 
 Find the **`per-world.enable`** option and enable to work.
 
