@@ -2,10 +2,10 @@ Setting
 ---
 Full configuration: https://github.com/montlikadani/TabList/blob/master/groups.yml
 
-To create file you need to **enable** the `change-prefix-suffix-in-tablist.enable` boolean.
+To generate a new file for you, you need to **enable** the `change-prefix-suffix-in-tablist.enable` option in config.yml file.
 
 ### How can I create a group?
-You can create groups without limit, you can write anything for the group name.
+You can create groups without limit, any group name are accepted.
 
 **Example**
 ```
@@ -24,6 +24,8 @@ The next is that if you do not want a prefix or suffix format, simply set it as 
     prefix: ""
     suffix: ""
 ```
+
+**(Optional)**
 The next and most important thing is that the player gets the group format:
 The permission setting is:
 ```
@@ -36,7 +38,18 @@ The permission setting is:
     suffix: ""
     permission: "groups.admin"
 ```
-Also, if you don't want to use the permissions, if you have Vault you should enable the `use-vault-group-names` option in configuration. It is important to specify the **correct** group name, which is in your permission system (eg. LuckPerms).
+Also, if you don't want to use the permissions, if you have Vault you should enable the `use-vault-group-names` option in configuration. It is important to specify the **correct** group name, which is in your permission system (eg. LuckPerms). (By default this enabled.)
+
+**(Optional) Is it possible for group to be show only for the operator (op) players?**
+Yes, with the **bypass-operator** option will helps.
+
+Example:
+```
+  Owner:
+    prefix: ""
+    suffix: ""
+    bypass-operator: false # ops will get this group if false
+```
 
 Other
 ---
