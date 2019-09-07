@@ -29,7 +29,6 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
   - [hide-group-when-player-afk](https://github.com/montlikadani/TabList/wiki/Configuration-usage#hide-group-when-player-afk)
   - [use-essentials-nickname](https://github.com/montlikadani/TabList/wiki/Configuration-usage#use-essentials-nickname)
   - [use-displayname](https://github.com/montlikadani/TabList/wiki/Configuration-usage#use-displayname)
-  - [name-tag-visibility](https://github.com/montlikadani/TabList/wiki/Configuration-usage#name-tag-visibility)
   - [use-external-scoreboard](https://github.com/montlikadani/TabList/wiki/Configuration-usage#use-external-scoreboard)
   - [changing-type](https://github.com/montlikadani/TabList/wiki/Configuration-usage#changing-type)
 - [tablist-object-type](https://github.com/montlikadani/TabList/wiki/Configuration-usage#tablist-object-type)
@@ -131,9 +130,6 @@ If enabled, the update interval will change to **tick**, so it will not update i
 
 ### use-displayname
 `Allows you to use the display name like on chat instead of groups.`
-
-### name-tag-visibility
-`Allows you to hide the name tag for the player.`
 
 ### changing-type
 ```
