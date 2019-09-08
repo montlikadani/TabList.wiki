@@ -26,17 +26,16 @@ The next is that if you do not want a prefix or suffix format, simply set it as 
 ```
 
 **(Optional)**
-The next and most important thing is that the player gets the group format:
-The permission setting is:
+The next thing is that the player gets the group format from permission. This is the permission setting to the player gets that group if have permission.
 ```
   mod:
     prefix: ""
     suffix: ""
-    permission: "groups.mod"
+    permission: groups.mod
   '2':
     prefix: ""
     suffix: ""
-    permission: "groups.admin"
+    permission: groups.admin
 ```
 Also, if you don't want to use the permissions, if you have Vault you should enable the `use-vault-group-names` option in configuration. It is important to specify the **correct** group name, which is in your permission system (eg. LuckPerms). (By default this enabled.)
 
