@@ -24,12 +24,12 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
 - [change-prefix-suffix-in-tablist](https://github.com/montlikadani/TabList/wiki/Configuration-usage#change-prefix-suffix-in-tablist)
   - [refresh-interval](https://github.com/montlikadani/TabList/wiki/Configuration-usage#refresh-interval)
   - [enable-animation](https://github.com/montlikadani/TabList/wiki/Configuration-usage#enable-animation)
+  - [disabled-worlds](https://github.com/montlikadani/TabList/wiki/Configuration-usage#disabled-worlds)
   - [use-vault-group-names](https://github.com/montlikadani/TabList/wiki/Configuration-usage#use-vault-group-names)
   - [hide-group-when-player-vanished](https://github.com/montlikadani/TabList/wiki/Configuration-usage#hide-group-when-player-vanished)
   - [hide-group-when-player-afk](https://github.com/montlikadani/TabList/wiki/Configuration-usage#hide-group-when-player-afk)
   - [use-essentials-nickname](https://github.com/montlikadani/TabList/wiki/Configuration-usage#use-essentials-nickname)
   - [use-displayname](https://github.com/montlikadani/TabList/wiki/Configuration-usage#use-displayname)
-  - [use-external-scoreboard](https://github.com/montlikadani/TabList/wiki/Configuration-usage#use-external-scoreboard)
   - [changing-type](https://github.com/montlikadani/TabList/wiki/Configuration-usage#changing-type)
 - [tablist-object-type](https://github.com/montlikadani/TabList/wiki/Configuration-usage#tablist-object-type)
   - [type](https://github.com/montlikadani/TabList/wiki/Configuration-usage#type)
@@ -113,8 +113,15 @@ This option allows animations for groups to use the **%anim:animName%** placehol
 
 If enabled, the update interval will change to **tick**, so it will not update in seconds. 20 tick = 1 second
 ```
-### enable-animation
-`Allows to make the group names animated.`
+### disabled-worlds
+```
+This allows to disable the tablist groups in the given worlds.
+
+    use-as-whitelist (true/false)
+      # Use the list as white list or not?
+      # If true - Using the white list option and all worlds should be given to the list to show in the specified worlds.
+      # If false (default) - Using the disabled list option and if a world is given in the list the groups will be disabled in that world.
+```
 
 ### use-vault-group-names
 `Allows to use the Vault group names in groups to ignore permission checking.`
@@ -126,7 +133,13 @@ If enabled, the update interval will change to **tick**, so it will not update i
 `Allows you to hide the set group when the player is in afk.`
 
 ### use-essentials-nickname
-`Allows you to use the nickname set by Essentials.`
+```
+Allows you to use the nickname and/or with tablist groups set by Essentials.
+
+    use-full-name
+      # If true - the player will gets the full nickname and the group prefix/suffix will not show.
+      # If false - the player will gets the group prefixes & suffixes with the set of nickname.
+```
 
 ### use-displayname
 `Allows you to use the display name like on chat instead of groups.`
