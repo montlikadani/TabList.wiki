@@ -64,6 +64,7 @@ Other
   - If you using the Vault, you don't need to disable this, because this option ignores the permission checking in that group, **so you need to specify the correct group name instead of permission in the section.**
 - Make sure you not using any scoreboard plugin, if using then write the `changing-type` to `namer` to work the groups.
 - But still not work. Why? Make sure you have configured correctly the tablist group permission to that permission system group.
+- Make sure you not given the world name where you are.
 - Make sure you disabled the `tabname.enable` option in config.
 - Still not. Make sure you have operator (/op) of your server, if you're the op then you should disable the `bypass-permission` to `false` in your group and set it to true in other groups.
 - nop again, make sure you have disabled the `use-essentials-nickname` option in config file.
