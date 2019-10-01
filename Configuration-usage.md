@@ -134,11 +134,7 @@ This allows to disable the tablist groups in the given worlds.
 
 ### use-essentials-nickname
 ```
-Allows you to use the nickname and/or with tablist groups set by Essentials.
-
-    use-full-name
-      # If true - the player will gets the full nickname and the group prefix/suffix will not show.
-      # If false - the player will gets the group prefixes & suffixes with the set of nickname.
+Allows you to use the nickname with tablist groups set by Essentials.
 ```
 
 ### use-displayname
