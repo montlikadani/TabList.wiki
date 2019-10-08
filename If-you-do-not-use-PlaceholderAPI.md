@@ -1,6 +1,10 @@
 ## PlaceholderAPI
 If you use it, you can use any placeholder.
 
+To install expansions use `/papi ecloud download ExpansionName`
+
+`%player_name%` placeholder does not work? Use `/papi ecloud download Player`
+
 Placeholders: https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders
 ## Without PlaceholderAPI
 If you do not use it, these placeholders will be replaced by:
