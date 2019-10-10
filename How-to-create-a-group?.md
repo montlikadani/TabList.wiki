@@ -4,6 +4,8 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/groups.y
 
 To generate a new file for you, you need to **enable** the `change-prefix-suffix-in-tablist.enable` option in config.yml file.
 
+> **(Optional)** - NOT needed
+
 ### How can I create a group?
 You can create groups without limit, any group name are accepted.
 
