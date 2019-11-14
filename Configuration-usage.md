@@ -10,6 +10,9 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
 - [ignore-vanished-players-in-online-players](https://github.com/montlikadani/TabList/wiki/Configuration-usage#ignore-vanished-players-in-online-players)
 - [hide-player-from-tab-when-afk](https://github.com/montlikadani/TabList/wiki/Configuration-usage#hide-player-from-tab-when-afk)
 - [placeholder-format](https://github.com/montlikadani/TabList/wiki/Configuration-usage#placeholder-format)
+  - [afk-status](https://github.com/montlikadani/TabList/wiki/Configuration-usage#afk-status)
+    - [show-in-right-or-left-side](https://github.com/montlikadani/TabList/wiki/Configuration-usage#show-in-right-or-left-side)
+    - [show-player-group](https://github.com/montlikadani/TabList/wiki/Configuration-usage#show-player-group)
   - [time-format](https://github.com/montlikadani/TabList/wiki/Configuration-usage#time-format)
   - [date-format](https://github.com/montlikadani/TabList/wiki/Configuration-usage#date-format)
   - [ping](https://github.com/montlikadani/TabList/wiki/Configuration-usage#ping)
@@ -68,6 +71,12 @@ This requires the Essentials plugin.
 At this point, when the player is no longer afk, will not reset him to the tablist so the player will not appear.
 ```
 ### placeholder-format
+### afk-status
+Allows us to show the afk-status name for players in the player list.
+### show-in-right-or-left-side
+Allows to show the afk-format name in right or left side.
+### show-player-group
+Allows us to show the player group if the player is in afk.
 ### time-format
 `This allows you to specify the time for the %time% placeholder.`
 ### date-format
