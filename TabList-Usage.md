@@ -38,6 +38,9 @@ Example
 
      interval: 4
 
+### Setting randomize header & footer
+This setting allows you to randomize the header & footer texts to show everyone the tablist text in randomize.
+
 ## Header and footer set
 Here you can customize what text to display in the game on the header and footer, even with animation. The list of TabList can be changed into a list or even a string.
 
