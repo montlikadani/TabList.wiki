@@ -1,7 +1,11 @@
 <ul>
   <li><a href="home"><b>Home</a></b>
   </li>
-  <li><a href="Commands-&-Permissions"><b>Commands & Permissions</a></b>
+  <li><b>Commands & Permissions</b>
+    <ul>
+      <li><a href="Commands-&-Permissions:-Bukkit">Bukkit</a></li>
+      <li><a href="Commands-&-Permissions:-BungeeCord">BungeeCord</a></li>
+    </ul>
   </li>
   <li><a href="Configuration-usage"><b>Configuration usage</a></b>
   </li>
