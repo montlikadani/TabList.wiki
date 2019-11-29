@@ -4,7 +4,7 @@
 
 < > = required arguments
 
-### `Bukkit`
+#  Commands & Permissions for Bukkit
 Command | Permission | Description | Default
 ------------ | ------------- | ------------- | -------------
 /tablist (or /tl) | tablist.plugininfo | Main plugin info. | false
@@ -27,17 +27,8 @@ Command | Permission | Description | Default
 /tl setpriority <_player_> <_priority_> | tablist.setpriority | Sets the specified player sorting priority. | false
 /tl removeplayer <_player_> | tablist.removeplayer | Removes the specified player prefix/suffix. | false
 
-### `BungeeCord`
-Command | Permission | Description | Default
------------- | ------------- | ------------- | -------------
-/tablist | tablist.help | Help commands. | false
-/tablist reload (or rl) | tablist.reload | Reload the plugin. | false
-/tablist toggle | tablist.toggle | Toggle on/off tab. | false
 
-## `Other Permissions`
-### Bukkit
+#  Another Permissions
 tablist.* - Allow all TabList permission.
 
 tablist.onlinestaff - Online staff permission for %staff-online% placeholder.
-### `BungeeCord`
-none
