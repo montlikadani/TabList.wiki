@@ -1,0 +1,22 @@
+<ul>
+  <li><a href="home"><b>Home</a></b>
+  </li>
+  <li><a href="Commands-&-Permissions"><b>Commands & Permissions</a></b>
+  </li>
+  <li><a href="Configuration-usage"><b>Configuration usage</a></b>
+  </li>
+  <li><a href="How-can-I-use-the-custom-tablist-object-type%3F"><b>How can I use the custom tablist object type?</a></b>
+  </li>
+  <li><a href="How-do-I-rename-my-tablist-name-without-group%3F"><b>How do I rename my tablist name without group?</a></b>
+  </li>
+  <li><a href="How-to-create-a-group%3F"><b>How to create a group?</a></b>
+  </li>
+  <li><a href="PlaceholderAPI-usage"><b>PlaceholderAPI usage</a></b>
+  </li>
+  <li><a href="Placeholders"><b>Placeholders</a></b>
+  </li>
+  <li><a href="Symbols"><b>Symbols</a></b>
+  </li>
+  <li><a href="TabList-Usage"><b>TabList Usage</a></b>
+  </li>
+</ul>
