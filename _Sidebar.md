@@ -3,8 +3,8 @@
   </li>
   <li><b>Commands & Permissions</b>
     <ul>
-      <li><a href="Commands-&-Permissions---Bukkit"><b>Bukkit</b></a></li>
-      <li><a href="Commands-&-Permissions---BungeeCord"><b>BungeeCord</b></a></li>
+      <li><a href="Commands-&-Permissions---Bukkit">Bukkit</a></li>
+      <li><a href="Commands-&-Permissions---BungeeCord">BungeeCord</a></li>
     </ul>
   </li>
   <li><a href="Configuration-usage"><b>Configuration usage</a></b><br>
