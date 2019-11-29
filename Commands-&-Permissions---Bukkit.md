@@ -1,9 +1,9 @@
 ## Explanation
+< > = required arguments
+
 [ ] = optional arguments
 
-( ) = command abbreviations
-
-< > = required arguments
+( ) = command shortcuts
 
 #  Commands & Permissions for Bukkit
 Command | Permission | Description | Default
