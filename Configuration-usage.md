@@ -44,6 +44,7 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
   - [enable-color-code](https://github.com/montlikadani/TabList/wiki/Configuration-usage#enable-color-code)
   - [default-color](https://github.com/montlikadani/TabList/wiki/Configuration-usage#default-color)
 ## Bungee
+- [time-zone](https://github.com/montlikadani/TabList/wiki/Configuration-usage#time-zone)
 - [time-format](https://github.com/montlikadani/TabList/wiki/Configuration-usage#time-format-1)
 - [date-format](https://github.com/montlikadani/TabList/wiki/Configuration-usage#date-format-1)
 
@@ -211,6 +212,9 @@ Types: ping, health, custom
 
 ### `Bungee`
 Full configuration: https://github.com/montlikadani/TabList/blob/master/bungeeconfig.yml
+
+### time-zone
+`Allows you to specify your time zone to display the current time in your zone.`
 
 ### time-format
 `This allows you to specify the time for the %time% placeholder.`
