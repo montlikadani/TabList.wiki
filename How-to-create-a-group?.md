@@ -52,6 +52,17 @@ Example:
     bypass-operator: false # ops will get this group if false
 ```
 
+**(Optional)**
+You can sort the groups in tablist, with setting the sort-priority interval. The sorting number starts with 0 or 1.
+
+Example:
+```
+  Owner:
+    prefix: "&b[&3Owner]&c "
+    suffix: ""
+    sort-priority: 0
+```
+
 Other
 ---
 ### Player groups
