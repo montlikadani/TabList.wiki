@@ -1,0 +1,1 @@
+Choose if you want to browse configuration explanation for [Bukkit](https://github.com/montlikadani/TabList/wiki/Configuration-Bukkit) or for [BungeeCord](https://github.com/montlikadani/TabList/wiki/Configuration-BungeeCord).
