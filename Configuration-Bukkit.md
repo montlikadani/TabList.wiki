@@ -1,9 +1,4 @@
-## `Configuration usage`
-### `Bukkit`
-Full configuration: https://github.com/montlikadani/TabList/blob/master/config.yml
-
 # Index
-### Settings
 - [placeholderapi](https://github.com/montlikadani/TabList/wiki/Configuration-usage#placeholderapi)
 - [per-world-player-list](https://github.com/montlikadani/TabList/wiki/Configuration-usage#per-world-player-list)
 - [fake-players](https://github.com/montlikadani/TabList/wiki/Configuration-usage#fake-players)
@@ -43,12 +38,10 @@ Full configuration: https://github.com/montlikadani/TabList/blob/master/config.y
   - [clear-player-tabname-on-quit](https://github.com/montlikadani/TabList/wiki/Configuration-usage#clear-player-tabname-on-quit)
   - [enable-color-code](https://github.com/montlikadani/TabList/wiki/Configuration-usage#enable-color-code)
   - [default-color](https://github.com/montlikadani/TabList/wiki/Configuration-usage#default-color)
-## Bungee
-- [time-zone](https://github.com/montlikadani/TabList/wiki/Configuration-usage#time-zone)
-- [time-format](https://github.com/montlikadani/TabList/wiki/Configuration-usage#time-format-1)
-- [date-format](https://github.com/montlikadani/TabList/wiki/Configuration-usage#date-format-1)
 
-# Descriptions
+Whole config.yml: https://github.com/montlikadani/TabList/blob/master/config.yml
+
+# Explanation
 ### placeholderapi
 `This allows you to enable PlaceholderAPI compatibility to use all placeholders that found in PAPI.`
 
@@ -207,19 +200,3 @@ Types: ping, health, custom
        color - Default color code.
        disabled-worlds - Worlds can be disabled to use tab name command.
        blacklist-names - Blacklisted names that the player not use.
-
-## Tablist usage moved to [TabList Usage](https://github.com/montlikadani/TabList/wiki/TabList-Usage).
-
-### `Bungee`
-Full configuration: https://github.com/montlikadani/TabList/blob/master/bungeeconfig.yml
-
-### time-zone
-`Allows you to specify your time zone to display the current time in your zone.`
-
-### time-format
-`This allows you to specify the time for the %time% placeholder.`
-
-### date-format
-`This allows you to specify the date for the %date% placeholder.`
-
-## Tablist usage moved to [TabList Usage](https://github.com/montlikadani/TabList/wiki/TabList-Usage).
