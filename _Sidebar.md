@@ -3,11 +3,15 @@
   </li>
   <li><a href="Commands-&-Permissions"><b>Commands & Permissions</b></a>
     <ul>
-      <li><a href="Commands-&-Permissions---Bukkit">Bukkit</a></li>
-      <li><a href="Commands-&-Permissions---BungeeCord">BungeeCord</a></li>
+      <li><a href="Commands-&-Permissions-Bukkit">Bukkit</a></li>
+      <li><a href="Commands-&-Permissions-BungeeCord">BungeeCord</a></li>
     </ul>
   </li>
-  <li><a href="Configuration-usage"><b>Configuration usage</b></a><br>
+  <li><a href="Configuration"><b>Configuration</b></a><br>
+    <ul>
+      <li><a href="Configuration-Bukkit">Bukkit</a></li>
+      <li><a href="Configuration-BungeeCord">BungeeCord</a></li>
+    </ul>
   </li>
   <li><a href="How-can-I-use-the-custom-tablist-object-type%3F"><b>How can I use the custom tablist object type?</b></a><br>
   </li>
