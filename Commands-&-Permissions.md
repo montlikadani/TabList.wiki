@@ -1,1 +1,1 @@
-Choose if you want to browse commands and permissions for [Bukkit](https://github.com/montlikadani/TabList/wiki/Commands-&-Permissions-Bukkit) or for [BungeeCord](https://github.com/montlikadani/TabList/wiki/Commands-&-Permissions-BungeeCord).
+### Choose if you want to browse commands and permissions for [Bukkit](https://github.com/montlikadani/TabList/wiki/Commands-&-Permissions-Bukkit) or for [BungeeCord](https://github.com/montlikadani/TabList/wiki/Commands-&-Permissions-BungeeCord).
