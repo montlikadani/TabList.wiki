@@ -30,6 +30,6 @@ Command | Permission | Description | Default
 
 
 #  Another Permissions
-tablist.* - Allow all TabList permission.
+`tablist.*` - Allow all TabList permissions.
 
-tablist.onlinestaff - Online staff permission for %staff-online% placeholder.
+`tablist.onlinestaff` - If you use %staff-online% placeholder, it will only count players with this permission.
