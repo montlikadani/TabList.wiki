@@ -6,6 +6,7 @@
 **2)**	Go to TabList/config.yml and set `change-prefix-suffix-in-tablist` to true and `placeholderapi` to true
 
 **3)**	Make sure that  the `use-vault-group-names` option is set to true
+        (or you can set it to false, but then you have to also set "permission:" for every group in groups.yml and then give this permission to a LuckPerms group)
 
 **4)**	Type `/tablist reload`
 
