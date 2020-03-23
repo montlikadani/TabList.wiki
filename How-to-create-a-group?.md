@@ -9,7 +9,7 @@
 
 **4)**	Go to TabList/groups.yml and set groups.
 
-Setting
+Setting of groups.yml
 ---
 ### How can I create a group?
 If you have `use-vault-group-names: true` in config.yml, you must set same group name as permissions group's name. <br>
