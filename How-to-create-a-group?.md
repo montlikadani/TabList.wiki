@@ -2,7 +2,7 @@ Setting
 ---
 Full configuration: https://github.com/montlikadani/TabList/blob/master/groups.yml
 
-To generate a new file for you, you need to **enable** the `change-prefix-suffix-in-tablist.enable` option in config.yml file.
+To generate a new file for you, you need to **enable** the `change-prefix-suffix-in-tablist` option in config.yml file.
 
 > **(Optional)** - NOT needed
 
@@ -40,17 +40,6 @@ The next thing is that the player gets the group format from permission. This is
     permission: groups.admin
 ```
 Also, if you don't want to use the permissions, if you have Vault you should enable the `use-vault-group-names` option in configuration. It is important to specify the **correct** group name, which is in your permission system (eg. LuckPerms). (By default this enabled.)
-
-**(Optional) Is it possible for group to be show only for the operator (op) players?**
-Yes, with the **bypass-operator** option will helps.
-
-Example:
-```
-  Owner:
-    prefix: ""
-    suffix: ""
-    bypass-operator: false # ops will get this group if false
-```
 
 **(Optional)**
 You can sort the groups in tablist, with setting the sort-priority interval. The sorting number starts with 0 or 1.
