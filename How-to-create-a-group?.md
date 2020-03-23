@@ -1,13 +1,19 @@
+# Follow these steps:
+**1)**	Go to TabList/config.yml and set `change-prefix-suffix-in-tablist` to true
+
+**2)**	Now find option `use-vault-group-names` <br>
+-  true **-** When setting TabList groups you'll have to set same group name as the LuckPerms group. Vault plugin is required. <br>
+- false **-** When setting TabList groups you'll have to specify a permission and then set it to the LuckPerms group.
+
+**3)**	Type `/tablist reload`
+
+**4)**	Go to TabList/groups.yml and set groups.
+
 Setting
 ---
-Full configuration: https://github.com/montlikadani/TabList/blob/master/groups.yml
-
-To generate a new file for you, you need to **enable** the `change-prefix-suffix-in-tablist` option in config.yml file.
-
-> **(Optional)** - NOT needed
-
 ### How can I create a group?
-You can create groups without limit, any group name are accepted.
+If you have `use-vault-group-names: true` in config.yml, you must set same group name as LuckPerms group's name. <br>
+Instead of the group name you can also type here player's name.
 
 **Example**
 ```
@@ -51,15 +57,6 @@ Example:
     suffix: ""
     sort-priority: 0
 ```
-
-Other
----
-### Player groups
-       players:
-         examplename:
-           prefix: "&a<2>&6"
-           suffix: "&a<2>"
-           sort-priority: 1 (sort priority on player list)
 
 ## Why the groups not work?
 - Make sure you have disabled the `use-vault-group-names` option in config file, **if you not** using Vault.
