@@ -22,7 +22,7 @@ groups:
     prefix: "&7"
     suffix: ""
     sort-priority: 2
-    permission: tablist.default (Only needed if you have use-vault-group-names: true)
+    permission: tablist.default (Only needed if you have use-vault-group-names: false)
   Admin:
     prefix: "%anim:Admin%"
     suffix: "&7 <62>"
