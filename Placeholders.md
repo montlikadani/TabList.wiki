@@ -1,7 +1,7 @@
 ## Placeholders
 ### `Bukkit`
 
-## `Config.yml file placeholders​`
+## `tablist.yml file placeholders​`
      %anim:animName% - Animation name by added in animCreate.yml file.
      %newline% - Adds a new line.
      %staff-online% - Online staffs
@@ -29,25 +29,7 @@
 PlaceholderAPI placeholders: https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders
 - **These placeholders are not work for all options!**
 
-## `Messages.yml file placeholders​`
-     %newline% - Adds a new line.
-     %name% - Player tab name
-     %max% - Max name character
-     %world% - World name
-     %fake-players% - Fake players
-     %player% - Player name
-     %command% - When you type the command (example: /tablist), it writes the command to it.
-     %args% - Subcommand argument
-     %perm% - Permission
-     %tag% - Specified prefix/suffix tag
-     %sender% - Sender (console or player)
-     %subcmd% - Unknown sub-command
-     %amount% - Amount of fake players.
-     %number% - Number of sort priority
-     %target% - Target name
-
 ### `Bungee`
-
 ## `bungeeconfig.yml file placeholders​`
      %ping% - Player ping
      \n - Adds a new line.
