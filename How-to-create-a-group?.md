@@ -21,12 +21,11 @@ groups:
   Default:
     prefix: "&7"
     suffix: ""
-    sort-priority: 2
     permission: tablist.default (Only needed if you have use-vault-group-names: false)
   Admin:
     prefix: "%anim:Admin%"
     suffix: "&7 <62>"
-    sort-priority: 1
+    sort-priority: 1 (Optional if you want to sort the players)
   PlayerName:
     prefix: "&a[MyGroup] &7"
     suffix: ""
