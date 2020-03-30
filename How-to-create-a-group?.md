@@ -29,7 +29,7 @@ groups:
   PlayerName:
     prefix: "&a[MyGroup] &7"
     suffix: ""
-    sort-priority: 3
+    sort-priority: 2
 ```
 
 ## The groups are not working?
