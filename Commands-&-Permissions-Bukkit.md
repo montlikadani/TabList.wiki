@@ -6,27 +6,27 @@
 ( ) = command shortcuts
 
 #  Commands & Permissions for Bukkit
-Command | Permission | Description | Default
------------- | ------------- | ------------- | -------------
-/tablist (or /tl) | tablist.plugininfo | Main plugin info. | false
-/tl help | tablist.help | Help commands. | false
-/tl reload (or rl) | tablist.reload | Reload the plugin. | op
-/tl toggle | tablist.toggle | Toggle on/off the tab. | false
-/tl toggle all | tablist.toggle.all | Toggle on/off the tab for all online players. | false
-/tabname (or /tname) <_name_> | tablist.tabname | Change your tab name. | false
-/tname [player] [name] | tablist.tabname.other | Change other tab name. | false
-/tname reset | tablist.reset | Reset your tab name. | false
-/tname reset [player] | tablist.reset.other | Reset other tab name. | false
-/tl get | tablist.get | Get your tab name. | false
-/tl get [player] | tablist.get.other | Get other player tab name. | false
-/tl fakeplayers (or fp) | tablist.fakeplayers | Fake player command usage. | false
-/tl fp add <_name_> | tablist.fakeplayers.add | Add a fake player. | false
-/tl fp remove <_name_> | tablist.fakeplayers.remove | Remove a fake player. | false
-/tl fp list | tablist.fakeplayers.list | Lists all fake players. | false
-/tl setprefix <_player_> <_prefix_> | tablist.setprefix | Sets the specified player prefix. | false
-/tl setsuffix <_player_> <_suffix_> | tablist.setsuffix | Sets the specified player suffix. | false
-/tl setpriority <_player_> <_priority_> | tablist.setpriority | Sets the specified player sorting priority. | false
-/tl removeplayer <_player_> | tablist.removeplayer | Removes the specified player prefix/suffix. | false
+Command | Permission | Description
+------------ | ------------- | -------------
+/tablist (or /tl) | tablist.plugininfo | Main plugin info
+/tl help | tablist.help | Full commands list
+/tl reload | tablist.reload | Reloads the plugin
+/tl toggle | tablist.toggle | Toggle on/off the tab for player
+/tl toggle all | tablist.toggle.all | Toggle on/off the tab for all online players.
+/tabname (or /tname) <_name_> | tablist.tabname | Changes your's tab name.
+/tname [player] [name] | tablist.tabname.other | Change other tab name.
+/tname reset | tablist.reset | Reset your tab name to the original name.
+/tname reset [player] | tablist.reset.other | Reset other player tab name.
+/tl get | tablist.get | Getting your tab name.
+/tl get [player] | tablist.get.other | Getting other player tab name.
+/tl fakeplayers | tablist.fakeplayers | Lists all fake player commands.
+/tl fakeplayers add <_name_> | tablist.fakeplayers.add | Adds a fake player to the tablist.
+/tl fakeplayers remove <_name_> | tablist.fakeplayers.remove | Removes a fake player from tablist.
+/tl fakeplayers list | tablist.fakeplayers.list | Lists all fake players.
+/tl setprefix <_player_> <_prefix_> | tablist.setprefix | Sets the specified player prefix.
+/tl setsuffix <_player_> <_suffix_> | tablist.setsuffix | Sets the specified player suffix.
+/tl setpriority <_player_> <_priority_> | tablist.setpriority | Sets the specified player sorting priority.
+/tl removeplayer <_player_> | tablist.removeplayer | Removes the specified player prefix/suffix.
 
 
 #  Another Permissions
