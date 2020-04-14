@@ -41,3 +41,5 @@ groups:
 - Make sure you disabled the `tabname.enable` option in config.
 - nop again, make sure you have disabled the `use-essentials-nickname` & `use-displayname` option in config file.
 - no again, reload the plugin. hahhhhhh..
+
+If it absolutely not works, then the last idea is to remove the `scoreboard.dat` file from your world folder and restarting your server.
