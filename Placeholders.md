@@ -24,7 +24,7 @@
      %motd% - Server motd
      %max-players% - Max players
      %online-players% - Online players
-     %ip-address% - You IP address
+     %ip-address% - Your IP address
 
 PlaceholderAPI placeholders: https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders
 - **These placeholders are not work for all options!**
