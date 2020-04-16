@@ -8,9 +8,9 @@
      %ping% - Player ping
      %tps% - Current server tps (Does not work in CraftBukkit versions!)
      %server-time% - Current time (editable time format in config)
-     %server-ram-free% - Free server ram
-     %server-ram-max% - Max server ram
-     %server-ram-used% - Used server ram
+     %server-ram-free% - Free server RAM
+     %server-ram-max% - Max server RAM
+     %server-ram-used% - Used server RAM
      %servertype% - Server type
      %vanished-players% - Amount of vanished players that are online
      %name% - Player tab name
@@ -33,9 +33,9 @@ PlaceholderAPI placeholders: https://github.com/PlaceholderAPI/PlaceholderAPI/wi
 ## `bungeeconfig.yml file placeholders​`
      %ping% - Player ping
      \n - Adds a new line.
-     %ram-used% - Server ram used
-     %ram-free% - Server ram free
-     %ram-max% - Server ram max
+     %ram-used% - Server RAM used
+     %ram-free% - Server RAM free
+     %ram-max% - Server RAM max
      %max-players% - Maximum players that specified in the bungeecord config
      %bungee-online% - Current bungee online count
      %player-country% - Current player country name
