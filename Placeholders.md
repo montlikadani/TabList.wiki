@@ -2,8 +2,8 @@
 ### `Bukkit`
 
 ## `tablist.yml file placeholders​`
-     %anim:animName% - Animation name by added in animCreate.yml file.
-     %newline% - Adds a new line.
+     %anim:animName% - Animation name by added in animCreate.yml file
+     %newline% - Adds a new line
      %staff-online% - Online staffs
      %ping% - Player ping
      %tps% - Current server tps (Does not work in CraftBukkit versions!)
@@ -27,7 +27,7 @@
      %ip-address% - Your IP address
 
 PlaceholderAPI placeholders: https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders
-- **These placeholders are not work for all options!**
+- **These placeholders don't work for all options!**
 
 ### `Bungee`
 ## `bungeeconfig.yml file placeholders​`
