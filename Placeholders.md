@@ -16,7 +16,6 @@
 `%exp-to-level%` - Exp to level <br>
 `%sender%` - Sender's name (Console or player) <br>
 `%xp%` - XP level <br>
-`%time%` - Current time <br>
 `%date%` - Current date <br>
 `%level%` - Player's level <br>
 `%mc-version%` - Minecraft version <br>
