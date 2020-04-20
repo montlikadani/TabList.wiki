@@ -24,9 +24,12 @@ Command | Permission | Description
 /tl fakeplayers remove <_name_> | tablist.fakeplayers.remove | Removes a fake player from tablist.
 /tl fakeplayers list | tablist.fakeplayers.list | Lists all fake players.
 /tl setprefix <_player_> <_prefix_> | tablist.setprefix | Sets the specified player prefix.
+/tl setprefix <_player_> <_group_> <_prefix_> | tablist.setprefix | Sets the given group prefix.
 /tl setsuffix <_player_> <_suffix_> | tablist.setsuffix | Sets the specified player suffix.
+/tl setsuffix <_player_> <_group_> <_suffix_> | tablist.setsuffix | Sets the given group suffix.
 /tl setpriority <_player_> <_priority_> | tablist.setpriority | Sets the specified player sorting priority.
-/tl removeplayer <_player_> | tablist.removeplayer | Removes the specified player prefix/suffix.
+/tl removegroup <_player_> | tablist.removegroup | Removes the specified player prefix/suffix.
+/tl removegroup <_player_> <_group_> | tablist.removegroup | Removes the specified player group.
 
 
 #  Another Permissions
