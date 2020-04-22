@@ -72,18 +72,14 @@ Example
 
 **Is it possible to have another worlds to show this tablist instead of creating a lot of lines? (Optional)**
 
-Yea, use `display-in-other-worlds` list and add the world names where you want to show the tablist.
+Yea, separate the world names with `, ` and add the world names where you want to show the tablist.
 
   Example
 
      per-world:
-       lobby:
+       lobby, hub, lobby2:
          header:
          - "&aThis is a per-world plugin."
-
-         display-in-other-worlds:
-         - hub
-         - lobby (you should put the same world here too)
 
 **How do I create a per-world player tablist with named another player?**
 
