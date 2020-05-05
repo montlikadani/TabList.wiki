@@ -33,13 +33,10 @@ groups:
 ```
 
 ## The groups are not working?
-- Make sure you have disabled the `use-vault-group-names` option in config file, **if you not** using Vault.
-  - If you using the Vault, you don't need to disable this, because this option ignores the permission checking in that group, **so you need to specify the correct group name instead of permission in the section.**
-- But still not work. Why? Make sure you have configured correctly the tablist group permission to that permission system group.
+- Make sure you have configured correctly the tablist group permission to that permission system group.
 - Make sure you not have any scoreboard plugin installed on your server. If have one then you should remove or disable that, because in some softwares the tablist groups will break with that.
 - Make sure you not given the world name where you are.
 - Make sure you disabled the `tabname.enable` option in config.
-- nop again, make sure you have disabled the `use-essentials-nickname` & `use-displayname` option in config file.
 - no again, reload the plugin. hahhhhhh..
 
 If it absolutely not works, then the last idea is to remove the `scoreboard.dat` file from your world folder and restarting your server.
