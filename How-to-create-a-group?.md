@@ -12,7 +12,6 @@
 Setting groups.yml
 ---
 ### How can I create a group?
-If you have `use-vault-group-names: true` in config.yml, you must set same group name as permissions group's name. <br>
 Instead of the group name you can also type here player's name.
 
 ### **Example**
@@ -21,7 +20,7 @@ groups:
   Default:
     prefix: "&7"
     suffix: ""
-    permission: tablist.default (Only needed if you have use-vault-group-names: false)
+    permission: tablist.default (Only needed if you not want to use group names)
   Admin:
     prefix: "%anim:Admin%"
     suffix: "&7 <62>"
