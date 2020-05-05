@@ -1,13 +1,9 @@
 # Follow these steps:
 **1)**	Go to TabList/config.yml and set `change-prefix-suffix-in-tablist` to true
 
-**2)**	Now find option `use-vault-group-names` <br>
--  true **-** When setting TabList groups you'll have to set same group name as the permissions group. Vault plugin is required. <br>
-- false **-** When setting TabList groups you'll have to specify a permission and then set it to the permissions group.
+**2)**	Type `/tablist reload`
 
-**3)**	Type `/tablist reload`
-
-**4)**	Go to TabList/groups.yml and set groups.
+**3)**	Go to TabList/groups.yml and set groups.
 
 Setting groups.yml
 ---
