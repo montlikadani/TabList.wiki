@@ -29,7 +29,7 @@ groups:
 
 ## The groups are not working?
 - Make sure you have configured correctly the tablist group permission to that permission system group.
-- Make sure you not have any scoreboard plugin installed on your server. If have one then you should remove or disable that, because in some softwares the tablist groups will break with that.
+- Make sure you not have any scoreboard plugin installed on your server. If have one then you should enable the `use-own-scoreboard` option in config file.
 - Make sure you not given the world name where you are.
 - Make sure you disabled the `tabname.enable` option in config.
 - no again, reload the plugin. hahhhhhh..
