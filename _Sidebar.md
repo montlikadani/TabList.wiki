@@ -13,7 +13,7 @@
   <li><a href="Placeholders"><b>Placeholders</b></a></li>
     <ul>
       <li><a href="Plugin-placeholders">Plugin placeholders</a></li>
-      <li><a href="PlaceholderAPI-placeholders">PlaceholderAPI placeholders</a><br></li>
+      <li><a href="PlaceholderAPI-placeholders">PlaceholderAPI</a><br></li>
     </ul>
   <li><a href="Symbols"><b>Symbols</b></a><br></li>
 </ul>
