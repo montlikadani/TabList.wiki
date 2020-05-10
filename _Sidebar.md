@@ -10,7 +10,7 @@
   <li><a href="How-do-I-rename-my-tablist-name-without-group%3F"><b>How do I rename my tablist name without group?</b></a><br></li>
   <li><a href="How-can-I-use-the-custom-tablist-object-type%3F"><b>How can I use the custom tablist object type?</b></a><br></li>
   <li><a href="TabList-Usage"><b>TabList Usage</b></a><br></li>
-  <li><a href="Commands-&-Permissions"><b>Placeholders</b></a></li>
+  <li><a href="Placeholders"><b>Placeholders</b></a></li>
     <ul>
       <li><a href="Plugin-placeholders">Plugin placeholders</a></li>
       <li><a href="PlaceholderAPI-placeholders">PlaceholderAPI placeholders</a><br></li>
