@@ -3,6 +3,13 @@
 ## tablist.yml file placeholders​
 `%anim:animName%` - Animation name by added in animCreate.yml file <br>
 `%newline%` - Adds a new line <br>
+`%player%` - Player's name <br>
+`%player-displayname%` - Player's display name <br>
+`%player-gamemode%` - Player's game mode <br>
+`%player-uuid%` - Player's UUID <br>
+`%world%` - Current world name <br>
+`%player-health%` - Current level of health <br>
+`%player-max-health%` - Max health <br>
 `%staff-online%` - Online staffs <br>
 `%ping%` - Player's ping <br>
 `%tps%` - Current server tps (Does NOT work on CraftBukkit server type!) <br>
