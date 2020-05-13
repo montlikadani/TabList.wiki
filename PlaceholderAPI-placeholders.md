@@ -1,6 +1,6 @@
 ## PlaceholderAPI
 Want to use PlaceholderAPI placeholders? 
-* You need to have PlaceholderAPI plugin installed. 
+* You need to have <a href="https://www.spigotmc.org/resources/placeholderapi.6245/">PlaceholderAPI plugin</a> installed. 
 * Then you need to download any expansion with command `/papi ecloud download ExpansionName` and `/papi reload`. 
 * Now you can use these placeholders from downloaded expansion in your tablist!
 
