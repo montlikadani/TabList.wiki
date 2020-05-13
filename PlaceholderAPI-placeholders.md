@@ -1,9 +1,10 @@
 ## PlaceholderAPI
-To install expansions use `/papi ecloud download ExpansionName`
+Want to use PlaceholderAPI placeholders? 
+* You need to have PlaceholderAPI plugin installed. 
+* Then you need to download any expansion with command `/papi ecloud download ExpansionName` and `/papi reload`. 
+* Now you can use these placeholders from downloaded expansion in your tablist!
 
-`%player_name%` placeholder does not work? Use `/papi ecloud download Player`
-
-Placeholders: https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders
+**Available expansions: https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders**
 ## Without PlaceholderAPI
 If you do not use it, these placeholders will be replaced by:
 
