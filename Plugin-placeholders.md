@@ -29,10 +29,7 @@
 `%motd%` - Server MOTD <br>
 `%max-players%` - Max players <br>
 `%online-players%` - Online players <br>
-`%ip-address%` - Your IP address <br>
-
-PlaceholderAPI placeholders: https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders
-- **These placeholders don't work for all options!**
+`%ip-address%` - Your IP address <br><br>
 
 # Bungee
 ## bungeeconfig.yml file placeholders​
