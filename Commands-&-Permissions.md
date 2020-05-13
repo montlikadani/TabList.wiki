@@ -1,6 +1,6 @@
 <ul>
   <ul>
-    <li><a href="Commands-&-Permissions-Bukkit">Bukkit</a></li>
-    <li><a href="Commands-&-Permissions-BungeeCord">BungeeCord</a><br></li>
+    <li><a href="Commands-&-Permissions-Bukkit">For Bukkit</a></li>
+    <li><a href="Commands-&-Permissions-BungeeCord">For BungeeCord</a><br></li>
   </ul>
 </ul>
