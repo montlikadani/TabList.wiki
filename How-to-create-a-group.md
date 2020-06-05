@@ -32,6 +32,6 @@ groups:
 - Make sure you not have any scoreboard plugin installed on your server. If have one then you should enable the `use-own-scoreboard` option in config file.
 - Make sure you not given the world name where you are.
 - Make sure you disabled the `tabname.enable` option in config.
-- no again, reload the plugin. hahhhhhh..
+- no again, reload the plugin.
 
 If it absolutely not works, then the last idea is to remove the `scoreboard.dat` file from your world folder and restarting your server.
