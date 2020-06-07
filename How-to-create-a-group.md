@@ -3,7 +3,16 @@
 
 **2)**	Type `/tablist reload`
 
-**3)**	Go to TabList/groups.yml and set groups.
+**3)**	Go to TabList/groups.yml and set groups. Or using commands to setup some prefix/suffix for your group.
+
+Using commands to setup group
+---
+### setprefix
+There is an ability to make a group within this command. If you use `/tl setprefix <player> <groupName> <prefix>`, then it will set the prefix for the given player and also it saves the given group name to the file.
+### setsuffix
+_same as above_
+### setpriority
+Using setpriority will adds ability to sort players in tablist. If you use `/tl setpriority <player> <groupName> <priorityNumber>`, it will set the priority for the given player and also saves the group priority to the groups file. 
 
 Setting groups.yml
 ---
@@ -28,10 +37,9 @@ groups:
 ```
 
 ## The groups are not working?
-- Make sure you have configured correctly the tablist group permission to that permission system group.
+- Make sure you have configured correctly the tablist group permission to that permission system group if you have.
 - Make sure you not have any scoreboard plugin installed on your server. If have one then you should enable the `use-own-scoreboard` option in config file.
 - Make sure you not given the world name where you are.
-- Make sure you disabled the `tabname.enable` option in config.
 - no again, reload the plugin.
 
 If it absolutely not works, then the last idea is to remove the `scoreboard.dat` file from your world folder and restarting your server.
