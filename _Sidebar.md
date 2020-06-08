@@ -4,6 +4,7 @@
     <ul>
       <li><a href="Commands-&-Permissions-Bukkit">Bukkit</a></li>
       <li><a href="Commands-&-Permissions-BungeeCord">BungeeCord</a><br></li>
+      <li><a href="Commands-&-Permissions-Sponge">Sponge</a><br></li>
     </ul>
   <li><a href="How-to-create-a-group"><b>How to create a group</b></a><br></li>
   <li><a href="How-to-show-LuckPerms-prefix-in-Tablist%3F"><b>How to show LuckPerms prefix in Tablist?</b></a><br></li>
