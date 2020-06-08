@@ -50,3 +50,24 @@
 `%date%` - Current date <br>
 `%server%` - Current server name <br>
 `%server-online%` - Online players on the server <br>
+
+# Sponge
+`%player%` - Player's name<br>
+`%player-ping%` - Player's ping<br>
+`%player-uuid%` - Player's uuid<br>
+`%world%` - Player's current world<br>
+`%player-health%` - Player's current health<br>
+`%player-max-health%` - Player's max health<br>
+`%server-time%` - Current server time<br>
+`%date%` - Current date<br>
+`%server-ram-used%` - Server RAM used<br>
+`%server-ram-free%` - Server RAM free<br>
+`%server-ram-max%` - Server RAM max<br>
+`%online-players%` - Current available players on the server<br>
+`%max-players%` - Maximum players<br>
+`%servertype%` - Server software type<br>
+`%staff-online%` - Online staffs<br>
+`%ip-address%` - Current player's ip address<br>
+`%mc-version%` - Minecraft version<br>
+`%motd%` - Current server motd<br>
+`\n` - Adds a new line<br>
