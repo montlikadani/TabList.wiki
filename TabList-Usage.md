@@ -1,4 +1,3 @@
-# Bukkit
 ### How do I enable the tablist?
 You need to enable the **`enable`** option in tablist.yml file to work. (default is true)
 
