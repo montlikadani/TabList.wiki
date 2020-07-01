@@ -1,0 +1,1 @@
+Just use `<#ffffff>` or your custom hex color format to replace to the given color.
