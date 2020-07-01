@@ -1,6 +1,4 @@
 # Bukkit
-**The tablist options moved from config.yml to a new file named with [tablist.yml](https://github.com/montlikadani/TabList/blob/master/tablist.yml).**
-
 ### How do I enable the tablist?
 You need to enable the **`enable`** option in tablist.yml file to work. (default is true)
 
