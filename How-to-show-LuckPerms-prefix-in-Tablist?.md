@@ -7,7 +7,7 @@
 
 **3)**	Type `/tablist reload`
 
-**2)**	Go to TabList/groups.yml and set groups.
+**4)**	Go to TabList/groups.yml and set groups.
 
 
 As prefix use placeholder **%luckperms_prefix%**. If you want you can also use this one for sufix **%luckperms_suffix%**.
