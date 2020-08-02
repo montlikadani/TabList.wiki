@@ -12,7 +12,7 @@ There is an ability to make a group within this command. If you use `/tl setpref
 ### setsuffix
 _same as above_
 ### setpriority
-Using setpriority will adds ability to sort players in tablist. If you use `/tl setpriority <player> <groupName> <priorityNumber>`, it will set the priority for the given player and also saves the group priority to the groups file. 
+Using setpriority will adds ability to sort players in tablist. If you use `/tl setpriority <player/group> <priorityNumber>`, it will set the priority for the given player and also saves the group priority to the groups file. 
 
 Setting groups.yml manually
 ---
