@@ -24,7 +24,7 @@ groups:
   Default:
     prefix: "&7"
     suffix: ""
-    permission: tablist.default (Only needed if you don't want to your permission plugin group names)
+    permission: tablist.default (Only needed if you don't use your permission plugin group names)
   Admin:
     prefix: "%anim:Admin%"
     suffix: "&7 <62>"
