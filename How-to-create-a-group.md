@@ -35,6 +35,9 @@ groups:
     sort-priority: 2
 ```
 
+### If you are looking for luckperms or any other permissions plugin prefixes
+You can use PlaceholderAPI placeholders, install your permission plugin expansion (if required), and after you can use that group plugin placeholders, like we have luckperms and we using `%luckperms_prefix%`
+
 ## The groups are not working?
 - Make sure you have configured correctly the tablist group permission to that permission system group if you have.
 - Make sure you not have any scoreboard plugin installed on your server. If have one then you should enable the `use-own-scoreboard` option in config file.
