@@ -23,13 +23,10 @@ Command | Permission | Description
 /tl fakeplayers add <_name_> | tablist.fakeplayers.add | Adds a fake player to the tablist.
 /tl fakeplayers remove <_name_> | tablist.fakeplayers.remove | Removes a fake player from tablist.
 /tl fakeplayers list | tablist.fakeplayers.list | Lists all fake players.
-/tl setprefix <_player_> <_prefix_> | tablist.setprefix | Sets the specified player prefix.
-/tl setprefix <_player_> <_group_> <_prefix_> | tablist.setprefix | Sets the given group prefix.
-/tl setsuffix <_player_> <_suffix_> | tablist.setsuffix | Sets the specified player suffix.
-/tl setsuffix <_player_> <_group_> <_suffix_> | tablist.setsuffix | Sets the given group suffix.
-/tl setpriority <_player_> <_priority_> | tablist.setpriority | Sets the specified player sorting priority.
-/tl removegroup <_player_> | tablist.removegroup | Removes the specified player prefix/suffix.
-/tl removegroup <_player_> <_group_> | tablist.removegroup | Removes the specified player group.
+/tl setprefix <_player/group_> <_prefix_> | tablist.setprefix | Sets the specified player/group prefix.
+/tl setsuffix <_player/group_> <_suffix_> | tablist.setsuffix | Sets the specified player/group suffix.
+/tl setpriority <_player/group_> <_priority_> | tablist.setpriority | Sets the specified player/group sorting priority.
+/tl removegroup <_player_> | tablist.removegroup | Removes the specified group.
 
 
 #  Another Permissions
