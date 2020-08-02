@@ -3,20 +3,19 @@
 
 **2)**	Type `/tablist reload`
 
-**3)**	Go to TabList/groups.yml and set groups. Or using commands to setup some prefix/suffix for your group.
+**3)**	Go to TabList/groups.yml and set groups. Or use commands to setup some prefix/suffix for your group.
 
 Using commands to setup group
 ---
 ### setprefix
-There is an ability to make a group within this command. If you use `/tl setprefix <player> <groupName> <prefix>`, then it will set the prefix for the given player and also it saves the given group name to the file.
+There is an ability to make a group within this command. If you use `/tl setprefix <player/group> <prefix>`, then it will set the prefix for the given player and also it saves the given group name to the file.
 ### setsuffix
 _same as above_
 ### setpriority
 Using setpriority will adds ability to sort players in tablist. If you use `/tl setpriority <player> <groupName> <priorityNumber>`, it will set the priority for the given player and also saves the group priority to the groups file. 
 
-Setting groups.yml
+Setting groups.yml manually
 ---
-### How can I create a group?
 Instead of the group name you can also type here player's name.
 
 ### **Example**
