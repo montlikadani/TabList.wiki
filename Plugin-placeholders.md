@@ -57,7 +57,7 @@
 `%player-uuid%` - Player's uuid<br>
 `%player-level%` - Returns the player level<br>
 `%player-total-level%` - Returns player total level<br>
-`%tps%` - Returns the current ticks per second of the server.
+`%tps%` - Returns the current ticks per second of the server.<br>
 `%world%` - Player's current world<br>
 `%player-health%` - Player's current health<br>
 `%player-max-health%` - Player's max health<br>
