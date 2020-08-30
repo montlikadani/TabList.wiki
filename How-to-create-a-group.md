@@ -40,8 +40,5 @@ You can use PlaceholderAPI placeholders, install your permission plugin expansio
 
 ## The groups are not working?
 - Make sure you have configured correctly the tablist group permission to that permission system group if you have.
-- Make sure you not have any scoreboard plugin installed on your server. If have one then you should enable the `use-own-scoreboard` option in config file.
 - Make sure you not given the world name where you are.
 - no again, reload the plugin.
-
-If it absolutely not works, then the last idea is to remove the `scoreboard.dat` file from your world folder and restarting your server.
