@@ -22,6 +22,8 @@ Command | Permission | Description
 /tl fakeplayers | tablist.fakeplayers | Lists all fake player commands.
 /tl fakeplayers add <_name_> | tablist.fakeplayers.add | Adds a fake player to the tablist.
 /tl fakeplayers remove <_name_> | tablist.fakeplayers.remove | Removes a fake player from tablist.
+/tl fakeplayers setskin <_name_> <_realUUID_> | tablist.fakeplayers.setskin | Sets the real player skin for the given fake player.
+/tl fakeplayers setping <_name_> <_pingAmount_> | tablist.fakeplayers.setping | Sets the ping for the given fake player.
 /tl fakeplayers list | tablist.fakeplayers.list | Lists all fake players.
 /tl setprefix <_player/group_> <_prefix_> | tablist.setprefix | Sets the specified player/group prefix.
 /tl setsuffix <_player/group_> <_suffix_> | tablist.setsuffix | Sets the specified player/group suffix.
