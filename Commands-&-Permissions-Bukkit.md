@@ -8,7 +8,7 @@
 #  Commands & Permissions for Bukkit
 Command | Permission | Description
 ------------ | ------------- | -------------
-/tablist (or /tl) | tablist.plugininfo | Main plugin info
+/tablist (or /tl) | - | Main plugin info
 /tl help | tablist.help | Full commands list
 /tl reload | tablist.reload | Reloads the plugin
 /tl toggle | tablist.toggle | Toggle on/off the tab for player
