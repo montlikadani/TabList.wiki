@@ -1,6 +1,8 @@
 ## Some of API documentation for developers
 The current API implementation in this plugin is not well-documented, but it is not very difficult to understand which methods do what. Also, there is no any event fired, but will get added if there are any user-request.
 
+More API methods can be found in [TabListAPI](https://github.com/montlikadani/TabList/blob/master/src/main/java/hu/montlikadani/tablist/bukkit/API/TabListAPI.java) class.
+
 # Creating a fake player
 _This method only adds a new player to the player list not spawns a new entityplayer, or adds into player count list (server list)._
 
