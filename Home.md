@@ -4,7 +4,7 @@ The source code is public, but please _do not copy-paste my code!_
 
 :rocket: The latest downloads can be found on [SpigotMC](https://www.spigotmc.org/resources/46229/).
 
-DEV (experimental) releases can be found on [our Discord](https://discordapp.com/invite/XsfT5cJ).
+DEV (experimental) releases can be found on [Actions](https://github.com/montlikadani/TabList/actions) page.
 
 ## Support
 ### I would like to report a bug or an issue
