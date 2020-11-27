@@ -1,5 +1,5 @@
 ## Information
-Fonts component have been added in tablist v5.5.0 in order to use custom fonts that can be found in your client jar file.
+Fonts component have been added in tablist v5.5.0 in order to use custom fonts that can be found in your client jar file. Also, this is only works in **1.16+** versions.
 
 ## How do I add custom fonts into client?
 The first thing is that custom fonts are **NOT resource packs**, because if they were, it can overwrite the entire client by font. But you can do this by inserting your custom font into an existing downloaded client jar file with just a few clicks and without any heavy type of coding.
