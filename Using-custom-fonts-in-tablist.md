@@ -16,7 +16,7 @@ https://fonts.google.com/
 1. Once you have selected your favorite font, download and unzip the `.ttf` file somewhere where you can access it. Next, create a json file whose name can be the name of the downloaded font or something other but **without special characters**. Put `.json` as the file type.
 
 Now we have this two file<br>
-![Files](https://imgur.com/a/zrb2xCa)
+![Files](https://i.imgur.com/bsz1EoG.png)
 
 2. Now open your .json file and paste this into the file
 ```json
@@ -38,7 +38,7 @@ Replace `yourFontName` into the font name you choosed.
 3. Save and close the file.
 4. Now open the `.minecraft` folder located in your user folder. Open and browse to the `versions` folder, which contains the downloaded versions. Open the `1.16` file where you will find a jar file. Try opening the jar file using _WinRar_, it will take a while to load the files. If successful, open the `assets` folder, including `minecraft`, and finally the `font` folder. Copy the two json and font files and paste the copied items into this folder. Close and start the client.
 
-![Copied files](https://imgur.com/a/dazMk1W)
+![Copied files](https://i.imgur.com/tsgSIL9.png)
 
 5. Now go into the tablist.yml file configuration and add the `{font=myFontName}` component to the header/footer list. Replace `myFontName` to the font you selected. Reload the plugin and see what happens.
 
@@ -49,4 +49,4 @@ header:
 **Don't forget to close the font tag to do not affect other lines.**
 
 Now it looks like<br>
-![Example](https://imgur.com/a/5EqfwZF)
+![Example](https://i.imgur.com/tv4QRei.png)
