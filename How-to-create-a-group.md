@@ -11,8 +11,6 @@ Using commands to setup group
 There is an ability to make a group within this command. If you use `/tl setprefix <player/group> <prefix>`, then it will set the prefix for the given player and also it saves the given group name to the file.
 ### setsuffix
 _same as above_
-### setpriority
-Using setpriority will adds ability to sort players in tablist. If you use `/tl setpriority <player/group> <priorityNumber>`, it will set the priority for the given player and also saves the group priority to the groups file. 
 
 Setting groups.yml manually
 ---
@@ -28,11 +26,9 @@ groups:
   Admin:
     prefix: "%anim:Admin%"
     suffix: "&7 <62>"
-    sort-priority: 1 (Optional if you want to sort the players)
   PlayerName:
     prefix: "&a[MyGroup] &7"
     suffix: ""
-    sort-priority: 2
 ```
 
 ### If you are looking for luckperms or any other permissions plugin prefixes
