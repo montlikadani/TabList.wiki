@@ -20,12 +20,10 @@ If you have group named admin in LuckPerms, in TabList/groups.yml create group w
   admin:
     prefix: "%luckperms_prefix%"
     sufix: ""
-    sort-priority: 1
 
   PlayerName:
     prefix: "%luckperms_prefix%"
     sufix: "%luckperms_suffix%"
-    sort-priority: 2
 ```
 
 ## It doesn’t show the correct prefix?
