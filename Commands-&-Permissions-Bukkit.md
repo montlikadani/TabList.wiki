@@ -27,7 +27,6 @@ Command | Permission | Description
 /tl fakeplayers list | tablist.fakeplayers.list | Lists all fake players.
 /tl setprefix <_player/group_> <_prefix_> | tablist.setprefix | Sets the specified player/group prefix.
 /tl setsuffix <_player/group_> <_suffix_> | tablist.setsuffix | Sets the specified player/group suffix.
-/tl setpriority <_player/group_> <_priority_> | tablist.setpriority | Sets the specified player/group sorting priority.
 /tl removegroup <_player_> | tablist.removegroup | Removes the specified group.
 
 
