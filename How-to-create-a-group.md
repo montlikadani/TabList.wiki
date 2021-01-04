@@ -36,5 +36,6 @@ You can use PlaceholderAPI placeholders, install your permission plugin expansio
 
 ## The groups are not working?
 - Make sure you have configured correctly the tablist group permission to that permission system group if you have.
-- Make sure you not given the world name where you are.
+- Make sure you not given the world name in restricted worlds where you are.
+- If you have LuckPerms, check if your groups have any weights set and change it to lower or remove from player.
 - no again, reload the plugin.
