@@ -1,7 +1,7 @@
 # Bukkit
 
 ## tablist.yml file placeholders​
-`%anim:animName%` - Animation name by added in animCreate.yml file<br>
+`%anim:animName%` - Animated text from animcreator.yml file<br>
 `%newline%` - Adds a new line<br>
 `%player%` - Player's name<br>
 `%player-displayname%` - Player's display name<br>
