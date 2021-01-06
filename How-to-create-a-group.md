@@ -22,20 +22,23 @@ groups:
   Default:
     prefix: "&7"
     suffix: ""
+    tabname: "%player%"
     permission: tablist.default (Only needed if you don't use your permission plugin group names)
   Admin:
     prefix: "%anim:Admin%"
     suffix: "&7 <62>"
-  PlayerName:
+    tabname: "%essentials_nickname%"
+  PlayerName: // Here is the player name
     prefix: "&a[MyGroup] &7"
     suffix: ""
 ```
 
 ### If you are looking for luckperms or any other permissions plugin prefixes
-You can use PlaceholderAPI placeholders, install your permission plugin expansion (if required), and after you can use that group plugin placeholders, like we have luckperms and we using `%luckperms_prefix%`
+You can use PlaceholderAPI placeholders, install your permission plugin expansion (if required), and after you can use that plugin placeholders, like we have luckperms and we using `%luckperms_prefix%`
 
 ## The groups are not working?
 - Make sure you have configured correctly the tablist group permission to that permission system group if you have.
 - Make sure you not given the world name in restricted worlds where you are.
 - If you have LuckPerms, check if your groups have any weights set and change it to lower or remove from player.
+- Make sure there is no any confict in your plugins with this tablist.
 - no again, reload the plugin.
