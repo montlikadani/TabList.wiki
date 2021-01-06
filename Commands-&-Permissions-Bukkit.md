@@ -13,18 +13,14 @@ Command | Permission | Description
 /tl reload | tablist.reload | Reloads the plugin
 /tl toggle | tablist.toggle | Toggle on/off the tab for player
 /tl toggle all | tablist.toggle.all | Toggle on/off the tab for all online players.
-/tabname (or /tname) <_name_> | tablist.tabname | Changes your's tab name.
-/tname [player] [name] | tablist.tabname.other | Change other tab name.
-/tname reset | tablist.reset | Reset your tab name to the original name.
-/tname reset [player] | tablist.reset.other | Reset other player tab name.
-/tl get | tablist.get | Getting your tab name.
-/tl get [player] | tablist.get.other | Getting other player tab name.
 /tl fakeplayers | tablist.fakeplayers | Lists all fake player commands.
-/tl fakeplayers add <_name_> | tablist.fakeplayers.add | Adds a fake player to the tablist.
-/tl fakeplayers remove <_name_> | tablist.fakeplayers.remove | Removes a fake player from tablist.
-/tl fakeplayers setskin <_name_> <_realUUID_> | tablist.fakeplayers.setskin | Sets the real player skin for the given fake player.
-/tl fakeplayers setping <_name_> <_pingAmount_> | tablist.fakeplayers.setping | Sets the ping for the given fake player.
-/tl fakeplayers list | tablist.fakeplayers.list | Lists all fake players.
+/tl fakeplayers add <_name_> | tablist.fakeplayers | Adds a fake player to the tablist.
+/tl fakeplayers rename <_name_> <_newname_> | tablist.fakeplayers | Renames the given fake player to the new name.
+/tl fakeplayers setdisplayname <_name_> <_displayname_> | tablist.fakeplayers | Sets the display name of the given fake player.
+/tl fakeplayers remove <_name_> | tablist.fakeplayers | Removes a fake player from tablist.
+/tl fakeplayers setskin <_name_> <_realUUID_> | tablist.fakeplayers | Sets the real player skin for the given fake player.
+/tl fakeplayers setping <_name_> <_pingAmount_> | tablist.fakeplayers | Sets the ping for the given fake player.
+/tl fakeplayers list | tablist.fakeplayers | Lists all fake players.
 /tl setprefix <_player/group_> <_prefix_> | tablist.setprefix | Sets the specified player/group prefix.
 /tl setsuffix <_player/group_> <_suffix_> | tablist.setsuffix | Sets the specified player/group suffix.
 /tl removegroup <_player_> | tablist.removegroup | Removes the specified group.
