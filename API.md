@@ -11,13 +11,14 @@ _This method only adds a new player to the player list not spawns a new entitypl
  * Create and returns a new fake player with their settings.
  * 
  * @param owner {@link Player}
- * @param name The fake player name that will shown on player list (can supports colors)
+ * @param name The fake player name
  * @param realUUID An uuid which should be a real & registered player uuid, that refers to player skin. (The server should be online mode)
  * @param pingLatency The fake player current ping latency (> -1)
  * @return {@link IFakePlayers} the new fake player
  */
 public IFakePlayers createNewFakePlayer(Player owner, String name, String realUUID, int pingLatency) {
-    IFakePlayers fp = new FakePlayers(name);
+    IFakePlayers fp = new FakePlayers();
+    fp.setName(name);
     fp.createNewFakePlayer(owner, realUUID, pingLatency);
     return fp;
 }
