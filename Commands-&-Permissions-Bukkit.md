@@ -1,11 +1,10 @@
-## Explanation
-< > = required arguments
+### Index
+- [basic commands](https://github.com/montlikadani/TabList/wiki/Commands-%26-Permissions-Bukkit#basic-commands)
+- [meta-formatting](https://github.com/montlikadani/TabList/wiki/Commands-%26-Permissions-Bukkit#groupplayer-meta-formatting)
+- [fake players](https://github.com/montlikadani/TabList/wiki/Commands-%26-Permissions-Bukkit#fake-players)
+- [misc permissions](https://github.com/montlikadani/TabList/wiki/Commands-%26-Permissions-Bukkit#another-permissions)
 
-[ ] = optional arguments
-
-( ) = command shortcuts
-
-#  Commands & Permissions for Bukkit
+# Commands & Permissions for Bukkit
 ## Basic commands
 Command | Permission | Description
 ------------ | ------------- | -------------
