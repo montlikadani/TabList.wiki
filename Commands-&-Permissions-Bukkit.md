@@ -6,6 +6,7 @@
 ( ) = command shortcuts
 
 #  Commands & Permissions for Bukkit
+## Basic commands
 Command | Permission | Description
 ------------ | ------------- | -------------
 /tablist (or /tl) | - | Main plugin info
@@ -13,18 +14,36 @@ Command | Permission | Description
 /tl reload | tablist.reload | Reloads the plugin
 /tl toggle | tablist.toggle | Toggle on/off the tab for player
 /tl toggle all | tablist.toggle.all | Toggle on/off the tab for all online players.
-/tl fakeplayers | tablist.fakeplayers | Lists all fake player commands.
-/tl fakeplayers add <_name_> | tablist.fakeplayers | Adds a fake player to the tablist.
-/tl fakeplayers rename <_name_> <_newname_> | tablist.fakeplayers | Renames the given fake player to the new name.
-/tl fakeplayers setdisplayname <_name_> <_displayname_> | tablist.fakeplayers | Sets the display name of the given fake player.
-/tl fakeplayers remove <_name_> | tablist.fakeplayers | Removes a fake player from tablist.
-/tl fakeplayers setskin <_name_> <_realUUID_> | tablist.fakeplayers | Sets the real player skin for the given fake player.
-/tl fakeplayers setping <_name_> <_pingAmount_> | tablist.fakeplayers | Sets the ping for the given fake player.
-/tl fakeplayers list | tablist.fakeplayers | Lists all fake players.
-/tl setprefix <_player/group_> <_prefix_> | tablist.setprefix | Sets the specified player/group prefix.
-/tl setsuffix <_player/group_> <_suffix_> | tablist.setsuffix | Sets the specified player/group suffix.
-/tl removegroup <_player_> | tablist.removegroup | Removes the specified group.
 
+---
+## Group/player meta formatting
+Command | Permision | Description
+------------ | ------------- | -------------
+/tl group `name` prefix `prefix` | tablist.groupmeta | Sets the given group prefix.
+/tl group `name` suffix `suffix` | tablist.groupmeta | Sets the given group suffix.
+/tl group `name` remove | tablist.groupmeta | Removes the given group entirely.
+/tl player `name` prefix `prefix` | tablist.playermeta | Sets the given player prefix.
+/tl player `name` suffix `suffix` | tablist.playermeta | Sets the given player suffix.
+/tl player `name` remove | tablist.playermeta | Removes the given player entirely.
+
+If you want to put a space between prefix and tabname you can use the prefix command like this:<br>
+Use quotation mark `""` in order to use space: `"myPrefix "`
+```
+/tl player playerName prefix "myPrefix "
+```
+
+---
+## Fake players
+Command | Permision | Description
+------------ | ------------- | -------------
+/tl fakeplayers | tablist.fakeplayers | Lists all fake player commands.
+/tl fakeplayers add `name` | tablist.fakeplayers | Adds a fake player to the tablist.
+/tl fakeplayers rename `name` `newname` | tablist.fakeplayers | Renames the given fake player to the new name.
+/tl fakeplayers setdisplayname `name` `displayname` | tablist.fakeplayers | Sets the display name of the given fake player.
+/tl fakeplayers remove `name` | tablist.fakeplayers | Removes a fake player from tablist.
+/tl fakeplayers setskin `name` `realUUID` | tablist.fakeplayers | Sets the real player skin for the given fake player.
+/tl fakeplayers setping `name` `pingAmount` | tablist.fakeplayers | Sets the ping for the given fake player.
+/tl fakeplayers list | tablist.fakeplayers | Lists all fake players.
 
 #  Another Permissions
 `tablist.*` - Allow all TabList permissions.
