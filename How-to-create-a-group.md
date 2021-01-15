@@ -7,10 +7,10 @@
 
 Using commands to setup group
 ---
-### setprefix
-There is an ability to make a group within this command. If you use `/tl setprefix <player/group> <prefix>`, then it will set the prefix for the given player and also it saves the given group name to the file.
-### setsuffix
-_same as above_
+### Setting prefixes/suffixes with command
+There is an ability to make a group within this command. If you use `/tl group <name> prefix "prefixHere "`, then it will set the prefix for the given player and also it saves the given group name to the file.
+
+**Please refer to use [meta-formatting](https://github.com/montlikadani/TabList/wiki/Commands-&-Permissions-Bukkit#groupplayer-meta-formatting) page.**
 
 Setting groups.yml manually
 ---
