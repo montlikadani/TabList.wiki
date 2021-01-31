@@ -38,7 +38,7 @@ Command | Permision | Description
 /tl fakeplayers | tablist.fakeplayers | Lists all fake player commands.
 /tl fakeplayers add `name` | tablist.fakeplayers | Adds a fake player to the tablist.
 /tl fakeplayers rename `name` `newname` | tablist.fakeplayers | Renames the given fake player to the new name.
-/tl fakeplayers setdisplayname `name` `displayname` | tablist.fakeplayers | Sets the display name of the given fake player.
+/tl fakeplayers setdisplayname `name` `" displayname even with spaces"` | tablist.fakeplayers | Sets the display name of the given fake player.
 /tl fakeplayers remove `name` | tablist.fakeplayers | Removes a fake player from tablist.
 /tl fakeplayers setskin `name` `realUUID` | tablist.fakeplayers | Sets the real player skin for the given fake player.
 /tl fakeplayers setping `name` `pingAmount` | tablist.fakeplayers | Sets the ping for the given fake player.
