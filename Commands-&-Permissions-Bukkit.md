@@ -20,9 +20,11 @@ Command | Permision | Description
 ------------ | ------------- | -------------
 /tl group `name` prefix `prefix` | tablist.groupmeta | Sets the given group prefix.
 /tl group `name` suffix `suffix` | tablist.groupmeta | Sets the given group suffix.
+/tl group `name` tabname `tabName` | tablist.groupmeta | Sets the given group tab name.
 /tl group `name` remove | tablist.groupmeta | Removes the given group entirely.
 /tl player `name` prefix `prefix` | tablist.playermeta | Sets the given player prefix.
 /tl player `name` suffix `suffix` | tablist.playermeta | Sets the given player suffix.
+/tl player `name` tabname `tabName` | tablist.playermeta | Sets the given player tab name.
 /tl player `name` remove | tablist.playermeta | Removes the given player entirely.
 
 If you want to put a space between prefix and tabname you can use the prefix command like this:<br>
