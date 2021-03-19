@@ -21,7 +21,6 @@
 `%vanished-players%` - Amount of vanished players that are online<br>
 `%name%` - Player's tab name<br>
 `%exp-to-level%` - Exp to level<br>
-`%sender%` - Sender's name (Console or player)<br>
 `%xp%` - XP level<br>
 `%date%` - Current date<br>
 `%level%` - Player's level<br>
@@ -30,7 +29,7 @@
 `%max-players%` - Max players<br>
 `%online-players%` - Online players<br>
 `%ip-address%` - Your IP address<br>
-`%memory_bar%` - Displays the current server memory percentage.<br><br>
+`%memory_bar%` - Displays the current server memory percentage.
 
 # Bungee
 ## bungeeconfig.yml file placeholders​
@@ -50,7 +49,7 @@
 `%time%` - Current time <br>
 `%date%` - Current date <br>
 `%server%` - Current server name <br>
-`%server-online%` - Online players on the server <br>
+`%server-online%` - Online players on the server
 
 # Sponge
 `%player%` - Player's name<br>
@@ -74,4 +73,4 @@
 `%ip-address%` - Current player's ip address<br>
 `%mc-version%` - Minecraft version<br>
 `%motd%` - Current server motd<br>
-`\n` - Adds a new line<br>
+`\n` - Adds a new line
