@@ -1,6 +1,5 @@
 This site briefly describes the documentation for your groups, how to use it, and what to do if you have a minor problem. 
 
-### Bukkit
 # First steps before doing anything in game
 **1)**	Groups requires Vault and some kind of permission plugin as a service provider to ensure the groups work properly.
 
