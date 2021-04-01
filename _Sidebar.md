@@ -3,7 +3,7 @@
   <li><a href="Commands-&-Permissions"><b>Commands & Permissions</b></a></li>
     <ul>
       <li><a href="Commands-&-Permissions-Bukkit">Bukkit</a></li>
-      <li><a href="Commands-&-Permissions-Bungee">BungeeCord</a><br></li>
+      <li><a href="Commands-&-Permissions-BungeeCord">BungeeCord</a><br></li>
       <li><a href="Commands-&-Permissions-Sponge">Sponge</a><br></li>
     </ul>
   <li><a href="Placeholders"><b>Placeholders</b></a></li>
