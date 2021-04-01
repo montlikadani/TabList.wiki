@@ -10,7 +10,7 @@ Command | Permission | Description
 ------------ | ------------- | -------------
 /tablist (or /tl) | - | Main plugin info
 /tl help | tablist.help | Full commands list
-/tl reload | tablist.reload | Reloads the plugin
+/tl reload | tablist.reload | Reloads the entire plugin
 /tl toggle | tablist.toggle | Toggle on/off the tab for player
 /tl toggle all | tablist.toggle.all | Toggle on/off the tab for all online players.
 
