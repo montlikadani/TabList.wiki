@@ -1,12 +1,8 @@
 ## Information
-Fonts component have been added in tablist v5.5.0 in order to use custom fonts that can be found in your client jar file. Also, this is only works in **1.16+** versions.
+Fonts component have been added in tablist v5.5.0 in order to use custom fonts that can be found in your client jar file. Also, this is only works in above **1.16+** versions.
 
 ## How do I add custom fonts into client?
-~~The first thing is that custom fonts are **NOT resource packs**, because if they were, it can overwrite the entire client by font. But you can do this by inserting your custom font into an existing downloaded client jar file with just a few clicks and without any heavy type of coding.~~
-
 There is another option, if you put it as a resource pack, but the font file name will **NOT** be `default.json`, but `anotherName.json`, so as not to change the font of the entire client. So just download a resource pack with their font and change the `default.json` to any name. Try with [this](https://download1589.mediafire.com/3p9t1uu9cpvg/rzmkwa34xa0i30l/lobsterfont.zip), just download it and insert into `resource-packs` folder.
-
-As far as I know the `font` component was added in 1.16 as tellraw JSON. For now, it doesn't seem like it can be added to older versions. I haven't tested it, but it will be added later if possible. Take a look [here](https://minecraft.gamepedia.com/Raw_JSON_text_format#History)
 
 Use this little tutorial to help you understand how this `.ttf` file type works as a format:<br>
 https://www.reddit.com/r/Minecraft/comments/8yjroi/how_to_add_a_ttf_font_to_your_resource_pack/
