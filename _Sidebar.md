@@ -22,4 +22,8 @@
       <li><a href="Ping-or-tps-formatting">Ping or tps formatting</a></li>
       <li><a href="Using-custom-fonts-in-tablist">Using custom fonts in tablist</a></li>
     </ul>
+  <li><a href="Bungee"><b>Bungee</b></a></li>
+    <ul>
+      <li><a href="Plugin-placeholders-(Bungee)">Plugin placeholders</a><br></li>
+    </ul>
 </ul>
