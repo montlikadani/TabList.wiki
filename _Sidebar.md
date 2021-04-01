@@ -26,4 +26,8 @@
     <ul>
       <li><a href="Plugin-placeholders-(Bungee)">Plugin placeholders</a><br></li>
     </ul>
+  <li><a href="Sponge"><b>Sponge</b></a></li>
+    <ul>
+      <li><a href="Plugin-placeholders-(Sponge)">Plugin placeholders</a><br></li>
+    </ul>
 </ul>
