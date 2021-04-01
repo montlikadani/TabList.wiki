@@ -18,9 +18,10 @@
       <li><a href="How-to-create-a-group">How to create a group</a><br></li>
       <li><a href="How-to-show-LuckPerms-prefix-in-Tablist%3F">How to show LuckPerms prefix in Tablist?</a><br></li>
       <li><a href="How-can-I-use-the-custom-tablist-object-type%3F">How can I use the custom tablist object type?</a><br></li>
-      <li><a href="TabList">Initial document for TabList</a></li>
+      <li><a href="TabList">Initial documentation for TabList</a></li>
       <ul>
         <li><a href="Displaying-tablist-only-for-specific-world">Displaying tablist only for specific world</a></li>
+        <li><a href="Display-tablist-only-for-who-have-permission">Display tablist only for who have permission</a></li>
       </ul>
       <li><a href="Ping-or-tps-formatting">Ping or tps formatting</a></li>
       <li><a href="Using-custom-fonts-in-tablist">Using custom fonts in tablist</a></li>
