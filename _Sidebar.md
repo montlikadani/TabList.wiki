@@ -9,17 +9,17 @@
   <li><a href="Placeholders"><b>Placeholders</b></a></li>
     <ul>
       <li><a href="Plugin-placeholders">Plugin placeholders</a></li>
-      <li><a href="PlaceholderAPI-placeholders">PlaceholderAPI</a><br></li>
+      <li><a href="PlaceholderAPI-placeholders">PlaceholderAPI</a></li>
+      <li><a href="Symbols">Symbols</a></li>
     </ul>
-  <li><a href="Symbols"><b>Symbols</b></a><br></li>
   <li><a href="Bukkit"><b>Bukkit</b></a></li>
     <ul>
-      <li><a href="How-do-I-use-1.16-hex-colors"><b>How do I use 1.16 hex colors</b></a><br></li>
-      <li><a href="How-to-create-a-group"><b>How to create a group</b></a><br></li>
-      <li><a href="How-to-show-LuckPerms-prefix-in-Tablist%3F"><b>How to show LuckPerms prefix in Tablist?</b></a><br></li>
-      <li><a href="How-can-I-use-the-custom-tablist-object-type%3F"><b>How can I use the custom tablist object type?</b></a><br></li>
-      <li><a href="TabList-Usage"><b>TabList Usage</b></a><br></li>
-      <li><a href="Ping-or-tps-formatting"><b>Ping or tps formatting</b></a><br></li>
-      <li><a href="Using-custom-fonts-in-tablist"><b>Using custom fonts in tablist</b></a><br></li>
+      <li><a href="How-do-I-use-1.16-hex-colors">How do I use 1.16 hex colors</a><br></li>
+      <li><a href="How-to-create-a-group">How to create a group</a><br></li>
+      <li><a href="How-to-show-LuckPerms-prefix-in-Tablist%3F">How to show LuckPerms prefix in Tablist?</a><br></li>
+      <li><a href="How-can-I-use-the-custom-tablist-object-type%3F">How can I use the custom tablist object type?</a><br></li>
+      <li><a href="TabList-Usage">TabList usage</a></li>
+      <li><a href="Ping-or-tps-formatting">Ping or tps formatting</a></li>
+      <li><a href="Using-custom-fonts-in-tablist">Using custom fonts in tablist</a></li>
     </ul>
 </ul>
