@@ -1,4 +1,4 @@
-This is the initial documentation for displaying the tablist header and footer.
+This is the initial documentation for displaying the tablist header and footer. All settings can be found in the `tablist.yml` file.
 
 ### Required settings
 For the header and footer to appear, it is necessary to enable the `enabled` option for it to work at all.
