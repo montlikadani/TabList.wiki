@@ -6,12 +6,6 @@
       <li><a href="Commands-&-Permissions-BungeeCord">BungeeCord</a><br></li>
       <li><a href="Commands-&-Permissions-Sponge">Sponge</a><br></li>
     </ul>
-  <li><a href="Placeholders"><b>Placeholders</b></a></li>
-    <ul>
-      <li><a href="Plugin-placeholders">Plugin placeholders</a></li>
-      <li><a href="PlaceholderAPI-placeholders">PlaceholderAPI</a></li>
-      <li><a href="Symbols">Symbols</a></li>
-    </ul>
   <li><a href="Bukkit"><b>Bukkit</b></a></li>
     <ul>
       <li><a href="How-do-I-use-1.16-hex-colors">How do I use 1.16 hex colors</a><br></li>
@@ -25,6 +19,12 @@
       </ul>
       <li><a href="Ping-or-tps-formatting">Ping or tps formatting</a></li>
       <li><a href="Using-custom-fonts-in-tablist">Using custom fonts in tablist</a></li>
+      <li><a href="Placeholders">Placeholders</a></li>
+        <ul>
+          <li><a href="Plugin-placeholders">Plugin placeholders</a></li>
+          <li><a href="PlaceholderAPI-placeholders">PlaceholderAPI</a></li>
+          <li><a href="Symbols">Symbols</a></li>
+        </ul>
     </ul>
   <li><a href="Bungee"><b>Bungee</b></a></li>
     <ul>
