@@ -11,7 +11,7 @@
 `%player-name%` - Player's name <br>
 `%display-name%` - Player's display name <br>
 `%player-language%` - Player's current language <br>
-`%ip%` - Server IP address <br>
+`%ip%` - Player IP address <br>
 `%time%` - Current time <br>
 `%date%` - Current date <br>
 `%server%` - Current server name <br>
