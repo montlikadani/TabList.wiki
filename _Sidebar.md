@@ -28,10 +28,11 @@
     </ul>
   <li><a href="Bungee"><b>Bungee</b></a></li>
     <ul>
-      <li><a href="Plugin-placeholders-(Bungee)">Plugin placeholders</a><br></li>
+      <li><a href="Plugin-placeholders-(Bungee)">Plugin placeholders</a></li>
     </ul>
   <li><a href="Sponge"><b>Sponge</b></a></li>
     <ul>
-      <li><a href="Plugin-placeholders-(Sponge)">Plugin placeholders</a><br></li>
+      <li><a href="Plugin-placeholders-(Sponge)">Plugin placeholders</a></li>
+      <li><a href="Ping-formatting-Sponge">Ping formatting</a></li>
     </ul>
 </ul>
