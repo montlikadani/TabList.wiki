@@ -23,7 +23,6 @@
         <ul>
           <li><a href="Plugin-placeholders">Plugin placeholders</a></li>
           <li><a href="PlaceholderAPI-placeholders">PlaceholderAPI</a></li>
-          <li><a href="Symbols">Symbols</a></li>
         </ul>
     </ul>
   <li><a href="Bungee"><b>Bungee</b></a></li>
@@ -35,4 +34,5 @@
       <li><a href="Plugin-placeholders-(Sponge)">Plugin placeholders</a></li>
       <li><a href="Ping-formatting-Sponge">Ping formatting</a></li>
     </ul>
+  <li><a href="Symbols">Symbols</a></li>
 </ul>
