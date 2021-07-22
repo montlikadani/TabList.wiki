@@ -26,5 +26,5 @@
 `%max-players%` - Max players<br>
 `%online-players%` - Online players<br>
 `%ip-address%` - Your IP address<br>
-`%memory_bar%` - Displays the current server memory percentage.
+`%memory_bar%` - Displays the current server memory percentage.<br>
 `%light-level%` - The block's light level at the player's current position
