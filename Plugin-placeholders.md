@@ -1,6 +1,5 @@
 ### Current available placeholders
 `%anim:animName%` - Animated text from animcreator.yml file<br>
-`%newline%` - Adds a new line<br>
 `%player%` - Player's name<br>
 `%player-displayname%` - Player's display name<br>
 `%player-gamemode%` - Player's game mode<br>
@@ -10,7 +9,7 @@
 `%player-max-health%` - Max health<br>
 `%staff-online%` - Online staffs<br>
 `%ping%` - Player's ping<br>
-`%tps%` - Current server tps (Does NOT work on CraftBukkit server type!)<br>
+`%tps%` - Current server tps<br>
 `%server-time%` - Current time (editable time format in config)<br>
 `%server-ram-free%` - Free server RAM<br>
 `%server-ram-max%` - Max server RAM<br>
@@ -28,3 +27,4 @@
 `%online-players%` - Online players<br>
 `%ip-address%` - Your IP address<br>
 `%memory_bar%` - Displays the current server memory percentage.
+`%light-level%` - The block's light level at the player's current position
