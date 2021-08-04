@@ -1,30 +1,38 @@
-### Current available placeholders
-`%anim:animName%` - Animated text from animcreator.yml file<br>
-`%player%` - Player's name<br>
-`%player-displayname%` - Player's display name<br>
-`%player-gamemode%` - Player's game mode<br>
-`%player-uuid%` - Player's UUID<br>
-`%world%` - Current world name<br>
-`%player-health%` - Current level of health<br>
-`%player-max-health%` - Max health<br>
-`%staff-online%` - Online staffs<br>
-`%ping%` - Player's ping<br>
-`%tps%` - Current server tps<br>
-`%server-time%` - Current time (editable time format in config)<br>
-`%server-ram-free%` - Free server RAM<br>
-`%server-ram-max%` - Max server RAM<br>
-`%server-ram-used%` - Used server RAM<br>
-`%servertype%` - Server type<br>
-`%vanished-players%` - Amount of vanished players that are online<br>
-`%name%` - Player's tab name<br>
-`%exp-to-level%` - Exp to level<br>
-`%xp%` - XP level<br>
-`%date%` - Current date<br>
-`%level%` - Player's level<br>
-`%mc-version%` - Minecraft version<br>
-`%motd%` - Server MOTD<br>
-`%max-players%` - Max players<br>
-`%online-players%` - Online players<br>
-`%ip-address%` - Your IP address<br>
-`%memory_bar%` - Displays the current server memory percentage.<br>
-`%light-level%` - The block's light level at the player's current position
+These placeholders can only be used in `tablist.yml` file especially in header/footer section.
+
+### Miscellaneous variables
+Variable | Description
+------------ | -------------
+`%anim:animName%` | Animated text from animcreator.yml file (this placeholder can only be used in tablist file)
+`%staff-online%` | Returns the current amount of staffs who have `tablist.onlinestaff` permission
+`%tps%` | Current server tps
+`%tps-overflow%` | Returns the amount of overflowed tps, for example 20.1
+`%server-time%` | Returns the current time based on time zone
+`%server-ram-free%` | Free server RAM
+`%server-ram-max%` | Max server RAM
+`%server-ram-used%` | Used server RAM
+`%servertype%` | Server type
+`%vanished-players%` | Amount of vanished players that are online
+`%date%` | Returns the current date based on time zone
+`%mc-version%` | Bukkit version
+`%motd%` | Returns the set of server motd
+`%max-players%` | Returns the amount of max players of the server
+`%online-players%` | Returns the current online players on the server
+`%memory_bar%` | Displays the current server memory percentage.
+
+### Player variables
+Variable | Description
+------------ | -------------
+`%player%` | Player's name
+`%player-displayname%` | Player's display name
+`%player-gamemode%` | Player's game mode
+`%player-uuid%` | Player's unique id
+`%world%` | The player's current world name
+`%player-health%` | Current level of health
+`%player-max-health%` | Player's max health
+`%ping%` | Player's ping
+`%exp-to-level%` | Returns the amount of experience to level
+`%xp%` | Player's experience level
+`%level%` | Player's level
+`%ip-address%` | Player's IP address
+`%light-level%` | The block's light level at the player's current position
