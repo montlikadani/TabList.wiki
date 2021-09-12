@@ -6,7 +6,7 @@ Just add `sort-priority` to all groups as shown in this example:
 ```yml
 groups:
   Owner:
-    prefix: "[Owner]"
+    prefix: "Owner"
     tabname: "%player%"
     suffix: ""
     sort-priority: 3
