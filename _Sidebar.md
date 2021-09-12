@@ -9,7 +9,7 @@
   <li><a href="Bukkit"><b>Bukkit</b></a></li>
     <ul>
       <li><a href="How-do-I-use-1.16-hex-colors">How do I use 1.16 hex colors</a><br></li>
-      <li><a href="How-to-create-a-group">Setting groups</a></li>
+      <li><a href="Setting-groups">Setting groups</a></li>
       <ul>
         <li><a href="How-to-create-a-group">Creating a group</a></li>
         <li><a href="How-to-create-a-group">Setting sort priority</a></li>
