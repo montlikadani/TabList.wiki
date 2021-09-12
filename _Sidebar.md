@@ -1,11 +1,13 @@
 <ul>
   <li><a href="home"><b>Home</b></a><br></li>
+<br>
   <li><a href="Commands-&-Permissions"><b>Commands & Permissions</b></a></li>
     <ul>
       <li><a href="Commands-&-Permissions-Bukkit">Bukkit</a></li>
       <li><a href="Commands-&-Permissions-BungeeCord">BungeeCord</a><br></li>
       <li><a href="Commands-&-Permissions-Sponge">Sponge</a><br></li>
     </ul>
+<br>
   <li><a href="Bukkit"><b>Bukkit</b></a></li>
     <ul>
       <li><a href="How-do-I-use-1.16-hex-colors">How do I use 1.16 hex colors</a><br></li>
@@ -28,14 +30,17 @@
           <li><a href="PlaceholderAPI-placeholders">PlaceholderAPI</a></li>
         </ul>
     </ul>
+<br>
   <li><a href="Bungee"><b>Bungee</b></a></li>
     <ul>
       <li><a href="Plugin-placeholders-(Bungee)">Plugin placeholders</a></li>
     </ul>
+<br>
   <li><a href="Sponge"><b>Sponge</b></a></li>
     <ul>
       <li><a href="Plugin-placeholders-(Sponge)">Plugin placeholders</a></li>
       <li><a href="Ping-formatting-Sponge">Ping formatting</a></li>
     </ul>
+<br>
   <li><a href="Symbols"><b>Symbols</b></a></li>
 </ul>
