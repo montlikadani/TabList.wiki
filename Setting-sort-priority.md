@@ -5,11 +5,11 @@ It's really simple!
 Just add `sort-priority` to all groups as shown in this example:
 ```yml
 groups:
-  Default:
-    prefix: "&7"
+  Owner:
+    prefix: "&cOwner"
     tabname: "%player%"
     suffix: ""
-    sort-priority: 1
+    sort-priority: 3
 
   Admin:
     prefix: "%anim:Admin%"
@@ -17,11 +17,11 @@ groups:
     suffix: "&7 <62>"
     sort-priority: 2
 
-  PlayerName:
-    prefix: "&a[MyGroup] &7"
+  Default:
+    prefix: "&7"
     tabname: "%player%"
     suffix: ""
-    sort-priority: 3
+    sort-priority: 1
 ```
 
 Higher priority = higher in the player list
