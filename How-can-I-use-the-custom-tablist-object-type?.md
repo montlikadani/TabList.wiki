@@ -7,7 +7,7 @@ If the placeholders does not work, so the plugin throws problems in console, mak
 For PlaceholderAPI placeholders list and usage: https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders
 
 Result of config:
-```
+```yml
 tablist-object-type:
   enable: true
 
