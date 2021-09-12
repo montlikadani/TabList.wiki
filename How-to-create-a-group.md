@@ -21,19 +21,23 @@ Setting groups.yml manually
 Instead of the group name you can also type here player's name.
 
 ### **Example**
-```
+```yml
 groups:
+  # Vault group name OR player name OR custom group name (custom is assigned via permission)
   Default:
     prefix: "&7"
-    suffix: ""
     tabname: "%player%"
-    permission: tablist.default (Only needed if you don't use your permission plugin group names)
+    suffix: ""
+    permission: tablist.default # Only needed if you don't use your permission plugin group names
+
   Admin:
     prefix: "%anim:Admin%"
-    suffix: "&7 <62>"
     tabname: "%essentials_nickname%"
-  PlayerName: // Here is the player name
+    suffix: "&7 <62>"
+
+  PlayerName:
     prefix: "&a[MyGroup] &7"
+    tabname: "%player%"
     suffix: ""
 ```
 
