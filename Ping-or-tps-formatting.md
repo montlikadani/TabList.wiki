@@ -33,4 +33,4 @@ For this example, we now need to use the placeholder `%tps%` (Ticks per second),
 Tips
 > You can increase the decimal number of the placeholder return value `%tps%` with the `size` option.
 >
-> It is possible that the return value of tps is not only 20.0, but can even be 25.2. This `value-can-be-higher` setting gives you this option.
+> It is possible that the return value of tps is not only 20.0, but can even be 25.2. The `%tps-overflow%` placeholder will gives you this ability.
