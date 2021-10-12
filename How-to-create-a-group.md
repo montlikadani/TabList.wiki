@@ -1,7 +1,7 @@
 This site briefly describes the documentation for your groups, how to use it, and what to do if you have a minor problem. 
 
 # First steps before doing anything in game
-**1)**	Groups requires Vault and some kind of permission plugin as a service provider to ensure the groups work properly.
+**1)**	Groups requires **Vault** and some kind of permission plugin as a service provider to ensure the groups work properly.
 
 **2)**	Go to TabList/config.yml and set `change-prefix-suffix-in-tablist` to true
 
@@ -48,5 +48,5 @@ You can use PlaceholderAPI placeholders, install your permission plugin expansio
 - Make sure you have configured correctly the tablist group permission to that permission system group if you have.
 - Make sure you not given the world name in restricted worlds where you are.
 - If you have LuckPerms, check if your groups have any weights set and change it to lower or remove from player.
-- Make sure there is no any confict in your plugins with this tablist.
-- no again, reload the plugin.
+- Make sure there is no any conflict in your plugins with this tablist.
+- Players can have multiple parents (groups) set which causes to not display anything or repeatedly flickers prefixes. You need to disable `prefer-primary-vault-group` option in config.yml
