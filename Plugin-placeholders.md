@@ -19,6 +19,7 @@ Variable | Description
 `%max-players%` | Returns the amount of max players of the server
 `%online-players%` | Returns the current online players on the server
 `%memory_bar%` | Displays the current server memory percentage.
+`%fake-players%` | Displays the added amount of fake players.
 
 ### Player variables
 Variable | Description
