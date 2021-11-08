@@ -41,6 +41,21 @@ groups:
     suffix: ""
 ```
 
+***
+### The order of the groups matters
+If a player has more than one group added, such as VIP and moderator, you want the moderator prefix to be visible. To do this, move the moderator at the bottom after the last group, or set a `sort-priority` value that the plugin will sort.
+
+### Example of demonstrating this
+```yml
+groups:
+  VIP:
+    prefix: "&a"
+  moderator:
+    prefix: "&3"
+```
+Or set priority for each group, please [refer to this document](https://github.com/montlikadani/TabList/wiki/Setting-sort-priority) how priorities are working.
+***
+
 ### If you are looking for luckperms or any other permissions plugin prefixes
 You can use PlaceholderAPI placeholders, install your permission plugin expansion (if required), and after you can use that plugin placeholders, like we have luckperms and we using `%luckperms_prefix%`
 
