@@ -3,7 +3,7 @@ These placeholders can only be used in `tablist.yml` file especially in header/f
 ### Miscellaneous variables
 Variable | Description
 ------------ | -------------
-`%anim:animName%` | Animated text from animcreator.yml file (this placeholder can only be used in tablist file)
+`%anim:animName%` | Animated text from **animcreator.yml** file
 `%staff-online%` | Returns the current amount of staffs who have `tablist.onlinestaff` permission
 `%tps%` | Current server tps with the corresponding color if set
 `%tps-overflow%` | Returns the amount of overflowed tps, for example 20.1
