@@ -1,3 +1,5 @@
+Use the specified notation starting with `<number>` to avoid breaking the default encoding while reading a file. You need to use the notation not the symbol itself.
+
 Notation | Symbol
 ------------ | ------------- |
 <0> | •
