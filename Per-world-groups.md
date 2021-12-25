@@ -1,4 +1,4 @@
-**With LuckPerms's permission context you can set different groups for a player, depending on the world he's just in. How?**
+**With LuckPerms permission context you can set different groups for a player, depending on the world he's just in. How?**
 
 ### Step 1)
 In TabList's groups.yml file create multiple groups like this, in each one change what you want (prefix, suffix) and the permission, which will define what world this will be displayed in. We'll create a 3 different per world groups `Developer` in this example.
