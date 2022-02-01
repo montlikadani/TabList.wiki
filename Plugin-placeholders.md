@@ -5,7 +5,7 @@ Variable | Description
 ------------ | -------------
 `%anim:animName%` | Animated text from **animcreator.yml** file
 `%staff-online%` | Returns the current amount of staffs who have `tablist.onlinestaff` permission
-`%tps%` | Current server tps with the corresponding color if set
+`%tps%` | Current server tps with the corresponding colour if set
 `%tps-overflow%` | Returns the amount of overflowed tps, for example 20.1
 `%server-time%` | Returns the current time based on time zone
 `%server-ram-free%` | Free server RAM
