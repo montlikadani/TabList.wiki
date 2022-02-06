@@ -30,6 +30,7 @@
           <li><a href="Plugin-placeholders">Plugin placeholders</a></li>
           <li><a href="PlaceholderAPI-placeholders">PlaceholderAPI</a></li>
         </ul>
+      <li><a href="Known-issues">Known issues</a></li>
     </ul>
 <br>
   <li><a href="Bungee"><b>Bungee</b></a></li>
