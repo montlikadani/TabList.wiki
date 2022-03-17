@@ -1,5 +1,5 @@
 ## Information
-Fonts component have been added in tablist v5.5.0 in order to use custom fonts. Also, this is only works in above **1.16+** versions.
+Fonts component have been added in tablist v5.5.0 in order to use custom fonts. Also, this is only works in above **1.16+** versions of minecraft.
 
 ## How do I add custom fonts into client?
 Use this little tutorial to help you understand how this `.ttf` file type works and how to implement these:<br>
