@@ -14,6 +14,7 @@
       <ul>
         <li><a href="How-to-create-a-group">Creating a group</a></li>
         <li><a href="Setting-sort-priority">Setting sort priority</a></li>
+        <li><a href="Sorting-afk-players">Sorting afk players</a></li>
         <li><a href="Per-world-groups">Per world groups</a></li>
       </ul>
       <li><a href="How-do-I-use-1.16-hex-colors">How do I use 1.16 hex colors</a><br></li>
