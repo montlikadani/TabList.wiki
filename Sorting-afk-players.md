@@ -1,8 +1,8 @@
 With supported resources such as [Essentials](https://www.spigotmc.org/resources/9089/), you have the ability to sort AFK players who have at least one group specified.
 
 You have two options to sort AFK players:
-- Sort them in the last row of player list
-- Sort them by priorities if the AFK players have at least 1 group
+- [Sort them in the last row of player list](https://github.com/montlikadani/TabList/wiki/Sorting-afk-players#sort-to-last-row-of-player-list)
+- [Sort them by priorities if the AFK players have at least 1 group](https://github.com/montlikadani/TabList/wiki/Sorting-afk-players#setting-afk-priorities-for-groups-individually)
 
 # Sort to last row of player list
 To make this work, enable the following options in the `config.yml` file of TabList:
