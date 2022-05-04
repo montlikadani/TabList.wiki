@@ -23,7 +23,7 @@ Instead of the group name you can also type here player's name.
 ### **Example**
 ```yml
 groups:
-  # Vault group name OR player name OR custom group name (custom is assigned via permission)
+  # An existing Vault group name OR custom group name (custom is assigned via permission)
   Default:
     prefix: "&7"
     tabname: "%player%"
@@ -34,12 +34,20 @@ groups:
     prefix: "%anim:Admin%"
     tabname: "%essentials_nickname%"
     suffix: "&7 <62>"
-
+```
+### **Per player prefixes**
+In order to display different prefix for specific player, you can specify a valid player name in the groups file following this example:
+```yml
   PlayerName:
     prefix: "&a[MyGroup] &7"
     tabname: "%player%"
     suffix: ""
+  player2:
+    prefix: "&c"
+    tabname: "%player%"
+    suffix: ""
 ```
+Replace the `PlayerName` with the player you want to assign an individual prefix.
 
 ***
 ### The order of the groups matters
