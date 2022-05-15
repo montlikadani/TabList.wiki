@@ -11,4 +11,4 @@ This will results
 ![Untitled](https://user-images.githubusercontent.com/30026208/168481058-fa706565-0e6d-452d-bfb9-53c750a37740.png)
 
 ### Proper usage of JSON texts
-To use JSON, you must start with `["",` and end with `]` so that the resource can read and parse plain json text from config. If these do not exist, only a plain json text will be displayed. [JSON Text Generator](https://minecraft.tools/en/json_text.php) helps you create json texts easily. If a JSON text does not appear as we expected, it may mean that the JSON text cannot be parsed.
+To use JSON, you must start with `["",` and end with `]` so that the resource can read and parse plain json text from config. If these do not exist, only a plain json text will be displayed. [JSON Text Generator](https://minecraft.tools/en/json_text.php) helps you create json texts easily. If a JSON text does not appear as we expected, it may mean that the JSON text cannot be parsed and it contains invalid syntax(es).
