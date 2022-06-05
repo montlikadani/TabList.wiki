@@ -27,7 +27,6 @@ Variable | Description
 `%player%` | Player's name
 `%player-displayname%` | Player's display name
 `%player-gamemode%` | Player's game mode
-`%player-uuid%` | Player's unique id
 `%world%` | The player's current world name
 `%player-health%` | Current level of health
 `%player-max-health%` | Player's max health
