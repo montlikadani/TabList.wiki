@@ -1,13 +1,12 @@
 <ul>
-  <li><a href="home"><b>Home</b></a><br></li>
-<br>
+  <li><a href="home"><b>Home</b></a></li>
   <li><a href="Commands-&-Permissions"><b>Commands & Permissions</b></a></li>
     <ul>
       <li><a href="Commands-&-Permissions-Bukkit">Bukkit</a></li>
-      <li><a href="Commands-&-Permissions-BungeeCord">BungeeCord</a><br></li>
-      <li><a href="Commands-&-Permissions-Sponge">Sponge</a><br></li>
+      <li><a href="Commands-&-Permissions-BungeeCord">BungeeCord</a></li>
+      <li><a href="Commands-&-Permissions-Sponge">Sponge</a></li>
     </ul>
-<br>
+  <br/>
   <li><a href="Bukkit"><b>Bukkit</b></a></li>
     <ul>
       <li><a href="Setting-groups">Setting groups</a></li>
@@ -17,9 +16,10 @@
         <li><a href="Sorting-afk-players">Sorting afk players</a></li>
         <li><a href="Per-world-groups">Per world groups</a></li>
       </ul>
-      <li><a href="How-do-I-use-1.16-hex-colors">How do I use 1.16 hex colors</a><br></li>
-      <li><a href="Appending-JSON-texts">Appending JSON texts</li>
-      <li><a href="How-can-I-use-the-custom-tablist-object-type%3F">How can I use the custom tablist object type?</a><br></li>
+      <li><a href="How-do-I-use-1.16-hex-colors">How do I use 1.16 hex colors</a></li>
+      <li><a href="Appending-JSON-texts">Appending JSON texts</a></li>
+      <li><a href="Append-image-banner-in-tablist">Appending image/banner in tablist</a></li>
+      <li><a href="How-can-I-use-the-custom-tablist-object-type%3F">How can I use the custom tablist object type?</a></li>
       <li><a href="TabList">Initial documentation for TabList</a></li>
       <ul>
         <li><a href="Displaying-tablist-only-for-specific-world">Displaying tablist only for specific world</a></li>
