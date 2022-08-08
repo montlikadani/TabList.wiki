@@ -1,0 +1,1 @@
+There is no proper way to do it in a plugin, you need a resource pack to replace a character and append an image instead, see Reddit post here: https://www.reddit.com/r/admincraft/comments/llrgty/does_anyone_know_how_to_put_a_image_on_the/
