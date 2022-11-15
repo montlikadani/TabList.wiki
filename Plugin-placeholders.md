@@ -1,25 +1,28 @@
-These are the built-in placeholders which can be used in `tablist.yml` file especially in header/footer sections.
+These are the built-in placeholders which can be used in `tablist.yml` file especially in header/footer sections. Some of the built-in placeholders in TL plugin have extra settings that can be configured like for `%tps%` or `%date%`.
 
 ### Miscellaneous variables
 Variable | Description | Alternative placeholder from PlaceholderAPI
 ------------ | ------------- | -------------
-`%anim:animName%` | Animates specific texts from **animcreator.yml** file and appends it |
-`%staff-online%` | Returns the current amount of staffs who have `tablist.onlinestaff` permission |
+`%anim:animName%` | Animates specific texts from **animcreator.yml** file and appends it | -
+`%staff-online%` | Returns the current amount of staffs who have `tablist.onlinestaff` permission | -
 `%tps%` | Current server TPS (Ticks Per Second) with the corresponding colour if set | `%server_tps%`
-`%tps-overflow%` | Returns the amount of overflowed tps, for example 20.1 |
+`%tps-overflow%` | Returns the amount of overflowed tps (2 decimals by default), for example 20.1 | -
 `%server-time%` | Returns the current time based on time zone | `%server_time_<SimpleDateFormat>%`
 `%server-ram-free%` | Free server RAM | `%server_ram_free%`
 `%server-ram-max%` | Max server RAM | `%server_ram_max%`
 `%server-ram-used%` | Used server RAM | `%server_ram_used%`
-`%servertype%` | Server type | ?
-`%vanished-players%` | Amount of vanished players that are online |
+`%servertype%` | Server type (specifically the server name) | `%server_name%`
+`%vanished-players%` | Amount of vanished players that are online | ?
 `%date%` | Returns the current date based on time zone | `%server_time_<SimpleDateFormat>%`
 `%mc-version%` | Bukkit version | `%server_version%`
 `%motd%` | Returns the set of server motd | ?
 `%max-players%` | Returns the amount of max players of the server | `%server_max_players%`
 `%online-players%` | Returns the current online players on the server | `%server_online%`
 ~~`%memory_bar%`~~ | ~~Displays the current server memory percentage.~~ (deprecated and marked for removal) | ?
-`%fake-players%` | Displays the added amount of fake players. |
+`%fake-players%` | Displays the added amount of fake players. | -
+
+> ? = No alternative placeholder (may exists in specific plugins)
+> <p>- = Built-in placeholder, can only be used in TL plugin</p>
 
 ### Player variables
 These placeholders unnecessarily added in the plugin, but there are server owners who don't have PlaceholderAPI installed, so this is why I added these common placeholders to the plugin. Also some of the listed placeholders may return different values, like `%ping%`. This placeholder can also be formatted with [conditions](https://github.com/montlikadani/TabList/wiki/Ping-or-tps-formatting).
