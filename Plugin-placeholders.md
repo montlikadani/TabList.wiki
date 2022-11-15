@@ -1,38 +1,40 @@
-These placeholders can only be used in `tablist.yml` file especially in header/footer section.
+These are the built-in placeholders which can be used in `tablist.yml` file especially in header/footer sections.
 
 ### Miscellaneous variables
-Variable | Description
------------- | -------------
-`%anim:animName%` | Animated text from **animcreator.yml** file
-`%staff-online%` | Returns the current amount of staffs who have `tablist.onlinestaff` permission
-`%tps%` | Current server tps with the corresponding colour if set
-`%tps-overflow%` | Returns the amount of overflowed tps, for example 20.1
-`%server-time%` | Returns the current time based on time zone
-`%server-ram-free%` | Free server RAM
-`%server-ram-max%` | Max server RAM
-`%server-ram-used%` | Used server RAM
-`%servertype%` | Server type
-`%vanished-players%` | Amount of vanished players that are online
-`%date%` | Returns the current date based on time zone
-`%mc-version%` | Bukkit version
-`%motd%` | Returns the set of server motd
-`%max-players%` | Returns the amount of max players of the server
-`%online-players%` | Returns the current online players on the server
-`%memory_bar%` | Displays the current server memory percentage.
-`%fake-players%` | Displays the added amount of fake players.
+Variable | Description | Alternative placeholder from PlaceholderAPI
+------------ | ------------- | -------------
+`%anim:animName%` | Animates specific texts from **animcreator.yml** file and appends it |
+`%staff-online%` | Returns the current amount of staffs who have `tablist.onlinestaff` permission |
+`%tps%` | Current server TPS (Ticks Per Second) with the corresponding colour if set | `%server_tps%`
+`%tps-overflow%` | Returns the amount of overflowed tps, for example 20.1 |
+`%server-time%` | Returns the current time based on time zone | `%server_time_<SimpleDateFormat>%`
+`%server-ram-free%` | Free server RAM | `%server_ram_free%`
+`%server-ram-max%` | Max server RAM | `%server_ram_max%`
+`%server-ram-used%` | Used server RAM | `%server_ram_used%`
+`%servertype%` | Server type | ?
+`%vanished-players%` | Amount of vanished players that are online |
+`%date%` | Returns the current date based on time zone | `%server_time_<SimpleDateFormat>%`
+`%mc-version%` | Bukkit version | `%server_version%`
+`%motd%` | Returns the set of server motd | ?
+`%max-players%` | Returns the amount of max players of the server | `%server_max_players%`
+`%online-players%` | Returns the current online players on the server | `%server_online%`
+~~`%memory_bar%`~~ | ~~Displays the current server memory percentage.~~ (deprecated and marked for removal) | ?
+`%fake-players%` | Displays the added amount of fake players. |
 
 ### Player variables
-Variable | Description
------------- | -------------
-`%player%` | Player's name
-`%player-displayname%` | Player's display name
-`%player-gamemode%` | Player's game mode
-`%world%` | The player's current world name
-`%player-health%` | Current level of health
-`%player-max-health%` | Player's max health
-`%ping%` | Player's ping
-`%exp-to-level%` | Returns the amount of experience to level
-`%xp%` | Player's experience level
-`%level%` | Player's level
-`%ip-address%` | Player's IP address
-`%light-level%` | The block's light level at the player's current position
+These placeholders unnecessarily added in the plugin, but there are server owners who don't have PlaceholderAPI installed, so this is why I added these common placeholders to the plugin. Also some of the listed placeholders may return different values, like `%ping%`. This placeholder can also be formatted with [conditions](https://github.com/montlikadani/TabList/wiki/Ping-or-tps-formatting).
+
+Variable | Description | Alternative placeholder from PlaceholderAPI
+------------ | ------------- | -------------
+`%player%` | Player's name | `%player_name%`
+`%player-displayname%` | Player's display name | `%player_displayname%`
+`%player-gamemode%` | Player's game mode | `%player_gamemode%`
+`%world%` | The player's current world name | `%player_world%`
+`%player-health%` | Current level of health | `%player_health%`
+`%player-max-health%` | Player's max health | `%player_max_health%`
+`%ping%` | Player's ping | `%player_ping%`
+`%exp-to-level%` | Returns the amount of experience to level | `%player_exp_to_level%`
+`%xp%` | Player's experience level | `%player_exp%`
+`%level%` | Player's level | `%player_level%`
+`%ip-address%` | Player's IP address | `%player_ip%`
+`%light-level%` | The block's light level at the player's current position | `%player_light_level%`
