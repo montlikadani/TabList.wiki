@@ -15,7 +15,7 @@ tablist-object-type:
 ```
 
 ## PING/Custom value
-These are the INTEGER values. The colour of this value can not be changed, it is handled by the client, it remains ![#AABDCF](http://placehold.jp/FF0/FF0/15x15.png?text=%2B) yellow. If you only want to see the current ping value of players, you need `tablist-object-type.type` to be changed to `ping` in `TabList/config.yml` file. If you want to display a custom/unique value next to the player change `tablist-object-type.type` to `custom` and you can set a specific variable in `custom-value`.
+These are the INTEGER values. The colour of this value can not be changed, it is handled by the client, it remains ![#AABDCF](http://placehold.jp/FF0/FF0/15x15.png?text=%2B) yellow. If you only want to see the current ping value of players, you need `tablist-object-type.type` to be changed to `ping` in `TabList/config.yml` file. If you want to display a custom/unique value next to the player change `tablist-object-type.type` to `custom` and you can set a specific variable in `custom-value`. For the placeholders use [PlaceholderAPI](https://github.com/montlikadani/TabList/wiki/PlaceholderAPI-placeholders) or the [built-in](https://github.com/montlikadani/TabList/wiki/Plugin-placeholders) ones
 
 If the plugin throws an error about the custom value, that means the variable you used isn't returning an integer value to be parsed.
 
