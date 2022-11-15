@@ -31,7 +31,6 @@
       <li><a href="How-do-I-use-1.16-hex-colors">How do I use 1.16 hex colors</a></li>
       <li><a href="Appending-JSON-texts">Appending JSON texts</a></li>
       <li><a href="Append-image-banner-in-tablist">Appending image/banner in tablist</a></li>
-      <li><a href="How-can-I-use-the-custom-tablist-object-type%3F">How can I use the custom tablist object type?</a></li>
       <li><a href="Tablist-objective">Tablist objective</a></li>
       <li><a href="Known-issues">Known issues</a></li>
     </ul>
