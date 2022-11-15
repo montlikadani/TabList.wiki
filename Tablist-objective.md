@@ -37,6 +37,7 @@ You can also disable objectives in specific worlds to do not display for example
 
 ```yml
 tablist-object-type:
+  type: ping
   disabled-worlds:
   - worldName
 ```
