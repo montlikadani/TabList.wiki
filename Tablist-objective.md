@@ -3,7 +3,7 @@ Tablist objectives is used to display extra information about player for example
 ## HEALTH
 The health with icons would look like
 
-![image](https://user-images.githubusercontent.com/30026208/201961452-fd7c1378-9518-4c59-b7d5-02814d3b9549.png)
+![image](https://user-images.githubusercontent.com/30026208/202796729-8fb3cbd6-c6ad-44d2-a2e0-80dba5ed8fe5.png)
 
 > This may differ on the client if it is not the official one and it will only display the health in numbers.
 
