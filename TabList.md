@@ -22,12 +22,6 @@ disabled-worlds:
 - world_the_end
 ```
 
-It is possible to hide the header and footer for different players so they cannot see it.
-```yml
-blacklisted-players:
-- playerName2
-```
-
 The refresh time for headers and footers can be changed using the `interval` setting. This counts as a server tick.
 ```yml
 interval: 4
