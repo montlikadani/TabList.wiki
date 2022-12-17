@@ -1,5 +1,7 @@
 Tablist objectives is used to display extra information about player for example ping next to the player name. You can choose and display only 2 options. These are the `HEALTH` and `INTEGER` values. These values are also available in vanilla client.
 
+To disable change `tablist-object-type.type` to `none`
+
 ## HEALTH
 The health with icons would look like
 
