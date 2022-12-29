@@ -12,8 +12,8 @@
       <li><a href="Setting-groups">Setting groups</a></li>
       <ul>
         <li><a href="How-to-create-a-group">Creating a group</a></li>
-        <li><a href="Setting-sort-priority">Setting sort priority</a></li>
-        <li><a href="Sorting-afk-players">Sorting afk players</a></li>
+        <li><a href="Setting-sort-priority">Sorting players</a></li>
+        <li><a href="Sorting-afk-players">Sorting AFK players</a></li>
         <li><a href="Per-world-groups">Per world groups</a></li>
       </ul>
       <li><a href="TabList">Initial documentation for TabList</a></li>
@@ -28,7 +28,7 @@
         </ul>
       <li><a href="Ping-or-tps-formatting">Ping or tps formatting</a></li>
       <li><a href="Using-custom-fonts-in-tablist">Using custom fonts in tablist</a></li>
-      <li><a href="How-do-I-use-1.16-hex-colors">How do I use 1.16 hex colors</a></li>
+      <li><a href="How-do-I-use-1.16-hex-colors">Using 1.16+ HEX colors</a></li>
       <li><a href="Appending-JSON-texts">Appending JSON texts</a></li>
       <li><a href="Append-image-banner-in-tablist">Appending image/banner in tablist</a></li>
       <li><a href="Tablist-objective">Tablist objective</a></li>
