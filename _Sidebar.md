@@ -32,7 +32,6 @@
       <li><a href="Appending-JSON-texts">Appending JSON texts</a></li>
       <li><a href="Append-image-banner-in-tablist">Appending image/banner in tablist</a></li>
       <li><a href="Tablist-objective">Tablist objective</a></li>
-      <li><a href="Known-issues">Known issues</a></li>
     </ul>
 <br>
   <li><a href="Bungee"><b>Bungee</b></a></li>
