@@ -37,14 +37,15 @@ Use quotation mark `""` in order to use space: `"myPrefix "`
 ## Fake players
 Command | Permision | Description
 ------------ | ------------- | -------------
-/tl fakeplayers | tablist.fakeplayers | Lists all fake player commands.
-/tl fakeplayers add `name` | tablist.fakeplayers | Adds a fake player to the tablist.
+/tl fakeplayers | tablist.fakeplayers | Lists all available fake player commands.
+/tl fakeplayers add `name` | tablist.fakeplayers | Adds a fake player to the tablist with a specific name.
 /tl fakeplayers rename `name` `newname` | tablist.fakeplayers | Renames the given fake player to the new name.
 /tl fakeplayers setdisplayname `name` `" displayname even with spaces"` | tablist.fakeplayers | Sets the display name of the given fake player.
 /tl fakeplayers remove `name` | tablist.fakeplayers | Removes a fake player from tablist.
-/tl fakeplayers setskin `name` `realUUID` | tablist.fakeplayers | Sets the real player skin for the given fake player.
-/tl fakeplayers setping `name` `pingAmount` | tablist.fakeplayers | Sets the ping for the given fake player.
-/tl fakeplayers list | tablist.fakeplayers | Lists all fake players.
+/tl fakeplayers setskin `name` `uuid` | tablist.fakeplayers | Sets a skin of the given fake player from an existing player uuid.
+/tl fakeplayers setskin `name` `playerName` --force | tablist.fakeplayers | Sets a skin for the given fake player forcing a web request from mojang (server can hang). Executing this command without `--force` argument will tries to find an offline player whose played on your server before.
+/tl fakeplayers setping `name` `pingAmount` | tablist.fakeplayers | Sets the ping value for the given fake player.
+/tl fakeplayers list | tablist.fakeplayers | Lists all available fake players
 
 #  Another Permissions
 `tablist.*` - Allow all TabList permissions.
