@@ -1,0 +1,1 @@
+By installing the eGlow resource, the sorting order of TabList groups is broken, resulting in tablist groups being sorted alphabetically by default. To work around this problem temporarily, please visit [eGlow documentation](https://github.com/MrGraycat/eGlow/wiki/Adding-compatiblity-with-the-TabList-plugin) until a solution is available.
