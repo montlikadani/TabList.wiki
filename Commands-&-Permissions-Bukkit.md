@@ -15,17 +15,24 @@ Command | Permission | Description
 /tl toggle all | tablist.toggle.all | Toggle on/off the tab for all online players.
 
 ---
-## Group/player meta formatting
+## Meta formatting
+### Group
 Command | Permision | Description
 ------------ | ------------- | -------------
-/tl group `name` prefix `prefix` | tablist.groupmeta | Sets the given group prefix.
-/tl group `name` suffix `suffix` | tablist.groupmeta | Sets the given group suffix.
-/tl group `name` tabname `tabName` | tablist.groupmeta | Sets the given group tab name.
-/tl group `name` remove | tablist.groupmeta | Removes the given group entirely.
-/tl player `name` prefix `prefix` | tablist.playermeta | Sets the given player prefix.
-/tl player `name` suffix `suffix` | tablist.playermeta | Sets the given player suffix.
-/tl player `name` tabname `tabName` | tablist.playermeta | Sets the given player tab name.
-/tl player `name` remove | tablist.playermeta | Removes the given player entirely.
+/tl group `name` prefix `prefix` | tablist.groupmeta | Sets a prefix for the given group's
+/tl group `name` suffix `suffix` | tablist.groupmeta | Sets a suffix for the given group's
+/tl group `name` tabname `tabName` | tablist.groupmeta | Sets a tab name for the given group's
+/tl group `name` priority `priority` | tablist.groupmeta | Sets a priority for the given group's
+/tl group `name` remove | tablist.groupmeta | Removes the given group meta entirely if exists
+
+### Player
+Command | Permision | Description
+------------ | ------------- | -------------
+/tl player `name` prefix `prefix` | tablist.playermeta | Sets a prefix for the given player's
+/tl player `name` suffix `suffix` | tablist.playermeta | Sets a suffix for the given player's
+/tl player `name` tabname `tabName` | tablist.playermeta | Sets a tab name for the given player's
+/tl group `name` priority `priority` | tablist.groupmeta | Sets a priority for the given player's
+/tl player `name` remove | tablist.playermeta | Removes the given player meta entirely if exists
 
 If you want to put a space between prefix and tabname you can use the prefix command like this:<br>
 Use quotation mark `""` in order to use space: `"myPrefix "`
@@ -47,7 +54,7 @@ Command | Permision | Description
 /tl fakeplayers setping `name` `pingAmount` | tablist.fakeplayers | Sets the ping value for the given fake player.
 /tl fakeplayers list | tablist.fakeplayers | Lists all available fake players
 
-#  Another Permissions
+# Another Permissions
 `tablist.*` - Allow all TabList permissions.
 
 `tablist.onlinestaff` - If you use %staff-online% placeholder, it will only count players with this permission. (And server operators by default)
