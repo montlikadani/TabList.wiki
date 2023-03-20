@@ -1,6 +1,6 @@
 ### Index
 - [basic commands](https://github.com/montlikadani/TabList/wiki/Commands-&-Permissions-Bukkit#basic-commands)
-- [meta-formatting](https://github.com/montlikadani/TabList/wiki/Commands-&-Permissions-Bukkit#groupplayer-meta-formatting)
+- [meta-formatting](https://github.com/montlikadani/TabList/wiki/Commands-&-Permissions-Bukkit#meta-formatting)
 - [fake players](https://github.com/montlikadani/TabList/wiki/Commands-&-Permissions-Bukkit#fake-players)
 - [misc permissions](https://github.com/montlikadani/TabList/wiki/Commands-&-Permissions-Bukkit#another-permissions)
 
