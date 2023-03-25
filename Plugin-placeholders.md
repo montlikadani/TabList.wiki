@@ -18,7 +18,6 @@ Variable | Description | Alternative placeholder from PlaceholderAPI
 `%motd%` | Returns the set of server motd | ?
 `%max-players%` | Returns the amount of max players of the server | `%server_max_players%`
 `%online-players%` | Returns the current online players on the server | `%server_online%`
-~~`%memory_bar%`~~ | ~~Displays the current server memory percentage.~~ (deprecated and marked for removal) | ?
 `%fake-players%` | Displays the added amount of fake players. | -
 
 > ? = No alternative placeholder (may exists in specific plugins)
