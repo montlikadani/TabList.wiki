@@ -48,13 +48,13 @@ Command | Permision | Description
 /tl fakeplayers add `name` | tablist.fakeplayers | Adds a fake player to the tablist with a specific name.
 /tl fakeplayers rename `name` `newname` | tablist.fakeplayers | Renames the given fake player to the new name.
 /tl fakeplayers setdisplayname `name` `" displayname even with spaces"` | tablist.fakeplayers | Sets the display name of the given fake player.
-/tl fakeplayers remove `name` | tablist.fakeplayers | Removes a fake player from tablist.
-/tl fakeplayers setskin `name` `uuid` | tablist.fakeplayers | Sets a skin of the given fake player from an existing player uuid.
-/tl fakeplayers setskin `name` `playerName` --force | tablist.fakeplayers | Sets a skin for the given fake player forcing a web request from mojang (server can hang). Executing this command without `--force` argument will tries to find an offline player whose played on your server before.
+/tl fakeplayers remove `name` | tablist.fakeplayers | Removes the given fake player from tablist.
 /tl fakeplayers setping `name` `pingAmount` | tablist.fakeplayers | Sets the ping value for the given fake player.
 /tl fakeplayers list | tablist.fakeplayers | Lists all available fake players
+/tl fakeplayers setskin `name` `uuid/playerName` | tablist.fakeplayers | Sets a skin for the given fake player from a player's name or uuid. This will makes a safe (non blocking) web request asynchronously to retrieve player's skin properties, in case if the player wasn't played before on the server.
+/tl fakeplayers setskin `name` `playerName` --force | tablist.fakeplayers | Sets a skin for the given fake player forcing a web request from mojang web servers (server can hang while retrieving data). Executing this command without `--force` argument will performs an asynchronous operation to request player skin properties safely without hanging the server or if the specified player already played on your server before, it will uses that.
 
 # Another Permissions
-`tablist.*` - Allow all TabList permissions.
+`tablist.*` - Gives access to all TabList command permissions
 
-`tablist.onlinestaff` - If you use %staff-online% placeholder, it will only count players with this permission. (And server operators by default)
+`tablist.onlinestaff` - If you use %staff-online% placeholder, it will only count players with this permission (and server operators by default).
