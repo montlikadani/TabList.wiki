@@ -40,3 +40,14 @@ Variable | Description | Alternative placeholder from PlaceholderAPI
 `%level%` | Player's level | `%player_level%`
 `%ip-address%` | Player's IP address | `%player_ip%`
 `%light-level%` | The block's light level at the player's current position | `%player_light_level%`
+
+### Folia only placeholders
+These are the placeholders which can only be used in [Folia](https://github.com/PaperMC/Folia) servers only.
+
+Variable | Description
+------------ | -------------
+`%folia-current-region-average-tps-5sec%` | Retrieves the average 5 seconds TPS from the current region
+`%folia-current-region-average-tps-15sec%` | Retrieves the average 15 seconds TPS from the current region
+`%folia-current-region-average-tps-1min%` | Retrieves the average 1 minutes TPS from the current region
+`%folia-current-region-average-tps-5min%` | Retrieves the average 5 minutes TPS from the current region
+`%folia-current-region-average-tps-15min%` | Retrieves the average 15 minutes TPS from the current region
