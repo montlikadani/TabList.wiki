@@ -5,8 +5,6 @@ Variable | Description | Alternative placeholder from PlaceholderAPI
 ------------ | ------------- | -------------
 `%anim:animName%` | Animates specific texts from **animcreator.yml** file and appends it | -
 `%staff-online%` | Returns the current amount of staffs who have `tablist.onlinestaff` permission | -
-`%tps%` | Current server TPS (Ticks Per Second) with the corresponding colour if set | `%server_tps%`
-`%tps-overflow%` | Returns the amount of overflowed tps (2 decimals by default), for example 20.1 | -
 `%server-time%` | Returns the current time based on time zone | `%server_time_<SimpleDateFormat>%`
 `%server-ram-free%` | Free server RAM | `%server_ram_free%`
 `%server-ram-max%` | Max server RAM | `%server_ram_max%`
@@ -19,6 +17,18 @@ Variable | Description | Alternative placeholder from PlaceholderAPI
 `%max-players%` | Returns the amount of max players of the server | `%server_max_players%`
 `%online-players%` | Returns the current online players on the server | `%server_online%`
 `%fake-players%` | Displays the added amount of fake players. | -
+
+### TPS (Ticks Per Second) variables
+Variable | Description | Alternative placeholder from PlaceholderAPI
+------------ | ------------- | -------------
+`%tps%` | Shows the current server TPS in 1 minute measurement with the corresponding colour if set | `%server_tps%`
+`%tps-1min%` | Shows the current server TPS in 1 minute measurement with the corresponding colour if set. (Same approach with `%tps%`) | -
+`%tps-5min%` | Shows the current server TPS in 5 minute measurement with the corresponding colour if set. | -
+`%tps-15min%` | Shows the current server TPS in 15 minute measurement with the corresponding colour if set. | -
+`%tps-overflow%` | Shows the amount of overflowed 1 minute tps (2 decimals by default), for example 20.1 | -
+`%tps-overflow-1min%` | Returns the amount of overflowed 1 minute tps (2 decimals by default), for example 20.1 (same approach with `%tps-overflow%`) | -
+`%tps-overflow-5min%` | Returns the amount of overflowed 5 minute tps (2 decimals by default), for example 19.6 | -
+`%tps-overflow-15min%` | Returns the amount of overflowed 15 minute tps (2 decimals by default), for example 19.9 | -
 
 > ? = No alternative placeholder (may exists in specific plugins)
 > <p>- = Built-in placeholder, can only be used in TL plugin</p>
