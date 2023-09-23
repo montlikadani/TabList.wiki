@@ -33,6 +33,8 @@ Variable | Description | Alternative placeholder from PlaceholderAPI
 > ? = No alternative placeholder (may exists in specific plugins)
 > <p>- = Built-in placeholder, can only be used in TL plugin</p>
 
+The above listed extra TPS placeholders can only be used from TabList 5.7.4 version.
+
 ### Player variables
 These placeholders unnecessarily added in the plugin, but there are server owners who don't have PlaceholderAPI installed, so this is why I added these common placeholders to the plugin. Also some of the listed placeholders may return different values, like `%ping%`. This placeholder can also be formatted with [conditions](https://github.com/montlikadani/TabList/wiki/Ping-or-tps-formatting).
 
@@ -52,7 +54,7 @@ Variable | Description | Alternative placeholder from PlaceholderAPI
 `%light-level%` | The block's light level at the player's current position | `%player_light_level%`
 
 ### Folia only placeholders
-These are the placeholders which can only be used in [Folia](https://github.com/PaperMC/Folia) servers only.
+These are the placeholders which can only be used in [Folia](https://github.com/PaperMC/Folia) servers only and from TabList 5.7.4 version.
 
 Variable | Description
 ------------ | -------------
