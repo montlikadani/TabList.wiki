@@ -4,7 +4,6 @@
 - [fake players](https://github.com/montlikadani/TabList/wiki/Commands-&-Permissions-Bukkit#fake-players)
 - [misc permissions](https://github.com/montlikadani/TabList/wiki/Commands-&-Permissions-Bukkit#another-permissions)
 
-# Commands & Permissions for Bukkit
 ## Basic commands
 Command | Permission | Description
 ------------ | ------------- | -------------
