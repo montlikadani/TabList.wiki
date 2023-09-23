@@ -8,11 +8,11 @@
 ## Basic commands
 Command | Permission | Description
 ------------ | ------------- | -------------
-/tablist (or /tl) | - | Main plugin info
+/tablist (or /tl) | - | Information about plugin
 /tl help | tablist.help | Full commands list
 /tl reload | tablist.reload | Reloads the entire plugin
-/tl toggle | tablist.toggle | Toggle on/off the tab for player
-/tl toggle all | tablist.toggle.all | Toggle on/off the tab for all online players.
+/tl toggle | tablist.toggle | Switches the visibility of the tab for player
+/tl toggle all | tablist.toggle.all | Switches the visibility of the tab for all online players
 
 ---
 ## Meta formatting
@@ -57,4 +57,4 @@ Command | Permision | Description
 # Another Permissions
 `tablist.*` - Gives access to all TabList command permissions
 
-`tablist.onlinestaff` - If you use %staff-online% placeholder, it will only count players with this permission (and server operators by default).
+`tablist.onlinestaff` - This permission is for %staff-online% placeholder, if one of the player having this permission they will be counted and displayed.
