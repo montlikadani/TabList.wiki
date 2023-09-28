@@ -26,6 +26,7 @@
           <li><a href="Plugin-placeholders">Plugin placeholders</a></li>
           <li><a href="PlaceholderAPI-placeholders">PlaceholderAPI</a></li>
         </ul>
+      <li><a href="Creating-fake-players">Creating fake players</a></li>
       <li><a href="Ping-or-tps-formatting">Ping or tps formatting</a></li>
       <li><a href="Using-custom-fonts-in-tablist">Using custom fonts in tablist</a></li>
       <li><a href="How-do-I-use-1.16-hex-colors">Using 1.16+ HEX colors</a></li>
