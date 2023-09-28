@@ -24,7 +24,7 @@ When setting up a skin, these will be called on an asynchronous thread, which en
 - Make sure you have an online minecraft client when setting a skin, as it does not work on offline clients neither in offline servers.
 - Using web requests through setskin: It is not recommended to make too many requests to these web servers, as you will get a rate limit after several requests.
 
-## Creating fake player
+### Creating fake player
 To begin using the commands below make sure you have enabled the option in `config.yml`:
 ```yaml
 fake-players:
