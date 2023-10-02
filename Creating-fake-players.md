@@ -22,7 +22,7 @@ When setting up a skin, these will be called on an asynchronous thread, which en
 **Notices**
 - The resource does not set a limit on how many fake players you can create. You can create as many as the client allows.
 - Make sure you have an online minecraft client when setting a skin, as it does not work on offline clients neither in offline servers.
-- Using web requests through setskin: It is not recommended to make too many requests to these web servers, as you will get a rate limit after several requests.
+- The resource sets a maximum limit of how many times you can request a skin data from web requests, the value is 100, if you reach this amount you won't be able to request any more again. This is to avoid rate limiting in web clients.
 
 ### Creating fake player
 To begin using the commands below make sure you have enabled the option in `config.yml`:
@@ -81,6 +81,9 @@ This will makes a safe (non blocking) web request asynchronously to retrieve pla
 `/tl fakeplayers setskin <name> <playerName> --force`
 
 This first performs the aforementioned asynchronous task to make sure no such player exists, if it doesn't, it retrieves the player's information from the server's world files if they've ever played on the server. If the specified player never played on the server the skin won't be set.
+
+Notices
+- Maximum web requests is 100, if you reach this amount the plugin won't request any more skin data.
 
 `/tl fakeplayers setskin <name> <uuid>`
 
