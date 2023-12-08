@@ -43,3 +43,37 @@ tablist-object-type:
   disabled-worlds:
   - worldName
 ```
+
+---
+
+With TabList version **5.7.5+** and minecraft **1.20.4+** you are able to change the appearance of this objective in tablist with `number-format` option. You can use this number format only for `custom` and `ping` objective types.
+
+![image](https://github.com/montlikadani/TabList/assets/30026208/3847ec33-b25f-40c8-b40c-694c0685537c)<br>_No more yellow numbers? huh_
+
+```yml
+tablist-object-type:
+  type: custom
+  refresh-interval: 3
+  custom-value: '%level%'
+  number-format:
+    type: styled
+    format: red;italic;underline
+```
+
+Current available number format types as shown in [minecraft.wiki](https://minecraft.wiki/w/Commands/scoreboard#Syntax) site
+- `none` - default vanilla yellow number
+- `fixed` - a unique text displayed instead of number without styling
+```yml
+number-format:
+  type: fixed
+  format: 'textToDisplay'
+```
+- `blank` - no text/number displayed
+- `styled` - the coloration of the number, you can only use full color/formatting names like `green;bold;italic` or hexadecimal `#123456`
+  - You can enter only one color and each format once
+  - The order of the format doesn't matter, but it's a good idea to enter the color name first
+```yml
+  number-format:
+    type: styled
+    format: '#13246;bold'
+```
