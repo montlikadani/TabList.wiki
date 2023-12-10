@@ -1,4 +1,4 @@
-With the release of TabList starting from v5.6.3 you will be able to parse and append [Raw JSON](https://minecraft.fandom.com/wiki/Raw_JSON_text_format#Content_types) or a simple [JSON](https://minecraft.fandom.com/wiki/JSON) text in header/footer including in group prefixes/suffixes.
+With the release of TabList starting from v5.6.3 you will be able to parse and append [Raw JSON](https://minecraft.wiki/Raw_JSON_text_format#Content_types) or a simple [JSON](https://minecraft.wiki/JSON) text in header/footer including in group prefixes/suffixes.
 
 A simple JSON text used in the group's prefix:
 ```yml
