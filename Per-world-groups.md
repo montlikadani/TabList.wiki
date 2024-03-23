@@ -23,10 +23,12 @@ groups:
 
 ### Step 2)
 Then in LuckPerms `Developer` group add those permissions like this, with the context of whatever world name you want.
+
 ![](https://i.imgur.com/gl7ucI6.png)
 
 ### Optional step
-In case the player in this group is opped, just add this with value `false`, so the player doesn't get a random group assigned.
+In case the player in this group is operator, just add this with value `false`, so the player doesn't get a random group assigned.
+
 ![](https://i.imgur.com/I5xyoe5.png)
 
 **Now the prefix for players in Developer group will change depending on what world they're in!**
