@@ -8,7 +8,7 @@
 - [Removing fake player](https://github.com/montlikadani/TabList/wiki/Creating-fake-players#Removing-fake-player)
 
 ## About
-Fake players are basically non-live players that can be created within the server and are only visible in the player list (ie tablist). Citizens NPCs cannot be created with this plugin, as it is not a tablist-related functionality. This feature was added only as a test or for those who want it.
+Fake players are basically non-live players that can be created within the server and are only visible in the player list (ie tablist). Citizens NPCs cannot be created with this plugin, as it is not a tablist-related functionality. This feature was added only as a test or for those who want it for general purposes.
 
 With this plugin, you can currently only set skin, ping (latency) and display name. There are no more customization options that vanilla minecraft has. To set a fake player skin, you can use the information of the selected player that will be displayed on the [sessionserver client](https://sessionserver.mojang.com/session/minecraft/profile), which will be the UUID or the name of the player. If no response is displayed based on either the player name or the UUID, it means that no such player is registered. If it gave a response, it should look something like [this](https://sessionserver.mojang.com/session/minecraft/profile/af74a02d-19cb-445b-b07f-6866a861f783) from web view.
 
@@ -57,7 +57,7 @@ This will change the fake player's display name on the tablist. In it you can us
 ### Changing ping value
 `/tl fakeplayers setping <name> <value>`
 
-This will change the ping (latency) value and will also affect the appearance of the bars:
+This will change the ping (latency) value and will also affect the appearance of the bars displayed next to the player name and icon:
 
 Value | Result
 ------------ | -------------
