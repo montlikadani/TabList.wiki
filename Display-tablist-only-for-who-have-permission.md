@@ -15,7 +15,7 @@ permissions:
     footer:
     - "&6Footer 5"
 ```
-In this example, which player has `tablist.permission1` permission, those players will see the set of header and footer. You can specify any name for the permission name, whether it is a number or a simple name, but it should not be one that already exists. You can also create as many permissions as you want.
+In this example, which player has `tablist.permission1` permission, those players will see the set of header and footer. The numbers used in the example above is the section name used to identify and load the values inside this section, can be anything (except special characters that YAML does not allow). Permission can be anything, but must contain a `.` (dot) character inside, since permissions only works with this separator, and make sure the permission doesn't already exist. There is currently no limit to how many section keys you can create, but don't create unused keys that will only fill up your server's RAM and also increase your server's load time.
 
 ### Specifying permission
-By default operator players have all permissions granted, but they will not have permission for the above permissions, so the owner will not confuses what happening. Operator players must have these permission specified if the owner wants it to see a specific header/footer one. So in order for operators to see the above mentioned header and footer as well, the above permission must be granted, otherwise they will see the default tablist.
+By default operator players have all permissions granted, but they won't see these without the above permission. Operator players must have these permission specified if they want to see a specific/individual header/footer displayed (same applies to default players) otherwise they will see the default tablist.
